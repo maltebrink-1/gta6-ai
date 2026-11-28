@@ -38,11 +38,11 @@
   {
    "id": "2026-11-22-every-gta-lead-before-lucia",
    "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1039,
+   "views": 1037,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 230.9,
-   "engagement": 0.0202,
+   "views_per_day": 230.4,
+   "engagement": 0.0203,
    "format": "list",
    "theme": "swamp_glow",
    "length": "medium (35-45 s)",
@@ -115,19 +115,19 @@
    ]
   },
   {
-   "id": "2026-11-25-the-actors-behind-lucia-and-jason",
-   "title": "Meet the Real Actors Behind Lucia and Jason",
-   "views": 0,
+   "id": "2026-11-20-gta6-quick-answers",
+   "title": "GTA 6: Your Biggest Questions, Answered Fast",
+   "views": 11,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 1.7,
    "engagement": 0.0,
-   "format": "spotlight",
-   "theme": "wanted_level",
+   "format": "qna",
+   "theme": "ocean_breeze",
    "length": "short (<35 s)",
    "topics": [
-    "awards",
-    "characters"
+    "characters",
+    "release"
    ]
   }
  ],
@@ -156,7 +156,7 @@
   {
    "name": "trailers",
    "videos": 4,
-   "median_views_per_day": 67.2,
+   "median_views_per_day": 67.5,
    "vs_channel": 1.16,
    "engagement": 0.0137
   },
@@ -191,8 +191,8 @@
   {
    "name": "awards",
    "videos": 4,
-   "median_views_per_day": 30.1,
-   "vs_channel": 0.52,
+   "median_views_per_day": 32.6,
+   "vs_channel": 0.56,
    "engagement": 0.0
   }
  ],
@@ -209,7 +209,7 @@
    "videos": 3,
    "median_views_per_day": 97.2,
    "vs_channel": 1.68,
-   "engagement": 0.0202
+   "engagement": 0.0203
   },
   {
    "name": "timeline",
@@ -279,8 +279,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 7.4,
-   "vs_channel": 0.13,
+   "median_views_per_day": 8.4,
+   "vs_channel": 0.14,
    "engagement": 0.006
   }
  ],
