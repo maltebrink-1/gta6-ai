@@ -161,6 +161,13 @@
    "engagement": 0.0137
   },
   {
+   "name": "characters",
+   "videos": 11,
+   "median_views_per_day": 66.7,
+   "vs_channel": 1.14,
+   "engagement": 0.0182
+  },
+  {
    "name": "release",
    "videos": 10,
    "median_views_per_day": 64.7,
@@ -168,18 +175,11 @@
    "engagement": 0.0105
   },
   {
-   "name": "characters",
-   "videos": 11,
-   "median_views_per_day": 60.0,
-   "vs_channel": 1.03,
-   "engagement": 0.0182
-  },
-  {
    "name": "awards",
    "videos": 4,
-   "median_views_per_day": 59.1,
-   "vs_channel": 1.01,
-   "engagement": 0.01
+   "median_views_per_day": 64.7,
+   "vs_channel": 1.11,
+   "engagement": 0.0096
   },
   {
    "name": "music",
@@ -205,6 +205,13 @@
    "engagement": 0.0069
   },
   {
+   "name": "spotlight",
+   "videos": 7,
+   "median_views_per_day": 104.0,
+   "vs_channel": 1.78,
+   "engagement": 0.0182
+  },
+  {
    "name": "list",
    "videos": 3,
    "median_views_per_day": 97.2,
@@ -217,13 +224,6 @@
    "median_views_per_day": 79.9,
    "vs_channel": 1.37,
    "engagement": 0.0105
-  },
-  {
-   "name": "spotlight",
-   "videos": 7,
-   "median_views_per_day": 60.0,
-   "vs_channel": 1.03,
-   "engagement": 0.0182
   },
   {
    "name": "versus",
@@ -258,8 +258,8 @@
   {
    "name": "wanted_level",
    "videos": 8,
-   "median_views_per_day": 59.0,
-   "vs_channel": 1.01,
+   "median_views_per_day": 77.6,
+   "vs_channel": 1.33,
    "engagement": 0.0121
   },
   {
@@ -288,9 +288,9 @@
   {
    "name": "short (<35 s)",
    "videos": 9,
-   "median_views_per_day": 60.0,
-   "vs_channel": 1.03,
-   "engagement": 0.0201
+   "median_views_per_day": 66.7,
+   "vs_channel": 1.14,
+   "engagement": 0.0192
   },
   {
    "name": "medium (35-45 s)",
@@ -300,5 +300,5 @@
    "engagement": 0.016
   }
  ],
- "advice": "Lean into topics history, sales and formats qna, list for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, sales and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
