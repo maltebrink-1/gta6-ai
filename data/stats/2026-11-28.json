@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "collected_at": "2026-11-28T19:53:53+00:00",
+ "collected_at": "2026-11-28T20:49:28+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
@@ -173,7 +173,7 @@
     "title": "Why New Zealand Got GTA 6 Before Everyone Else"
    },
    "mwG9QHj8tQ4": {
-    "views": 100,
+    "views": 101,
     "likes": 3,
     "comments": 0,
     "title": "GTA 5's Trio vs GTA 6's Duo: Which Lineup Wins?"
@@ -236,6 +236,14 @@
     "likes": 44,
     "comments": 0,
     "subscribersGained": 2,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-26",
+    "views": 562,
+    "likes": 6,
+    "comments": 0,
+    "subscribersGained": 0,
     "subscribersLost": 0
    }
   ]
