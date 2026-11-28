@@ -1,0 +1,36 @@
+id: 2026-11-28-can-gta6-catch-gta5-qna
+status: ready
+created: '2026-11-28'
+author: claude
+format: qna
+title: "Can GTA 6 Ever Catch GTA 5's Sales?"
+hook_text: CAN GTA 6 CATCH GTA 5?
+theme: sunset_drive
+lines:
+- text: GTA 6 is breaking records, says Take-Two. Can it ever catch GTA 5?
+  kind: hook
+  facts: [gta6_day_one_sales]
+- text: How high is the bar? Take-Two says GTA 5 has sold more than 230 million copies.
+  kind: claim
+  facts: [gta5_sales]
+  card: {type: stat, big: 230M+, small: GTA 5 · PER TAKE-TWO}
+- text: How long did that take? GTA 5 hit consoles back in September 2013.
+  kind: claim
+  facts: [gta5_pc_gap]
+  card: {type: date, big: SEPT 2013, small: GTA 5 LAUNCH}
+- text: Where is GTA 6 now? Take-Two says it sold 32.5 million units before it even released.
+  kind: claim
+  facts: [gta6_prerelease_units]
+  card: {type: stat, big: 32.5M, small: SOLD BEFORE RELEASE}
+- text: Guinness says GTA 5 sold 11.21 million in its first 24 hours. Per Take-Two, GTA 6 beat that before launch.
+  kind: claim
+  facts: [gta5_24h_record, gta6_prerelease_units]
+- text: What's still missing? As of launch, Rockstar hasn't announced a PC release date for GTA 6.
+  kind: claim
+  facts: [gta6_no_pc_date]
+- text: With a start like that, betting against GTA 6 feels risky.
+  kind: opinion
+- text: Will it pass GTA 5? Yes or no below, and follow for more GTA 6.
+  kind: cta
+description: Take-Two says GTA 5 has sold more than 230 million copies and GTA 6 sold 32.5 million units before release. Can it catch up?
+tags: [GTA 6, GTA 5, GTA 6 sales, GTA 5 sales, Take-Two, GTA records, GTA VI, Rockstar Games]

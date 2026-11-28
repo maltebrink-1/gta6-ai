@@ -1,0 +1,32 @@
+id: 2026-11-28-rockstar-union-vote
+status: ready
+created: '2026-11-28'
+author: claude
+format: news
+title: "Rockstar's UK Staff Just Voted No on a Union"
+hook_text: THE UNION VOTE IS IN
+theme: swamp_glow
+lines:
+- text: The people behind GTA 6 just held a big vote, and the result is in.
+  kind: hook
+  facts: [rockstar_union_vote]
+- text: Rockstar's UK staff voted on formally recognising a union, the IWGB's Rockstar Game Workers Union.
+  kind: claim
+  facts: [rockstar_union_vote]
+- text: The ballot ran from November 12th to 26th, right around GTA 6's launch on November 19th.
+  kind: claim
+  facts: [rockstar_union_vote, gta6_release_date]
+  card: {type: date, big: NOV 12–26, small: UNION BALLOT}
+- text: The result? About 75 percent of voting staff said no to formal recognition.
+  kind: claim
+  facts: [rockstar_union_vote]
+  card: {type: stat, big: 75%, small: VOTED NO}
+- text: But it's not over. The IWGB says the result doesn't stop workers organising with the union.
+  kind: claim
+  facts: [rockstar_union_vote]
+- text: Whatever you think about unions, the people who built this game get to decide their own future.
+  kind: opinion
+- text: Should game studios have unions? Tell me below and follow for more GTA 6.
+  kind: cta
+description: About 75% of voting Rockstar UK staff rejected formal recognition of the IWGB union in a ballot held around GTA 6's launch.
+tags: [GTA 6, Rockstar Games, Rockstar union, IWGB, game industry, GTA VI news, GTA VI]

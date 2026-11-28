@@ -1,0 +1,35 @@
+id: 2026-11-28-why-no-mission-replay-qna
+status: ready
+created: '2026-11-28'
+author: claude
+format: qna
+title: "Why Can't You Replay Missions in GTA 6?"
+hook_text: NO MISSION REPLAY?
+theme: sunset_drive
+lines:
+- text: Finished a GTA 6 mission and want another go? You can't.
+  kind: hook
+  facts: [gta6_no_mission_replay]
+- text: Is it really gone? Yes. GTA 6 has no option to replay completed story missions.
+  kind: claim
+  facts: [gta6_no_mission_replay]
+  card: {type: text, big: NO REPLAY, small: COMPLETED STORY MISSIONS}
+- text: Did Rockstar forget it? No. Rockstar's Scott Butchard told Kotaku the team looked at it early on.
+  kind: claim
+  facts: [gta6_mission_replay_reason]
+- text: So why cut it? Rockstar's Butchard says replaying from a menu felt at odds with the story.
+  kind: claim
+  facts: [gta6_mission_replay_reason]
+  card: {type: text, big: AT ODDS WITH THE STORY, small: SCOTT BUTCHARD · ROCKSTAR}
+- text: Why? According to Rockstar, your choices in missions are meant to carry weight.
+  kind: claim
+  facts: [gta6_mission_replay_reason]
+- text: And the game keeps score. Its Criminal Profile tracks what kind of criminal you play as.
+  kind: claim
+  facts: [gta6_criminal_profile]
+- text: Honestly, it makes every mission feel like it counts. But I'll miss chasing a perfect run.
+  kind: opinion
+- text: Good call or big mistake? Tell me below and follow for more GTA 6.
+  kind: cta
+description: GTA 6 has no mission replay. Rockstar's Scott Butchard told Kotaku that replaying missions from a menu felt at odds with the story.
+tags: [GTA 6, GTA 6 mission replay, GTA 6 missions, Scott Butchard, Rockstar Games, GTA 6 story, GTA VI]

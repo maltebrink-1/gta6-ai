@@ -1,0 +1,36 @@
+id: 2026-11-28-gta6-built-by-hand
+status: ready
+created: '2026-11-28'
+author: claude
+format: spotlight
+title: "GTA 6 Was Built Without Generative AI, Says Take-Two"
+hook_text: ZERO GENERATIVE AI
+theme: wanted_level
+lines:
+- text: Every street in GTA 6 was made without generative AI, says Take-Two.
+  kind: hook
+  facts: [gta6_no_generative_ai]
+- text: Take-Two's CEO Strauss Zelnick says generative AI had zero part in building GTA 6.
+  kind: claim
+  facts: [gta6_no_generative_ai]
+  card: {type: text, big: ZERO PART, small: GENERATIVE AI · PER TAKE-TWO}
+- text: In the Take-Two boss's words, Rockstar's worlds are handcrafted.
+  kind: claim
+  facts: [gta6_no_generative_ai]
+- text: And that world is huge. It's Leonida, a fictional state that's home to Vice City.
+  kind: claim
+  facts: [gta6_setting]
+- text: Rockstar says Leonida has more than 170 animal species, including more than 60 types of birds.
+  kind: claim
+  facts: [gta6_wildlife_count]
+  card: {type: stat, big: 170+, small: ANIMAL SPECIES}
+- text: That's a long way from where this series started. The very first Grand Theft Auto came out in 1997.
+  kind: claim
+  facts: [gta_series_start]
+  card: {type: date, big: '1997', small: THE FIRST GTA}
+- text: A world this big, made by hand? That's why it took so long, and why it feels so alive.
+  kind: opinion
+- text: What detail blew your mind most? Drop it below and follow for more GTA 6.
+  kind: cta
+description: Take-Two CEO Strauss Zelnick says generative AI had zero part in building GTA 6, calling Rockstar's worlds handcrafted.
+tags: [GTA 6, GTA 6 AI, generative AI, Strauss Zelnick, Take-Two, Leonida, GTA VI, Rockstar Games]

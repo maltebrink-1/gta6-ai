@@ -920,3 +920,75 @@ facts:
       - url: https://www.musictimes.com/articles/113418/20261127/gta-vi-soundtrack-debuts-no-1-australias-aria-albums-chart.htm
         publisher: Music Times
         date: 2026-11-27
+
+  - id: gta6_no_mission_replay
+    claim: "GTA VI has no option to replay completed story missions."
+    say:
+      - "GTA 6 has no option to replay completed story missions."
+    status: confirmed
+    category: world
+    as_of: 2026-11-28
+    recheck_days: 60
+    sources:
+      - url: https://gamingbolt.com/gta-6-lacks-mission-replay-because-it-felt-at-odds-with-the-story-says-rockstar
+        publisher: GamingBolt
+      - url: https://gamerant.com/gta-6-why-no-mission-replay/
+        publisher: Game Rant
+      - url: https://www.engadget.com/2321965/you-wont-find-this-fan-favorite-feature-in-gta-6/
+        publisher: Engadget
+      - url: https://insider-gaming.com/gta-6-doesnt-allow-you-to-replay-story-missions/
+        publisher: Insider Gaming
+
+  - id: gta6_mission_replay_reason
+    claim: "Rockstar senior design director Scott Butchard told Kotaku the team looked at mission replay early in development, but replaying missions from a menu felt at odds with the story, because players' choices in missions are meant to carry weight."
+    say:
+      - "Rockstar's Scott Butchard told Kotaku that mission replay felt at odds with the story."
+    status: confirmed
+    attribution: Rockstar
+    category: world
+    as_of: 2026-11-28
+    recheck_days: 180
+    sources:
+      - url: https://gamingbolt.com/gta-6-lacks-mission-replay-because-it-felt-at-odds-with-the-story-says-rockstar
+        publisher: GamingBolt
+      - url: https://gamerant.com/gta-6-why-no-mission-replay/
+        publisher: Game Rant
+      - url: https://www.engadget.com/2321965/you-wont-find-this-fan-favorite-feature-in-gta-6/
+        publisher: Engadget
+      - url: https://insider-gaming.com/gta-6-doesnt-allow-you-to-replay-story-missions/
+        publisher: Insider Gaming
+
+  - id: gta6_no_generative_ai
+    claim: "Take-Two CEO Strauss Zelnick told GamesIndustry.biz in February 2026 that generative AI had 'zero part' in building GTA VI, saying Rockstar's worlds are handcrafted."
+    say:
+      - "Take-Two's CEO says generative AI had zero part in building GTA 6."
+      - "In Strauss Zelnick's words, Rockstar's worlds are handcrafted."
+    status: official
+    attribution: Take-Two
+    category: culture
+    as_of: 2026-11-28
+    recheck_days: 180
+    sources:
+      - url: https://www.espn.com/gaming/story/_/id/47836600/gta-vi-grand-theft-auto-generative-ai
+        publisher: ESPN
+      - url: https://www.nme.com/news/gaming-news/grand-theft-auto-6-wont-use-any-generative-ai-3927693
+        publisher: NME
+      - url: https://www.gamesradar.com/games/grand-theft-auto/their-worlds-are-handcrafted-gta-6-owner-says-generative-ai-has-zero-part-in-what-rockstar-games-is-building-despite-take-two-boss-being-enthusiastic-about-ai-in-game-development
+        publisher: GamesRadar+
+
+  - id: rockstar_union_vote
+    claim: "In a ballot that ran from November 12 to 26, 2026, about 75% of voting Rockstar UK staff rejected formal recognition of the IWGB's Rockstar Game Workers Union. The IWGB said the result does not stop workers organising with the union."
+    say:
+      - "About 75 percent of voting Rockstar UK staff said no to formal union recognition."
+      - "The vote ran from November 12th to 26th, right around GTA 6's launch."
+    status: confirmed
+    category: culture
+    as_of: 2026-11-28
+    recheck_days: 90
+    sources:
+      - url: https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621
+        publisher: Kotaku
+      - url: https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/
+        publisher: PC Gamer
+      - url: https://www.pcgamer.com/games/grand-theft-auto/rockstar-will-hold-union-vote-right-on-top-of-grand-theft-auto-6-release/
+        publisher: PC Gamer
