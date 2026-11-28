@@ -23,10 +23,10 @@
   {
    "id": "2026-11-23-gta6-first-patch-qna",
    "title": "GTA 6's First Patch Is Here: What Does It Fix?",
-   "views": 1012,
+   "views": 1013,
    "likes": 14,
    "comments": 0,
-   "views_per_day": 289.1,
+   "views_per_day": 289.4,
    "engagement": 0.0138,
    "format": "qna",
    "theme": "sunset_drive",
@@ -137,7 +137,7 @@
    "videos": 13,
    "median_views_per_day": 92.9,
    "vs_channel": 1.59,
-   "engagement": 0.0182
+   "engagement": 0.0202
   },
   {
    "name": "sales",
@@ -179,7 +179,7 @@
    "videos": 4,
    "median_views_per_day": 64.7,
    "vs_channel": 1.11,
-   "engagement": 0.0096
+   "engagement": 0.0068
   },
   {
    "name": "music",
@@ -193,23 +193,23 @@
    "videos": 5,
    "median_views_per_day": 36.4,
    "vs_channel": 0.62,
-   "engagement": 0.0
+   "engagement": 0.0184
   }
  ],
  "formats": [
   {
-   "name": "qna",
-   "videos": 2,
-   "median_views_per_day": 145.4,
-   "vs_channel": 2.49,
-   "engagement": 0.0069
-  },
-  {
    "name": "spotlight",
    "videos": 7,
-   "median_views_per_day": 104.0,
-   "vs_channel": 1.78,
-   "engagement": 0.0182
+   "median_views_per_day": 147.0,
+   "vs_channel": 2.52,
+   "engagement": 0.0136
+  },
+  {
+   "name": "qna",
+   "videos": 2,
+   "median_views_per_day": 145.5,
+   "vs_channel": 2.5,
+   "engagement": 0.0069
   },
   {
    "name": "list",
@@ -230,13 +230,13 @@
    "videos": 9,
    "median_views_per_day": 56.4,
    "vs_channel": 0.97,
-   "engagement": 0.0147
+   "engagement": 0.0174
   },
   {
    "name": "explainer",
    "videos": 3,
-   "median_views_per_day": 12.8,
-   "vs_channel": 0.22,
+   "median_views_per_day": 14.7,
+   "vs_channel": 0.25,
    "engagement": 0.0361
   },
   {
@@ -260,7 +260,7 @@
    "videos": 8,
    "median_views_per_day": 77.6,
    "vs_channel": 1.33,
-   "engagement": 0.0121
+   "engagement": 0.0155
   },
   {
    "name": "swamp_glow",
@@ -290,15 +290,15 @@
    "videos": 9,
    "median_views_per_day": 67.3,
    "vs_channel": 1.15,
-   "engagement": 0.0192
+   "engagement": 0.0136
   },
   {
    "name": "medium (35-45 s)",
    "videos": 22,
    "median_views_per_day": 57.2,
    "vs_channel": 0.98,
-   "engagement": 0.016
+   "engagement": 0.0174
   }
  ],
- "advice": "Lean into topics history, sales and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, sales and formats spotlight, qna for 3 of 4 scripts; use the 4th for something new."
 }
