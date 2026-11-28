@@ -168,18 +168,18 @@
    "engagement": 0.0105
   },
   {
-   "name": "characters",
-   "videos": 11,
-   "median_views_per_day": 44.7,
-   "vs_channel": 0.77,
-   "engagement": 0.0149
-  },
-  {
    "name": "awards",
    "videos": 4,
-   "median_views_per_day": 44.1,
-   "vs_channel": 0.76,
-   "engagement": 0.0
+   "median_views_per_day": 48.1,
+   "vs_channel": 0.83,
+   "engagement": 0.01
+  },
+  {
+   "name": "characters",
+   "videos": 11,
+   "median_views_per_day": 45.3,
+   "vs_channel": 0.78,
+   "engagement": 0.0182
   },
   {
    "name": "music",
@@ -223,14 +223,14 @@
    "videos": 7,
    "median_views_per_day": 58.0,
    "vs_channel": 1.0,
-   "engagement": 0.012
+   "engagement": 0.0182
   },
   {
    "name": "versus",
    "videos": 9,
    "median_views_per_day": 56.4,
    "vs_channel": 0.97,
-   "engagement": 0.0149
+   "engagement": 0.0147
   },
   {
    "name": "explainer",
@@ -258,16 +258,16 @@
   {
    "name": "swamp_glow",
    "videos": 8,
-   "median_views_per_day": 57.9,
+   "median_views_per_day": 58.2,
    "vs_channel": 1.0,
-   "engagement": 0.0166
+   "engagement": 0.0165
   },
   {
    "name": "wanted_level",
    "videos": 8,
    "median_views_per_day": 57.2,
    "vs_channel": 0.99,
-   "engagement": 0.0052
+   "engagement": 0.0121
   },
   {
    "name": "neon_night",
@@ -279,8 +279,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 8.4,
-   "vs_channel": 0.14,
+   "median_views_per_day": 9.9,
+   "vs_channel": 0.17,
    "engagement": 0.006
   }
  ],
@@ -290,14 +290,14 @@
    "videos": 9,
    "median_views_per_day": 58.3,
    "vs_channel": 1.01,
-   "engagement": 0.0035
+   "engagement": 0.0201
   },
   {
    "name": "medium (35-45 s)",
    "videos": 22,
    "median_views_per_day": 57.2,
    "vs_channel": 0.99,
-   "engagement": 0.0161
+   "engagement": 0.016
   }
  ],
  "advice": "Lean into topics history, sales and formats qna, list for 3 of 4 scripts; use the 4th for something new."
