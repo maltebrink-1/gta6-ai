@@ -100,21 +100,6 @@
    ]
   },
   {
-   "id": "2026-11-25-gta6-car-theft-old-vs-new",
-   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
-   "format": "versus",
-   "theme": "swamp_glow",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "world"
-   ]
-  },
-  {
    "id": "2026-11-20-gta6-quick-answers",
    "title": "GTA 6: Your Biggest Questions, Answered Fast",
    "views": 11,
@@ -128,6 +113,21 @@
    "topics": [
     "characters",
     "release"
+   ]
+  },
+  {
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 3.0,
+   "engagement": 0.0,
+   "format": "versus",
+   "theme": "swamp_glow",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "world"
    ]
   }
  ],
@@ -251,8 +251,8 @@
   {
    "name": "sunset_drive",
    "videos": 8,
-   "median_views_per_day": 77.0,
-   "vs_channel": 1.32,
+   "median_views_per_day": 77.7,
+   "vs_channel": 1.33,
    "engagement": 0.016
   },
   {
@@ -279,8 +279,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 9.9,
-   "vs_channel": 0.17,
+   "median_views_per_day": 11.9,
+   "vs_channel": 0.2,
    "engagement": 0.006
   }
  ],
