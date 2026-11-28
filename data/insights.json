@@ -38,11 +38,11 @@
   {
    "id": "2026-11-22-every-gta-lead-before-lucia",
    "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1037,
+   "views": 1041,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 230.4,
-   "engagement": 0.0203,
+   "views_per_day": 231.3,
+   "engagement": 0.0202,
    "format": "list",
    "theme": "swamp_glow",
    "length": "medium (35-45 s)",
@@ -156,8 +156,8 @@
   {
    "name": "trailers",
    "videos": 4,
-   "median_views_per_day": 67.5,
-   "vs_channel": 1.16,
+   "median_views_per_day": 68.0,
+   "vs_channel": 1.17,
    "engagement": 0.0137
   },
   {
@@ -175,6 +175,13 @@
    "engagement": 0.0149
   },
   {
+   "name": "awards",
+   "videos": 4,
+   "median_views_per_day": 44.1,
+   "vs_channel": 0.76,
+   "engagement": 0.0
+  },
+  {
    "name": "music",
    "videos": 2,
    "median_views_per_day": 39.1,
@@ -184,15 +191,8 @@
   {
    "name": "world",
    "videos": 5,
-   "median_views_per_day": 35.6,
-   "vs_channel": 0.61,
-   "engagement": 0.0
-  },
-  {
-   "name": "awards",
-   "videos": 4,
-   "median_views_per_day": 32.6,
-   "vs_channel": 0.56,
+   "median_views_per_day": 36.4,
+   "vs_channel": 0.63,
    "engagement": 0.0
   }
  ],
@@ -209,7 +209,7 @@
    "videos": 3,
    "median_views_per_day": 97.2,
    "vs_channel": 1.68,
-   "engagement": 0.0203
+   "engagement": 0.0202
   },
   {
    "name": "timeline",
@@ -228,7 +228,7 @@
   {
    "name": "versus",
    "videos": 9,
-   "median_views_per_day": 56.0,
+   "median_views_per_day": 56.4,
    "vs_channel": 0.97,
    "engagement": 0.0149
   },
@@ -265,8 +265,8 @@
   {
    "name": "wanted_level",
    "videos": 8,
-   "median_views_per_day": 57.0,
-   "vs_channel": 0.98,
+   "median_views_per_day": 57.2,
+   "vs_channel": 0.99,
    "engagement": 0.0052
   },
   {
@@ -295,8 +295,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 22,
-   "median_views_per_day": 57.0,
-   "vs_channel": 0.98,
+   "median_views_per_day": 57.2,
+   "vs_channel": 0.99,
    "engagement": 0.0161
   }
  ],
