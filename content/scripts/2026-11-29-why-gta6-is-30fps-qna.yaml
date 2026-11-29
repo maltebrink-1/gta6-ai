@@ -1,0 +1,35 @@
+id: 2026-11-29-why-gta6-is-30fps-qna
+status: ready
+created: '2026-11-29'
+author: claude
+format: qna
+title: "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?"
+hook_text: WHY ONLY 30 FPS?
+theme: sunset_drive
+lines:
+- text: Why does GTA 6 run at 30 frames per second, even on PS5 Pro?
+  kind: hook
+  facts: [gta6_30fps_consoles]
+- text: Is there a performance mode? No. It targets 30 frames per second on every console.
+  kind: claim
+  facts: [gta6_30fps_consoles]
+  card: {type: stat, big: 30 FPS, small: EVERY CONSOLE}
+- text: So what's the problem? Rockstar told Kotaku it's the CPU, not the graphics.
+  kind: claim
+  facts: [gta6_30fps_cpu_reason]
+- text: The PS5 Pro's processor can't run the game's simulation any faster.
+  kind: claim
+  facts: [gta6_30fps_cpu_reason]
+- text: Will a patch fix it? Rockstar says no 60 or 40 fps mode is coming to these consoles.
+  kind: claim
+  facts: [gta6_30fps_cpu_reason]
+  card: {type: text, big: NO 60 FPS MODE, small: PS5 PRO INCLUDED}
+- text: What does PS5 Pro get instead? Sharper upscaling and ray-traced shadows.
+  kind: claim
+  facts: [gta6_30fps_consoles]
+- text: Personally, I'd rather a busy, living city than a few extra frames.
+  kind: opinion
+- text: Smoother frames or a busier world, what matters more to you? Tell me below and follow for more GTA 6.
+  kind: cta
+description: GTA 6 targets 30 fps on every console. Rockstar told Kotaku the PS5 Pro's CPU can't run the game's simulation faster.
+tags: [GTA 6, GTA 6 30 fps, GTA 6 PS5 Pro, GTA 6 performance mode, Rockstar Games, GTA VI]

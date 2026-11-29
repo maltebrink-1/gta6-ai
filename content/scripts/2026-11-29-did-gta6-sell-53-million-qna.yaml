@@ -1,0 +1,35 @@
+id: 2026-11-29-did-gta6-sell-53-million-qna
+status: ready
+created: '2026-11-29'
+author: claude
+format: qna
+title: "Did GTA 6 Really Sell 53 Million Copies in a Week?"
+hook_text: 53 MILLION IN A WEEK?
+theme: neon_night
+lines:
+- text: Did GTA 6 really sell 53 million copies in a week? Alinea Analytics thinks so.
+  kind: hook
+  facts: [gta6_alinea_first_week]
+- text: Who says 53 million? Alinea Analytics, a research firm. It's an estimate, worth about $4.7 billion.
+  kind: claim
+  facts: [gta6_alinea_first_week]
+  card: {type: stat, big: ~53M, small: ALINEA ANALYTICS ESTIMATE}
+- text: So is that Take-Two's number? No. Alinea Analytics is an outside firm, and Take-Two hasn't given a one-week total.
+  kind: claim
+  facts: [gta6_alinea_first_week]
+- text: What has Take-Two said? It says GTA 6 sold 32.5 million units before release.
+  kind: claim
+  facts: [gta6_prerelease_units]
+  card: {type: stat, big: 32.5M, small: SOLD BEFORE RELEASE · TAKE-TWO}
+- text: And Take-Two says day one hit $3.79 billion in retail sales.
+  kind: claim
+  facts: [gta6_day_one_sales]
+- text: For scale, Guinness says GTA 5 sold 11.21 million copies in its first 24 hours back in 2013.
+  kind: claim
+  facts: [gta5_24h_record]
+- text: Estimate or not, those numbers are absolutely huge.
+  kind: opinion
+- text: Think it's really that high? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Alinea Analytics estimates GTA 6 sold about 53 million copies in its first week. Here's what's estimate and what Take-Two has actually said.
+tags: [GTA 6, GTA 6 sales, Alinea Analytics, Take-Two, GTA 6 first week, GTA VI, Rockstar Games]

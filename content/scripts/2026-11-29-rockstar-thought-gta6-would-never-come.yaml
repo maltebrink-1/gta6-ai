@@ -1,0 +1,32 @@
+id: 2026-11-29-rockstar-thought-gta6-would-never-come
+status: ready
+created: '2026-11-29'
+author: claude
+format: spotlight
+title: "Even Rockstar Thought GTA 6 Might Never Come Out"
+hook_text: EVEN ROCKSTAR DOUBTED
+theme: neon_night
+lines:
+- text: You weren't alone. Rockstar's Rob Nelson says even the team doubted GTA 6 would come out.
+  kind: hook
+  facts: [gta6_devs_doubted_launch]
+- text: Rockstar North's Rob Nelson told GamesRadar, "I think a lot of us felt like the day would never come."
+  kind: claim
+  facts: [gta6_devs_doubted_launch]
+  card: {type: text, big: '"THE DAY WOULD NEVER COME"', small: ROB NELSON · ROCKSTAR NORTH}
+- text: And you can see why. GTA 6 was first aimed at 2025, then delayed twice.
+  kind: claim
+  facts: [gta6_delays]
+- text: First to May 26th, 2026, then again to November 19th.
+  kind: claim
+  facts: [gta6_delays]
+  card: {type: date, big: NOV 19, small: FINAL RELEASE DATE}
+- text: When it finally launched, Rob Nelson said the moment felt surreal.
+  kind: claim
+  facts: [gta6_devs_doubted_launch]
+- text: Knowing the people who made it were waiting too makes the wait feel a lot more human.
+  kind: opinion
+- text: Did you ever think it wouldn't happen? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar North co-studio head Rob Nelson says many on the team felt GTA 6's launch day would never come.
+tags: [GTA 6, Rob Nelson, Rockstar North, GTA 6 development, GTA 6 delay, GTA VI, Rockstar Games]

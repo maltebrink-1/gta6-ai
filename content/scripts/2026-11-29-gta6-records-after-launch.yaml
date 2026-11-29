@@ -1,0 +1,35 @@
+id: 2026-11-29-gta6-records-after-launch
+status: ready
+created: '2026-11-29'
+author: claude
+format: list
+title: "GTA 6 Kept Winning After Launch Day"
+hook_text: THE WINS KEPT COMING
+theme: wanted_level
+lines:
+- text: Launch day was just the start. GTA 6 kept racking up big wins after it.
+  kind: hook
+- text: One. Sony says it set PlayStation's all-time record for players online at the same time.
+  kind: claim
+  facts: [gta6_ps5_concurrency_hardware]
+  card: {type: text, big: ALL-TIME RECORD, small: CONCURRENT PLAYERS ON PLAYSTATION}
+- text: Two. Sony says 70% of brand-new PS5s played GTA 6 first.
+  kind: claim
+  facts: [gta6_ps5_concurrency_hardware]
+  card: {type: stat, big: 70%, small: NEW PS5S · FIRST GAME PLAYED}
+- text: Three. Its album debuted at number one in Australia, the first soundtrack to top that chart this year.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+- text: Four. It got eight nominations at The Game Awards, more than any other game.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: Winners are revealed on December 10th.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+  card: {type: date, big: DEC 10, small: THE GAME AWARDS}
+- text: At this rate, the trophy shelf is going to need an upgrade.
+  kind: opinion
+- text: Which one impresses you most? Tell me below and follow for more GTA 6.
+  kind: cta
+description: After launch day, GTA 6 set a PlayStation concurrency record, topped Australia's album chart and led The Game Awards nominations.
+tags: [GTA 6, GTA 6 records, PlayStation, The Game Awards, GTA 6 album, GTA VI, Rockstar Games]

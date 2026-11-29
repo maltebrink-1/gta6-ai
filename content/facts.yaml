@@ -992,3 +992,79 @@ facts:
         publisher: PC Gamer
       - url: https://www.pcgamer.com/games/grand-theft-auto/rockstar-will-hold-union-vote-right-on-top-of-grand-theft-auto-6-release/
         publisher: PC Gamer
+
+  - id: gta6_alinea_first_week
+    claim: "Market research firm Alinea Analytics estimates GTA VI sold about 53 million copies in its first week, worth about $4.7 billion. It is an outside sell-through estimate, not a Take-Two figure."
+    say:
+      - "Alinea Analytics estimates GTA 6 sold about 53 million copies in its first week."
+      - "Alinea Analytics puts that first week at about $4.7 billion."
+    status: reported
+    attribution: Alinea Analytics
+    category: sales
+    as_of: 2026-11-29        # estimate published Nov 27-28; Take-Two has not confirmed a one-week total
+    recheck_days: 30
+    sources:
+      - url: https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/
+        publisher: Make Tech Easier
+      - url: https://www.technobezz.com/news/gta-6-first-week-revenue-sales-estimates
+        publisher: Technobezz
+      - url: https://twistedvoxel.com/gta-6-first-week-sales/
+        publisher: TwistedVoxel
+      - url: https://www.neoteo.com/en/gta-6-sales-estimates-what-each-figure-measures
+        publisher: NeoTeo
+
+  - id: gta6_30fps_consoles
+    claim: "Rockstar said in November 2026 that GTA VI targets 30 frames per second on PS5, PS5 Pro and Xbox Series X|S, with no performance mode. On PS5 Pro it adds PlayStation Spectral Super Resolution (PSSR) upscaling and ray-traced shadows."
+    say:
+      - "GTA 6 targets 30 frames per second on every console, even PS5 Pro."
+      - "On PS5 Pro you get sharper upscaling and ray-traced shadows instead."
+    status: confirmed
+    category: tech
+    as_of: 2026-11-29
+    recheck_days: 60         # a future patch could change this
+    sources:
+      - url: https://kotaku.com/gta-6-30-fps-confirmed-ps5-pro-pssr-xbox-cloud-streaming-2000755517
+        publisher: Kotaku
+      - url: https://videocardz.com/newz/gta-vi-officially-targets-30-fps-on-consoles-ps5-pro-gets-pssr-and-ray-tracing
+        publisher: VideoCardz
+      - url: https://wccftech.com/rockstar-grand-theft-auto-vi-30-fps-ps5-pro-no-performance-mode/
+        publisher: Wccftech
+      - url: https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html
+        publisher: TweakTown
+
+  - id: gta6_30fps_cpu_reason
+    claim: "Rockstar technology production director Marc Chambers told Kotaku that the PS5 Pro's CPU is the limit: it isn't powerful enough to run GTA VI's simulation at higher frame rates, so no 60 fps (or 40 fps) mode is coming to the launch consoles, including PS5 Pro."
+    say:
+      - "Rockstar told Kotaku the problem is the CPU, not the graphics."
+      - "Rockstar says no 60 or 40 fps mode is coming to these consoles, PS5 Pro included."
+    status: confirmed
+    category: tech
+    as_of: 2026-11-29
+    recheck_days: 60
+    sources:
+      - url: https://www.engadget.com/2321134/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision/
+        publisher: Engadget
+      - url: https://iol.co.za/technology/2026-11-23-gta-6-capped-at-30-fps-on-ps5-pro-due-to-cpu-limits-rockstar-games-confirms/
+        publisher: IOL
+      - url: https://www.bgr.com/2321207/gta-6-fps-controversy-explained-by-rockstar/
+        publisher: BGR
+      - url: https://tbreak.com/gta-6-60fps-ps5-pro-cpu-rockstar/
+        publisher: tbreak
+
+  - id: gta6_devs_doubted_launch
+    claim: "Rockstar North co-studio head Rob Nelson told GamesRadar+ that seeing GTA VI launch felt surreal after its long development, saying 'I think a lot of us felt like the day would never come.'"
+    say:
+      - "Rockstar's Rob Nelson says, 'I think a lot of us felt like the day would never come.'"
+      - "Rob Nelson says seeing it launch felt surreal."
+    status: confirmed
+    attribution: Rob Nelson
+    category: culture
+    as_of: 2026-11-29
+    recheck_days: 365
+    sources:
+      - url: https://egamers.io/rockstars-rob-nelson-says-some-gta-6-developers-doubted-the-game-would-ever-ship/
+        publisher: eGamers.io
+      - url: https://vgtimes.com/gaming-news/176063-gta-6-developers-thought-launch-day-might-never-come-says-rockstar-lead.html
+        publisher: VGTimes
+      - url: https://tech4gamers.com/gta-6-devs-thought-it-might-not-come-out/
+        publisher: Tech4Gamers
