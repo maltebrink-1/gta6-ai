@@ -144,6 +144,13 @@
    "engagement": 0.0192
   },
   {
+   "name": "culture",
+   "videos": 2,
+   "median_views_per_day": 66.0,
+   "vs_channel": 1.62,
+   "engagement": 0.0229
+  },
+  {
    "name": "characters",
    "videos": 12,
    "median_views_per_day": 62.8,
@@ -156,13 +163,6 @@
    "median_views_per_day": 55.3,
    "vs_channel": 1.35,
    "engagement": 0.0174
-  },
-  {
-   "name": "culture",
-   "videos": 2,
-   "median_views_per_day": 52.5,
-   "vs_channel": 1.29,
-   "engagement": 0.024
   },
   {
    "name": "awards",
@@ -200,18 +200,18 @@
    "engagement": 0.0209
   },
   {
-   "name": "world",
-   "videos": 6,
-   "median_views_per_day": 23.5,
-   "vs_channel": 0.58,
-   "engagement": 0.0092
-  },
-  {
    "name": "records",
    "videos": 2,
    "median_views_per_day": 21.2,
    "vs_channel": 0.52,
    "engagement": 0.0034
+  },
+  {
+   "name": "world",
+   "videos": 6,
+   "median_views_per_day": 21.0,
+   "vs_channel": 0.51,
+   "engagement": 0.0092
   },
   {
    "name": "updates",
@@ -225,8 +225,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 104.0,
-   "vs_channel": 2.55,
+   "median_views_per_day": 131.0,
+   "vs_channel": 3.21,
    "engagement": 0.0138
   },
   {
@@ -276,8 +276,8 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 57.5,
-   "vs_channel": 1.41,
+   "median_views_per_day": 71.0,
+   "vs_channel": 1.74,
    "engagement": 0.0289
   },
   {
@@ -325,5 +325,5 @@
    "engagement": 0.0147
   }
  ],
- "advice": "Lean into topics history, characters and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, culture and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
