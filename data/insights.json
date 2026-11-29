@@ -172,7 +172,7 @@
    "videos": 4,
    "median_views_per_day": 50.2,
    "vs_channel": 1.21,
-   "engagement": 0.0059
+   "engagement": 0.0052
   },
   {
    "name": "characters",
@@ -198,18 +198,18 @@
  ],
  "formats": [
   {
+   "name": "spotlight",
+   "videos": 7,
+   "median_views_per_day": 128.0,
+   "vs_channel": 3.09,
+   "engagement": 0.012
+  },
+  {
    "name": "qna",
    "videos": 2,
    "median_views_per_day": 113.3,
    "vs_channel": 2.74,
    "engagement": 0.0069
-  },
-  {
-   "name": "spotlight",
-   "videos": 7,
-   "median_views_per_day": 112.7,
-   "vs_channel": 2.72,
-   "engagement": 0.012
   },
   {
    "name": "list",
@@ -253,7 +253,7 @@
    "videos": 8,
    "median_views_per_day": 62.8,
    "vs_channel": 1.52,
-   "engagement": 0.0146
+   "engagement": 0.0139
   },
   {
    "name": "sunset_drive",
@@ -272,8 +272,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 14.9,
-   "vs_channel": 0.36,
+   "median_views_per_day": 14.6,
+   "vs_channel": 0.35,
    "engagement": 0.006
   },
   {
@@ -290,7 +290,7 @@
    "videos": 9,
    "median_views_per_day": 45.1,
    "vs_channel": 1.09,
-   "engagement": 0.0118
+   "engagement": 0.0104
   },
   {
    "name": "medium (35-45 s)",
@@ -300,5 +300,5 @@
    "engagement": 0.0174
   }
  ],
- "advice": "Lean into topics history, sales and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, sales and formats spotlight, qna for 3 of 4 scripts; use the 4th for something new."
 }
