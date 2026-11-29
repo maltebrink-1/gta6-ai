@@ -1362,7 +1362,7 @@
       "voice": "af_bella:0.7+af_heart:0.3"
     },
     "2026-11-26-from-gta5-to-gta6": {
-      "attempts": 1,
+      "attempts": 2,
       "author": "claude",
       "created_at": "2026-11-28T10:55:20+00:00",
       "duration": 44.67,
@@ -1377,26 +1377,198 @@
       ],
       "format": "timeline",
       "id": "2026-11-26-from-gta5-to-gta6",
-      "platforms": {},
+      "platforms": {
+        "youtube": {
+          "id": "ZDslMi_zRBI",
+          "privacy": "public",
+          "published_at": "2026-11-29T11:04:38+00:00",
+          "url": "https://youtube.com/shorts/ZDslMi_zRBI"
+        }
+      },
       "qa": {
-        "failures": [
-          "loudness: -16.4 LUFS (target -14.0±1.5)"
-        ],
-        "passed": false,
+        "failures": [],
+        "passed": true,
         "warnings": []
       },
-      "render_seconds": 72.4,
-      "rendered_at": "2026-11-28T10:55:20+00:00",
+      "render_seconds": 131.6,
+      "rendered_at": "2026-11-29T10:54:55+00:00",
       "review": {
         "decision": null,
-        "issue": null,
+        "issue": 32,
         "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-from-gta5-to-gta6-sheet.jpg",
         "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-from-gta5-to-gta6.mp4"
       },
       "script": "content/scripts/2026-11-26-from-gta5-to-gta6.yaml",
-      "status": "qa_failed",
+      "status": "published",
       "theme": "wanted_level",
       "title": "From GTA 5 to GTA 6: The Long Wait, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-26-gta6-first-week-day-by-day": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-29T10:57:48+00:00",
+      "duration": 45.61,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_release_date",
+        "gta6_new_zealand_first",
+        "gta6_day_one_sales",
+        "gta6_ps5_players",
+        "gta6_ps5_concurrency_hardware",
+        "gta6_first_patch",
+        "gta6_south_park"
+      ],
+      "format": "timeline",
+      "id": "2026-11-26-gta6-first-week-day-by-day",
+      "platforms": {
+        "youtube": {
+          "id": "rry08Qwz6wI",
+          "privacy": "scheduled",
+          "published_at": "2026-11-29T11:04:42+00:00",
+          "scheduled_for": "2026-11-29T11:34:38Z",
+          "url": "https://youtube.com/shorts/rry08Qwz6wI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 164.0,
+      "rendered_at": "2026-11-29T10:57:48+00:00",
+      "review": {
+        "decision": null,
+        "issue": 33,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-first-week-day-by-day-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-first-week-day-by-day.mp4"
+      },
+      "script": "content/scripts/2026-11-26-gta6-first-week-day-by-day.yaml",
+      "status": "published",
+      "theme": "swamp_glow",
+      "title": "GTA 6's First Week, Day by Day",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-26-gta6-south-park-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-29T10:59:35+00:00",
+      "duration": 32.91,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_south_park",
+        "gta6_protagonists"
+      ],
+      "format": "qna",
+      "id": "2026-11-26-gta6-south-park-qna",
+      "platforms": {
+        "youtube": {
+          "id": "0eqPjXSB0JE",
+          "privacy": "scheduled",
+          "published_at": "2026-11-29T11:04:45+00:00",
+          "scheduled_for": "2026-11-29T12:04:38Z",
+          "url": "https://youtube.com/shorts/0eqPjXSB0JE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 100.4,
+      "rendered_at": "2026-11-29T10:59:35+00:00",
+      "review": {
+        "decision": null,
+        "issue": 34,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-south-park-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-south-park-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-26-gta6-south-park-qna.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Why Is GTA 6 All Over South Park?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-26-gta6-still-99-one-week-later": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-29T11:02:05+00:00",
+      "duration": 38.82,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_metacritic_99",
+        "gta6_beats_gta4",
+        "gta6_review_criticism",
+        "gta6_first_patch"
+      ],
+      "format": "news",
+      "id": "2026-11-26-gta6-still-99-one-week-later",
+      "platforms": {
+        "youtube": {
+          "id": "FAVzQEZpYw8",
+          "privacy": "scheduled",
+          "published_at": "2026-11-29T11:04:48+00:00",
+          "scheduled_for": "2026-11-29T12:34:38Z",
+          "url": "https://youtube.com/shorts/FAVzQEZpYw8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 143.0,
+      "rendered_at": "2026-11-29T11:02:05+00:00",
+      "review": {
+        "decision": null,
+        "issue": 35,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-still-99-one-week-later-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-26-gta6-still-99-one-week-later.mp4"
+      },
+      "script": "content/scripts/2026-11-26-gta6-still-99-one-week-later.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "One Week Later, GTA 6 Still Has a 99",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-27-gran-turismo-racer-behind-gta6-driving": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-29T11:04:31+00:00",
+      "duration": 38.61,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_gt_physics_dev",
+        "gta6_car_theft"
+      ],
+      "format": "spotlight",
+      "id": "2026-11-27-gran-turismo-racer-behind-gta6-driving",
+      "platforms": {
+        "youtube": {
+          "id": "-LnQdirpp48",
+          "privacy": "scheduled",
+          "published_at": "2026-11-29T11:04:51+00:00",
+          "scheduled_for": "2026-11-29T13:04:38Z",
+          "url": "https://youtube.com/shorts/-LnQdirpp48"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 137.7,
+      "rendered_at": "2026-11-29T11:04:31+00:00",
+      "review": {
+        "decision": null,
+        "issue": 36,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gran-turismo-racer-behind-gta6-driving-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gran-turismo-racer-behind-gta6-driving.mp4"
+      },
+      "script": "content/scripts/2026-11-27-gran-turismo-racer-behind-gta6-driving.yaml",
+      "status": "published",
+      "theme": "swamp_glow",
+      "title": "The Gran Turismo Racer Behind GTA 6's Driving",
       "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
