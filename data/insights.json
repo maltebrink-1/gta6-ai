@@ -137,18 +137,18 @@
  ],
  "topics": [
   {
+   "name": "culture",
+   "videos": 2,
+   "median_views_per_day": 78.0,
+   "vs_channel": 1.91,
+   "engagement": 0.0193
+  },
+  {
    "name": "history",
    "videos": 14,
    "median_views_per_day": 77.8,
    "vs_channel": 1.9,
    "engagement": 0.0192
-  },
-  {
-   "name": "culture",
-   "videos": 2,
-   "median_views_per_day": 69.0,
-   "vs_channel": 1.69,
-   "engagement": 0.0255
   },
   {
    "name": "characters",
@@ -202,8 +202,8 @@
   {
    "name": "world",
    "videos": 6,
-   "median_views_per_day": 23.5,
-   "vs_channel": 0.58,
+   "median_views_per_day": 24.5,
+   "vs_channel": 0.6,
    "engagement": 0.0092
   },
   {
@@ -225,8 +225,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 137.0,
-   "vs_channel": 3.35,
+   "median_views_per_day": 155.0,
+   "vs_channel": 3.79,
    "engagement": 0.0138
   },
   {
@@ -276,8 +276,8 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 74.0,
-   "vs_channel": 1.81,
+   "median_views_per_day": 76.3,
+   "vs_channel": 1.87,
    "engagement": 0.0289
   },
   {
@@ -325,5 +325,5 @@
    "engagement": 0.0147
   }
  ],
- "advice": "Lean into topics history, culture and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics culture, history and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
