@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "published_videos": 36,
  "enough_data": true,
- "channel_median_views_per_day": 40.8,
+ "channel_median_views_per_day": 30.8,
  "top_videos": [
   {
    "id": "2026-11-22-lucia-a-first-for-gta",
@@ -10,7 +10,7 @@
    "views": 1043,
    "likes": 19,
    "comments": 0,
-   "views_per_day": 231.8,
+   "views_per_day": 189.6,
    "engagement": 0.0182,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -26,7 +26,7 @@
    "views": 1014,
    "likes": 14,
    "comments": 0,
-   "views_per_day": 225.3,
+   "views_per_day": 184.4,
    "engagement": 0.0138,
    "format": "qna",
    "theme": "sunset_drive",
@@ -41,7 +41,7 @@
    "views": 1042,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 189.5,
+   "views_per_day": 160.3,
    "engagement": 0.0202,
    "format": "list",
    "theme": "swamp_glow",
@@ -57,7 +57,7 @@
    "views": 1033,
    "likes": 19,
    "comments": 0,
-   "views_per_day": 187.8,
+   "views_per_day": 158.9,
    "engagement": 0.0184,
    "format": "spotlight",
    "theme": "swamp_glow",
@@ -67,19 +67,19 @@
    ]
   },
   {
-   "id": "2026-11-25-the-actors-behind-lucia-and-jason",
-   "title": "Meet the Real Actors Behind Lucia and Jason",
-   "views": 234,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 156.0,
-   "engagement": 0.0043,
+   "id": "2026-11-19-meet-lucia-and-jason",
+   "title": "Meet Lucia & Jason: GTA 6's Criminal Duo",
+   "views": 1131,
+   "likes": 27,
+   "comments": 3,
+   "views_per_day": 133.1,
+   "engagement": 0.0265,
    "format": "spotlight",
-   "theme": "wanted_level",
+   "theme": "ocean_breeze",
    "length": "short (<35 s)",
    "topics": [
-    "awards",
-    "characters"
+    "characters",
+    "world"
    ]
   }
  ],
@@ -105,7 +105,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 1.0,
+   "views_per_day": 0.7,
    "engagement": 0.0,
    "format": "timeline",
    "theme": "swamp_glow",
@@ -119,105 +119,104 @@
    ]
   },
   {
-   "id": "2026-11-20-gta6-quick-answers",
-   "title": "GTA 6: Your Biggest Questions, Answered Fast",
-   "views": 11,
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 3,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 1.5,
+   "views_per_day": 1.2,
    "engagement": 0.0,
-   "format": "qna",
-   "theme": "ocean_breeze",
-   "length": "short (<35 s)",
+   "format": "versus",
+   "theme": "swamp_glow",
+   "length": "medium (35-45 s)",
    "topics": [
-    "characters",
-    "release"
+    "world"
    ]
   }
  ],
  "topics": [
   {
-   "name": "culture",
-   "videos": 2,
-   "median_views_per_day": 78.0,
-   "vs_channel": 1.91,
-   "engagement": 0.0193
-  },
-  {
    "name": "history",
    "videos": 14,
-   "median_views_per_day": 77.8,
-   "vs_channel": 1.9,
+   "median_views_per_day": 67.8,
+   "vs_channel": 2.2,
    "engagement": 0.0192
+  },
+  {
+   "name": "culture",
+   "videos": 2,
+   "median_views_per_day": 55.4,
+   "vs_channel": 1.8,
+   "engagement": 0.0212
   },
   {
    "name": "characters",
    "videos": 12,
-   "median_views_per_day": 62.8,
-   "vs_channel": 1.54,
+   "median_views_per_day": 52.8,
+   "vs_channel": 1.71,
    "engagement": 0.0192
   },
   {
    "name": "sales",
    "videos": 7,
-   "median_views_per_day": 55.3,
-   "vs_channel": 1.35,
+   "median_views_per_day": 45.3,
+   "vs_channel": 1.47,
    "engagement": 0.0174
   },
   {
    "name": "awards",
    "videos": 4,
-   "median_views_per_day": 50.2,
-   "vs_channel": 1.23,
+   "median_views_per_day": 41.1,
+   "vs_channel": 1.33,
    "engagement": 0.0022
   },
   {
    "name": "reviews",
    "videos": 8,
-   "median_views_per_day": 47.8,
-   "vs_channel": 1.17,
+   "median_views_per_day": 38.3,
+   "vs_channel": 1.24,
    "engagement": 0.0187
-  },
-  {
-   "name": "release",
-   "videos": 12,
-   "median_views_per_day": 35.2,
-   "vs_channel": 0.86,
-   "engagement": 0.0068
   },
   {
    "name": "trailers",
    "videos": 5,
-   "median_views_per_day": 33.7,
-   "vs_channel": 0.82,
+   "median_views_per_day": 26.2,
+   "vs_channel": 0.85,
    "engagement": 0.0101
+  },
+  {
+   "name": "release",
+   "videos": 12,
+   "median_views_per_day": 26.0,
+   "vs_channel": 0.85,
+   "engagement": 0.0068
   },
   {
    "name": "music",
    "videos": 2,
-   "median_views_per_day": 30.7,
-   "vs_channel": 0.75,
+   "median_views_per_day": 25.3,
+   "vs_channel": 0.82,
    "engagement": 0.0209
   },
   {
    "name": "world",
    "videos": 6,
-   "median_views_per_day": 24.5,
-   "vs_channel": 0.6,
+   "median_views_per_day": 17.8,
+   "vs_channel": 0.58,
    "engagement": 0.0092
   },
   {
    "name": "records",
    "videos": 2,
-   "median_views_per_day": 21.2,
-   "vs_channel": 0.52,
+   "median_views_per_day": 16.5,
+   "vs_channel": 0.53,
    "engagement": 0.0034
   },
   {
    "name": "updates",
    "videos": 3,
-   "median_views_per_day": 6.0,
-   "vs_channel": 0.15,
+   "median_views_per_day": 4.0,
+   "vs_channel": 0.13,
    "engagement": 0.0
   }
  ],
@@ -225,49 +224,49 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 155.0,
-   "vs_channel": 3.79,
+   "median_views_per_day": 110.0,
+   "vs_channel": 3.57,
    "engagement": 0.0138
-  },
-  {
-   "name": "spotlight",
-   "videos": 8,
-   "median_views_per_day": 96.1,
-   "vs_channel": 2.35,
-   "engagement": 0.0095
   },
   {
    "name": "list",
    "videos": 3,
-   "median_views_per_day": 84.3,
-   "vs_channel": 2.06,
+   "median_views_per_day": 74.4,
+   "vs_channel": 2.42,
    "engagement": 0.0202
   },
   {
-   "name": "timeline",
-   "videos": 6,
-   "median_views_per_day": 40.3,
-   "vs_channel": 0.99,
-   "engagement": 0.005
+   "name": "spotlight",
+   "videos": 8,
+   "median_views_per_day": 62.9,
+   "vs_channel": 2.04,
+   "engagement": 0.0095
   },
   {
    "name": "versus",
    "videos": 9,
-   "median_views_per_day": 40.3,
-   "vs_channel": 0.99,
+   "median_views_per_day": 30.3,
+   "vs_channel": 0.98,
    "engagement": 0.0174
+  },
+  {
+   "name": "timeline",
+   "videos": 6,
+   "median_views_per_day": 30.2,
+   "vs_channel": 0.98,
+   "engagement": 0.005
   },
   {
    "name": "explainer",
    "videos": 3,
-   "median_views_per_day": 11.2,
-   "vs_channel": 0.27,
+   "median_views_per_day": 9.8,
+   "vs_channel": 0.32,
    "engagement": 0.0361
   },
   {
    "name": "news",
    "videos": 4,
-   "median_views_per_day": 6.0,
+   "median_views_per_day": 4.7,
    "vs_channel": 0.15,
    "engagement": 0.0109
   }
@@ -276,36 +275,36 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 76.3,
-   "vs_channel": 1.87,
+   "median_views_per_day": 59.9,
+   "vs_channel": 1.94,
    "engagement": 0.0289
   },
   {
    "name": "sunset_drive",
    "videos": 9,
-   "median_views_per_day": 45.1,
-   "vs_channel": 1.1,
+   "median_views_per_day": 36.9,
+   "vs_channel": 1.2,
    "engagement": 0.0138
   },
   {
    "name": "wanted_level",
    "videos": 9,
-   "median_views_per_day": 41.4,
-   "vs_channel": 1.01,
+   "median_views_per_day": 32.2,
+   "vs_channel": 1.05,
    "engagement": 0.0069
   },
   {
    "name": "swamp_glow",
    "videos": 10,
-   "median_views_per_day": 26.6,
-   "vs_channel": 0.65,
+   "median_views_per_day": 19.8,
+   "vs_channel": 0.64,
    "engagement": 0.0128
   },
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 18.2,
-   "vs_channel": 0.45,
+   "median_views_per_day": 12.5,
+   "vs_channel": 0.41,
    "engagement": 0.006
   }
  ],
@@ -313,17 +312,17 @@
   {
    "name": "short (<35 s)",
    "videos": 10,
-   "median_views_per_day": 50.2,
-   "vs_channel": 1.23,
+   "median_views_per_day": 41.1,
+   "vs_channel": 1.33,
    "engagement": 0.0122
   },
   {
    "name": "medium (35-45 s)",
    "videos": 25,
-   "median_views_per_day": 33.7,
-   "vs_channel": 0.82,
+   "median_views_per_day": 26.2,
+   "vs_channel": 0.85,
    "engagement": 0.0147
   }
  ],
- "advice": "Lean into topics culture, history and formats qna, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, culture and formats qna, list for 3 of 4 scripts; use the 4th for something new."
 }
