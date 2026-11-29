@@ -175,8 +175,8 @@
   {
    "name": "release",
    "videos": 12,
-   "median_views_per_day": 33.9,
-   "vs_channel": 0.92,
+   "median_views_per_day": 34.5,
+   "vs_channel": 0.93,
    "engagement": 0.0068
   },
   {
@@ -203,20 +203,20 @@
   {
    "name": "world",
    "videos": 6,
-   "median_views_per_day": 19.0,
-   "vs_channel": 0.51,
+   "median_views_per_day": 19.2,
+   "vs_channel": 0.52,
    "engagement": 0.0092
-  },
-  {
-   "name": "updates",
-   "videos": 3,
-   "median_views_per_day": 0.0,
-   "vs_channel": 0.0,
-   "engagement": 0.0
   },
   {
    "name": "culture",
    "videos": 2,
+   "median_views_per_day": 1.5,
+   "vs_channel": 0.04,
+   "engagement": 0.0
+  },
+  {
+   "name": "updates",
+   "videos": 3,
    "median_views_per_day": 0.0,
    "vs_channel": 0.0,
    "engagement": 0.0
@@ -247,8 +247,8 @@
   {
    "name": "timeline",
    "videos": 6,
-   "median_views_per_day": 39.0,
-   "vs_channel": 1.05,
+   "median_views_per_day": 39.6,
+   "vs_channel": 1.07,
    "engagement": 0.005
   },
   {
@@ -268,8 +268,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 1.5,
-   "vs_channel": 0.04,
+   "median_views_per_day": 3.0,
+   "vs_channel": 0.08,
    "engagement": 0.0
   }
  ],
@@ -298,8 +298,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 16.9,
-   "vs_channel": 0.46,
+   "median_views_per_day": 17.6,
+   "vs_channel": 0.47,
    "engagement": 0.006
   },
   {
