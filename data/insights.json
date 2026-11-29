@@ -172,7 +172,7 @@
    "videos": 4,
    "median_views_per_day": 50.2,
    "vs_channel": 1.21,
-   "engagement": 0.0052
+   "engagement": 0.005
   },
   {
    "name": "characters",
@@ -200,8 +200,8 @@
   {
    "name": "spotlight",
    "videos": 7,
-   "median_views_per_day": 128.0,
-   "vs_channel": 3.08,
+   "median_views_per_day": 135.3,
+   "vs_channel": 3.25,
    "engagement": 0.012
   },
   {
@@ -253,7 +253,7 @@
    "videos": 8,
    "median_views_per_day": 62.8,
    "vs_channel": 1.51,
-   "engagement": 0.0139
+   "engagement": 0.0136
   },
   {
    "name": "sunset_drive",
@@ -290,7 +290,7 @@
    "videos": 9,
    "median_views_per_day": 45.1,
    "vs_channel": 1.08,
-   "engagement": 0.0104
+   "engagement": 0.0099
   },
   {
    "name": "medium (35-45 s)",
