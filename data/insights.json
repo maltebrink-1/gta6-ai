@@ -146,9 +146,9 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 66.0,
-   "vs_channel": 1.62,
-   "engagement": 0.0229
+   "median_views_per_day": 69.0,
+   "vs_channel": 1.69,
+   "engagement": 0.0255
   },
   {
    "name": "characters",
@@ -181,8 +181,8 @@
   {
    "name": "release",
    "videos": 12,
-   "median_views_per_day": 34.5,
-   "vs_channel": 0.85,
+   "median_views_per_day": 35.2,
+   "vs_channel": 0.86,
    "engagement": 0.0068
   },
   {
@@ -225,8 +225,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 131.0,
-   "vs_channel": 3.21,
+   "median_views_per_day": 137.0,
+   "vs_channel": 3.35,
    "engagement": 0.0138
   },
   {
@@ -244,18 +244,18 @@
    "engagement": 0.0202
   },
   {
+   "name": "timeline",
+   "videos": 6,
+   "median_views_per_day": 40.3,
+   "vs_channel": 0.99,
+   "engagement": 0.005
+  },
+  {
    "name": "versus",
    "videos": 9,
    "median_views_per_day": 40.3,
    "vs_channel": 0.99,
    "engagement": 0.0174
-  },
-  {
-   "name": "timeline",
-   "videos": 6,
-   "median_views_per_day": 39.6,
-   "vs_channel": 0.97,
-   "engagement": 0.005
   },
   {
    "name": "explainer",
@@ -276,8 +276,8 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 71.0,
-   "vs_channel": 1.74,
+   "median_views_per_day": 74.0,
+   "vs_channel": 1.81,
    "engagement": 0.0289
   },
   {
@@ -304,8 +304,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 17.6,
-   "vs_channel": 0.43,
+   "median_views_per_day": 18.2,
+   "vs_channel": 0.45,
    "engagement": 0.006
   }
  ],
