@@ -217,8 +217,8 @@
   {
    "name": "updates",
    "videos": 3,
-   "median_views_per_day": 0.0,
-   "vs_channel": 0.0,
+   "median_views_per_day": 1.0,
+   "vs_channel": 0.03,
    "engagement": 0.0
   }
  ],
@@ -261,8 +261,8 @@
   {
    "name": "news",
    "videos": 4,
-   "median_views_per_day": 3.0,
-   "vs_channel": 0.08,
+   "median_views_per_day": 3.5,
+   "vs_channel": 0.1,
    "engagement": 0.0109
   },
   {
