@@ -172,7 +172,7 @@
    "videos": 4,
    "median_views_per_day": 50.2,
    "vs_channel": 1.21,
-   "engagement": 0.0072
+   "engagement": 0.0059
   },
   {
    "name": "characters",
@@ -207,9 +207,9 @@
   {
    "name": "spotlight",
    "videos": 7,
-   "median_views_per_day": 93.3,
-   "vs_channel": 2.25,
-   "engagement": 0.0143
+   "median_views_per_day": 112.7,
+   "vs_channel": 2.72,
+   "engagement": 0.012
   },
   {
    "name": "list",
@@ -253,7 +253,7 @@
    "videos": 8,
    "median_views_per_day": 62.8,
    "vs_channel": 1.52,
-   "engagement": 0.0158
+   "engagement": 0.0146
   },
   {
    "name": "sunset_drive",
@@ -272,8 +272,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 13.6,
-   "vs_channel": 0.33,
+   "median_views_per_day": 12.6,
+   "vs_channel": 0.3,
    "engagement": 0.006
   },
   {
@@ -290,7 +290,7 @@
    "videos": 9,
    "median_views_per_day": 45.1,
    "vs_channel": 1.09,
-   "engagement": 0.0143
+   "engagement": 0.0118
   },
   {
    "name": "medium (35-45 s)",
