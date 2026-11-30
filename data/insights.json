@@ -38,11 +38,11 @@
   {
    "id": "2026-11-22-every-gta-lead-before-lucia",
    "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1042,
+   "views": 1044,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 160.3,
-   "engagement": 0.0202,
+   "views_per_day": 160.6,
+   "engagement": 0.0201,
    "format": "list",
    "theme": "swamp_glow",
    "length": "medium (35-45 s)",
@@ -69,11 +69,11 @@
   {
    "id": "2026-11-26-gta6-south-park-qna",
    "title": "Why Is GTA 6 All Over South Park?",
-   "views": 206,
+   "views": 205,
    "likes": 5,
    "comments": 1,
-   "views_per_day": 137.3,
-   "engagement": 0.0291,
+   "views_per_day": 136.7,
+   "engagement": 0.0293,
    "format": "qna",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -135,8 +135,8 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 69.3,
-   "vs_channel": 2.25,
+   "median_views_per_day": 69.0,
+   "vs_channel": 2.24,
    "engagement": 0.0146
   },
   {
@@ -221,8 +221,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 137.3,
-   "vs_channel": 4.46,
+   "median_views_per_day": 136.7,
+   "vs_channel": 4.44,
    "engagement": 0.0138
   },
   {
@@ -230,13 +230,13 @@
    "videos": 3,
    "median_views_per_day": 74.4,
    "vs_channel": 2.42,
-   "engagement": 0.0202
+   "engagement": 0.0201
   },
   {
    "name": "spotlight",
    "videos": 8,
-   "median_views_per_day": 64.3,
-   "vs_channel": 2.09,
+   "median_views_per_day": 64.1,
+   "vs_channel": 2.08,
    "engagement": 0.0095
   },
   {
@@ -274,7 +274,7 @@
    "videos": 4,
    "median_views_per_day": 66.2,
    "vs_channel": 2.15,
-   "engagement": 0.0254
+   "engagement": 0.0255
   },
   {
    "name": "sunset_drive",
