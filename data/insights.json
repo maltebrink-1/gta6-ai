@@ -175,18 +175,18 @@
    "engagement": 0.0187
   },
   {
+   "name": "release",
+   "videos": 12,
+   "median_views_per_day": 26.6,
+   "vs_channel": 0.86,
+   "engagement": 0.0068
+  },
+  {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 26.2,
    "vs_channel": 0.85,
    "engagement": 0.0101
-  },
-  {
-   "name": "release",
-   "videos": 12,
-   "median_views_per_day": 26.1,
-   "vs_channel": 0.85,
-   "engagement": 0.0068
   },
   {
    "name": "music",
@@ -240,18 +240,18 @@
    "engagement": 0.0095
   },
   {
+   "name": "timeline",
+   "videos": 6,
+   "median_views_per_day": 30.6,
+   "vs_channel": 1.0,
+   "engagement": 0.005
+  },
+  {
    "name": "versus",
    "videos": 9,
    "median_views_per_day": 30.3,
    "vs_channel": 0.98,
    "engagement": 0.0174
-  },
-  {
-   "name": "timeline",
-   "videos": 6,
-   "median_views_per_day": 30.2,
-   "vs_channel": 0.98,
-   "engagement": 0.005
   },
   {
    "name": "explainer",
@@ -300,8 +300,8 @@
   {
    "name": "ocean_breeze",
    "videos": 4,
-   "median_views_per_day": 12.5,
-   "vs_channel": 0.41,
+   "median_views_per_day": 12.9,
+   "vs_channel": 0.42,
    "engagement": 0.006
   }
  ],
