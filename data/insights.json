@@ -5,6 +5,21 @@
  "channel_median_views_per_day": 28.2,
  "top_videos": [
   {
+   "id": "2026-11-27-gta6-album-number-one",
+   "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
+   "views": 423,
+   "likes": 6,
+   "comments": 0,
+   "views_per_day": 423.0,
+   "engagement": 0.0142,
+   "format": "list",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-22-lucia-a-first-for-gta",
    "title": "Why Lucia Is a First for GTA",
    "views": 1043,
@@ -65,22 +80,6 @@
    "topics": [
     "world"
    ]
-  },
-  {
-   "id": "2026-11-26-gta6-south-park-qna",
-   "title": "Why Is GTA 6 All Over South Park?",
-   "views": 210,
-   "likes": 5,
-   "comments": 1,
-   "views_per_day": 140.0,
-   "engagement": 0.0286,
-   "format": "qna",
-   "theme": "neon_night",
-   "length": "short (<35 s)",
-   "topics": [
-    "characters",
-    "culture"
-   ]
   }
  ],
  "weakest_videos": [
@@ -102,11 +101,11 @@
   {
    "id": "2026-11-27-gta6-sold-consoles-before-launch",
    "title": "Was GTA 6 Selling Consoles Before It Even Came Out?",
-   "views": 0,
-   "likes": 0,
+   "views": 1,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
+   "views_per_day": 1.0,
+   "engagement": 1.0,
    "format": "qna",
    "theme": "swamp_glow",
    "length": "medium (35-45 s)",
@@ -117,20 +116,18 @@
    ]
   },
   {
-   "id": "2026-11-28-can-gta6-catch-gta5-qna",
-   "title": "Can GTA 6 Ever Catch GTA 5's Sales?",
-   "views": 0,
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 3,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 1.2,
    "engagement": 0.0,
-   "format": "qna",
-   "theme": "sunset_drive",
+   "format": "versus",
+   "theme": "swamp_glow",
    "length": "medium (35-45 s)",
    "topics": [
-    "history",
-    "release",
-    "sales"
+    "world"
    ]
   }
  ],
@@ -138,16 +135,16 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 70.7,
-   "vs_channel": 2.5,
-   "engagement": 0.0143
+   "median_views_per_day": 71.7,
+   "vs_channel": 2.54,
+   "engagement": 0.0141
   },
   {
    "name": "history",
    "videos": 15,
    "median_views_per_day": 61.2,
    "vs_channel": 2.17,
-   "engagement": 0.0182
+   "engagement": 0.0201
   },
   {
    "name": "characters",
@@ -196,14 +193,14 @@
    "videos": 14,
    "median_views_per_day": 13.1,
    "vs_channel": 0.46,
-   "engagement": 0.0018
+   "engagement": 0.0105
   },
   {
    "name": "sales",
    "videos": 9,
    "median_views_per_day": 8.0,
    "vs_channel": 0.28,
-   "engagement": 0.0101
+   "engagement": 0.0201
   },
   {
    "name": "updates",
@@ -217,22 +214,22 @@
    "videos": 3,
    "median_views_per_day": 1.3,
    "vs_channel": 0.05,
-   "engagement": 0.0
+   "engagement": 0.0069
   }
  ],
  "formats": [
   {
    "name": "list",
    "videos": 4,
-   "median_views_per_day": 89.2,
-   "vs_channel": 3.16,
-   "engagement": 0.0197
+   "median_views_per_day": 117.5,
+   "vs_channel": 4.16,
+   "engagement": 0.0187
   },
   {
    "name": "spotlight",
    "videos": 8,
-   "median_views_per_day": 66.3,
-   "vs_channel": 2.35,
+   "median_views_per_day": 65.9,
+   "vs_channel": 2.33,
    "engagement": 0.0095
   },
   {
@@ -257,18 +254,18 @@
    "engagement": 0.0361
   },
   {
+   "name": "qna",
+   "videos": 6,
+   "median_views_per_day": 5.5,
+   "vs_channel": 0.19,
+   "engagement": 0.021
+  },
+  {
    "name": "news",
    "videos": 4,
    "median_views_per_day": 5.1,
    "vs_channel": 0.18,
    "engagement": 0.0222
-  },
-  {
-   "name": "qna",
-   "videos": 6,
-   "median_views_per_day": 2.1,
-   "vs_channel": 0.08,
-   "engagement": 0.0
   }
  ],
  "themes": [
@@ -277,28 +274,28 @@
    "videos": 4,
    "median_views_per_day": 66.5,
    "vs_channel": 2.35,
-   "engagement": 0.0251
+   "engagement": 0.0249
   },
   {
    "name": "wanted_level",
    "videos": 10,
    "median_views_per_day": 53.3,
    "vs_channel": 1.89,
-   "engagement": 0.0121
+   "engagement": 0.0106
   },
   {
    "name": "sunset_drive",
    "videos": 11,
    "median_views_per_day": 30.3,
    "vs_channel": 1.07,
-   "engagement": 0.0138
+   "engagement": 0.0182
   },
   {
    "name": "swamp_glow",
    "videos": 11,
    "median_views_per_day": 20.0,
    "vs_channel": 0.71,
-   "engagement": 0.0109
+   "engagement": 0.0143
   },
   {
    "name": "ocean_breeze",
@@ -314,14 +311,14 @@
    "videos": 12,
    "median_views_per_day": 41.2,
    "vs_channel": 1.46,
-   "engagement": 0.0116
+   "engagement": 0.0091
   },
   {
    "name": "medium (35-45 s)",
    "videos": 27,
    "median_views_per_day": 20.2,
    "vs_channel": 0.72,
-   "engagement": 0.0143
+   "engagement": 0.0174
   }
  ],
  "advice": "Lean into topics culture, history and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
