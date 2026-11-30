@@ -7,11 +7,11 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 796,
+   "views": 804,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 796.0,
-   "engagement": 0.0063,
+   "views_per_day": 804.0,
+   "engagement": 0.0062,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -99,21 +99,6 @@
    ]
   },
   {
-   "id": "2026-11-25-gta6-car-theft-old-vs-new",
-   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 1.2,
-   "engagement": 0.0,
-   "format": "versus",
-   "theme": "swamp_glow",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "world"
-   ]
-  },
-  {
    "id": "2026-11-20-gta6-quick-answers",
    "title": "GTA 6: Your Biggest Questions, Answered Fast",
    "views": 11,
@@ -127,6 +112,25 @@
    "topics": [
     "characters",
     "release"
+   ]
+  },
+  {
+   "id": "2026-11-26-gta6-first-week-day-by-day",
+   "title": "GTA 6's First Week, Day by Day",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 1.3,
+   "engagement": 0.0,
+   "format": "timeline",
+   "theme": "swamp_glow",
+   "length": "long (>45 s)",
+   "topics": [
+    "culture",
+    "records",
+    "release",
+    "sales",
+    "updates"
    ]
   }
  ],
@@ -190,9 +194,16 @@
   {
    "name": "release",
    "videos": 14,
-   "median_views_per_day": 13.8,
-   "vs_channel": 0.49,
+   "median_views_per_day": 14.8,
+   "vs_channel": 0.53,
    "engagement": 0.0105
+  },
+  {
+   "name": "sales",
+   "videos": 9,
+   "median_views_per_day": 10.0,
+   "vs_channel": 0.35,
+   "engagement": 0.0201
   },
   {
    "name": "updates",
@@ -200,13 +211,6 @@
    "median_views_per_day": 9.3,
    "vs_channel": 0.33,
    "engagement": 0.0138
-  },
-  {
-   "name": "sales",
-   "videos": 9,
-   "median_views_per_day": 9.0,
-   "vs_channel": 0.32,
-   "engagement": 0.0201
   },
   {
    "name": "records",
@@ -248,8 +252,8 @@
   {
    "name": "qna",
    "videos": 6,
-   "median_views_per_day": 10.0,
-   "vs_channel": 0.35,
+   "median_views_per_day": 10.5,
+   "vs_channel": 0.37,
    "engagement": 0.0201
   },
   {
@@ -310,13 +314,13 @@
    "videos": 12,
    "median_views_per_day": 41.2,
    "vs_channel": 1.46,
-   "engagement": 0.0051
+   "engagement": 0.005
   },
   {
    "name": "medium (35-45 s)",
    "videos": 27,
-   "median_views_per_day": 20.2,
-   "vs_channel": 0.72,
+   "median_views_per_day": 20.7,
+   "vs_channel": 0.73,
    "engagement": 0.0174
   }
  ],
