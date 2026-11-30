@@ -69,11 +69,11 @@
   {
    "id": "2026-11-26-gta6-south-park-qna",
    "title": "Why Is GTA 6 All Over South Park?",
-   "views": 205,
+   "views": 210,
    "likes": 5,
    "comments": 1,
-   "views_per_day": 136.7,
-   "engagement": 0.0293,
+   "views_per_day": 140.0,
+   "engagement": 0.0286,
    "format": "qna",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -135,9 +135,9 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 69.0,
-   "vs_channel": 2.24,
-   "engagement": 0.0146
+   "median_views_per_day": 70.7,
+   "vs_channel": 2.29,
+   "engagement": 0.0143
   },
   {
    "name": "history",
@@ -165,7 +165,7 @@
    "videos": 4,
    "median_views_per_day": 41.2,
    "vs_channel": 1.34,
-   "engagement": 0.0021
+   "engagement": 0.002
   },
   {
    "name": "reviews",
@@ -221,8 +221,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 136.7,
-   "vs_channel": 4.44,
+   "median_views_per_day": 140.0,
+   "vs_channel": 4.55,
    "engagement": 0.0138
   },
   {
@@ -235,8 +235,8 @@
   {
    "name": "spotlight",
    "videos": 8,
-   "median_views_per_day": 64.1,
-   "vs_channel": 2.08,
+   "median_views_per_day": 65.7,
+   "vs_channel": 2.13,
    "engagement": 0.0095
   },
   {
@@ -274,7 +274,7 @@
    "videos": 4,
    "median_views_per_day": 66.2,
    "vs_channel": 2.15,
-   "engagement": 0.0255
+   "engagement": 0.0251
   },
   {
    "name": "sunset_drive",
@@ -311,7 +311,7 @@
    "videos": 10,
    "median_views_per_day": 41.2,
    "vs_channel": 1.34,
-   "engagement": 0.0121
+   "engagement": 0.012
   },
   {
    "name": "medium (35-45 s)",
