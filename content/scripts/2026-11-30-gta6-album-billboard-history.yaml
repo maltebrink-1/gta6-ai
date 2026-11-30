@@ -1,0 +1,36 @@
+id: 2026-11-30-gta6-album-billboard-history
+status: ready
+created: '2026-11-30'
+author: claude
+format: list
+title: "GTA 6's Album Just Made Billboard History"
+hook_text: NO GAME ALBUM EVER DID THIS
+theme: neon_night
+lines:
+- text: GTA 6's album just did something no game soundtrack has ever done.
+  kind: hook
+  facts: [gta6_album_billboard_no1]
+- text: One. It debuted at number one on the Billboard 200, America's main album chart.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: stat, big: NO. 1, small: BILLBOARD 200}
+- text: Two. That makes it the first video game soundtrack ever to top that chart.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: text, big: A FIRST, small: VIDEO GAME SOUNDTRACKS}
+- text: Three. It moved 165,000 album units in its first US week, according to Luminate.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: stat, big: '165,000', small: FIRST-WEEK US UNITS}
+- text: Four. Days earlier, it also debuted at number one on Australia's ARIA Albums Chart.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+- text: Five. It's 34 original tracks, made with Atlantic Records.
+  kind: claim
+  facts: [gta6_the_album]
+- text: Game music used to be background noise. Now it's beating pop stars at their own game.
+  kind: opinion
+- text: Is it on your playlist yet? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "Grand Theft Auto VI: The Album debuted at No. 1 on the Billboard 200, the first video game soundtrack ever to top the chart."
+tags: [GTA 6, GTA 6 album, Billboard 200, GTA 6 soundtrack, GTA VI, Rockstar Games, game music]

@@ -1,0 +1,37 @@
+id: 2026-11-30-gta6-second-patch-explained
+status: ready
+created: '2026-11-30'
+author: claude
+format: explainer
+title: "GTA 6's Second Patch: What It Actually Fixes"
+hook_text: PATCH TWO IS HERE
+theme: sunset_drive
+lines:
+- text: GTA 6 just got its second patch. Here's what changed.
+  kind: hook
+- text: It started rolling out on November 30th, on PS5 and Xbox Series X and S.
+  kind: claim
+  facts: [gta6_second_patch]
+  card: {type: date, big: NOV 30, small: SECOND PATCH}
+- text: First, it fixes missions that were blocking story progress, plus crashes.
+  kind: claim
+  facts: [gta6_second_patch]
+- text: It also fixes stuck weather, which the first patch went after too.
+  kind: claim
+  facts: [gta6_second_patch, gta6_first_patch]
+- text: On Xbox, it fixes the frame rate after resuming the game.
+  kind: claim
+  facts: [gta6_second_patch]
+- text: Outlets say that ends a Quick Resume trick that let Xbox run above the 30 fps cap.
+  kind: claim
+  facts: [gta6_second_patch]
+  card: {type: stat, big: 30 FPS, small: BACK TO THE CAP}
+- text: That's because GTA 6 targets 30 frames per second on every console, even PS5 Pro.
+  kind: claim
+  facts: [gta6_30fps_consoles]
+- text: Fewer broken missions is a win. Losing that Xbox trick will sting.
+  kind: opinion
+- text: Did the patch fix your game? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar's second GTA 6 update fixes story blockers, crashes, stuck weather and the Xbox frame rate after resuming.
+tags: [GTA 6, GTA 6 update, GTA 6 patch, Xbox, PS5, GTA VI, Rockstar Games]

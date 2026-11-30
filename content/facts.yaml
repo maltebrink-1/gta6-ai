@@ -1068,3 +1068,67 @@ facts:
         publisher: VGTimes
       - url: https://tech4gamers.com/gta-6-devs-thought-it-might-not-come-out/
         publisher: Tech4Gamers
+
+  # ── Added 2026-11-30 (daily editor) ────────────────────────────────────────
+  - id: gta6_album_billboard_no1
+    claim: "Grand Theft Auto VI: The Album debuted at No. 1 on the US Billboard 200 (chart dated December 5, 2026) with 165,000 equivalent album units in the week ending November 26, according to Luminate. It is the first video game soundtrack ever to top the Billboard 200."
+    say:
+      - "GTA 6's album just debuted at number one on the Billboard 200."
+      - "It's the first video game soundtrack ever to top that chart."
+      - "It moved 165,000 album units in its first US week."
+    status: confirmed
+    category: music
+    as_of: 2026-11-30
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/
+        publisher: Billboard
+      - url: https://variety.com/2026/music/news/grand-theft-auto-soundtrack-top-billboard-album-chart-1236960574/
+        publisher: Variety
+      - url: https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut
+        publisher: Complex
+      - url: https://wccftech.com/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200/
+        publisher: Wccftech
+      - url: https://www.dancehallmag.com/2026/11/30/news/grand-theft-auto-vi-the-album-debuts-at-no-1-on-billboard-200-with-165000-units.html
+        publisher: DancehallMag
+        date: 2026-11-30
+
+  - id: gta6_second_patch
+    claim: "Rockstar's second post-launch GTA VI update began rolling out on PS5 and Xbox Series X|S on November 30, 2026. Its fixes include story-progression blockers, crashes, weather that got stuck, and an incorrect frame rate on Xbox Series X|S after resuming the game, which outlets say ends a Quick Resume trick that let Xbox run above the 30 fps cap."
+    say:
+      - "GTA 6's second patch started rolling out on November 30th."
+      - "It fixes missions that blocked story progress, crashes and stuck weather."
+      - "It also fixes the frame rate on Xbox after resuming the game."
+    status: confirmed
+    category: updates
+    as_of: 2026-11-30
+    recheck_days: 14
+    sources:
+      - url: https://www.sportskeeda.com/gta/did-gta-6-latest-update-today-fix-graphical-downgrade
+        publisher: Sportskeeda
+        date: 2026-11-30
+      - url: https://tech.sportskeeda.com/gaming-news/news-gta-6-latest-update-fixes-60fps-bug-xbox-console
+        publisher: Sportskeeda Tech
+        date: 2026-11-30
+      - url: https://www.geo.tv/latest/693220-gta-6-update-1003000-heres-whats-new-and-whats-fixed
+        publisher: Geo News
+        date: 2026-11-30
+      - url: https://techgenyz.com/gta-6-title-update-930-087-001/
+        publisher: Techgenyz
+        date: 2026-11-30
+
+  - id: gta6_narrative_connection
+    claim: "Rupert Humphries, Rockstar's senior vice president of narrative, told TechRadar that the main thing Rockstar wants players to feel playing GTA VI is connection, and that players should believe in Jason and Lucia's story and relationship."
+    say:
+      - "Rockstar's narrative boss told TechRadar the main thing they want you to feel is connection."
+      - "He told TechRadar they want you to believe in Jason and Lucia's relationship."
+    status: reported
+    attribution: TechRadar
+    category: characters
+    as_of: 2026-11-30
+    recheck_days: 180
+    sources:
+      - url: https://www.techradar.com/gaming/gta-6-devs-say-the-main-thing-rockstar-wants-you-to-feel-in-the-world-of-leonida-is-connection-we-want-players-to-be-emotionally-in-step-with-jason-and-lucia-going-through-the-highs-and-lows-they-do
+        publisher: TechRadar
+      - url: https://tech.yahoo.com/gaming/articles/playing-gta-6-main-thing-100000491.html
+        publisher: Yahoo Tech (syndicating TechRadar)

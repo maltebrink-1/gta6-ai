@@ -1,0 +1,33 @@
+id: 2026-11-30-what-rockstar-wants-you-to-feel
+status: ready
+created: '2026-11-30'
+author: claude
+format: spotlight
+title: "The One Feeling Rockstar Wants GTA 6 to Give You"
+hook_text: IT'S NOT ABOUT THE HEISTS
+theme: wanted_level
+lines:
+- text: Forget the heists. Rockstar says GTA 6 is really about one feeling.
+  kind: hook
+- text: Rockstar's narrative boss told TechRadar the main thing they want you to feel is connection.
+  kind: claim
+  facts: [gta6_narrative_connection]
+  card: {type: text, big: CONNECTION, small: RUPERT HUMPHRIES · ROCKSTAR}
+- text: He told TechRadar they want you to believe in Jason and Lucia's relationship.
+  kind: claim
+  facts: [gta6_narrative_connection]
+- text: Rockstar says Lucia's dad taught her to fight, and defending her family landed her in the Leonida Penitentiary.
+  kind: claim
+  facts: [lucia_backstory]
+- text: And Rockstar describes Jason as an Army veteran who ended up working for drug runners in the Keys.
+  kind: claim
+  facts: [jason_backstory]
+- text: Lucia is also the first female lead in a mainline GTA since the series went 3D.
+  kind: claim
+  facts: [lucia_first_female_lead]
+- text: Two rough pasts, betting on each other. That's a new kind of GTA pitch.
+  kind: opinion
+- text: Do you care more about Jason or Lucia? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar's narrative lead told TechRadar the main thing GTA 6 wants players to feel is connection, built around Jason and Lucia.
+tags: [GTA 6, Lucia, Jason, GTA 6 story, GTA VI, Rockstar Games, Leonida]

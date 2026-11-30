@@ -1,0 +1,35 @@
+id: 2026-11-30-gta6-biggest-firsts
+status: ready
+created: '2026-11-30'
+author: claude
+format: list
+title: "GTA 6's Biggest Firsts So Far"
+hook_text: GTA 6 KEEPS DOING IT FIRST
+theme: neon_night
+lines:
+- text: GTA 6 is barely out, and it already has a list of firsts.
+  kind: hook
+- text: First, the first video game soundtrack ever to top the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: text, big: CHART FIRST, small: BILLBOARD 200}
+- text: Next, Lucia. She's the first female lead in a mainline GTA since the series went 3D.
+  kind: claim
+  facts: [lucia_first_female_lead]
+- text: Then the launch itself. Midnight hits New Zealand first, so that's where the rollout started.
+  kind: claim
+  facts: [gta6_new_zealand_first]
+- text: On PlayStation, Sony says it set the all-time record for players online at the same time.
+  kind: claim
+  facts: [gta6_ps5_concurrency_hardware]
+  card: {type: text, big: ALL-TIME RECORD, small: PLAYSTATION CONCURRENT PLAYERS}
+- text: And Sony says 70% of brand-new PS5s played GTA 6 first.
+  kind: claim
+  facts: [gta6_ps5_concurrency_hardware]
+  card: {type: stat, big: 70%, small: NEW PS5S · FIRST GAME PLAYED}
+- text: Most games are lucky to get one headline like that. This one keeps stacking them.
+  kind: opinion
+- text: Which first surprised you most? Tell me below and follow for more GTA 6.
+  kind: cta
+description: From Billboard history to a PlayStation record, here are the firsts GTA 6 has already claimed.
+tags: [GTA 6, GTA 6 records, Billboard 200, Lucia, PlayStation, GTA VI, Rockstar Games]
