@@ -7,11 +7,11 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 705,
+   "views": 796,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 705.0,
-   "engagement": 0.0071,
+   "views_per_day": 796.0,
+   "engagement": 0.0063,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -53,10 +53,10 @@
   {
    "id": "2026-11-22-every-gta-lead-before-lucia",
    "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1044,
+   "views": 1045,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 160.6,
+   "views_per_day": 160.8,
    "engagement": 0.0201,
    "format": "list",
    "theme": "swamp_glow",
@@ -195,18 +195,18 @@
    "engagement": 0.0105
   },
   {
+   "name": "updates",
+   "videos": 3,
+   "median_views_per_day": 8.7,
+   "vs_channel": 0.31,
+   "engagement": 0.0138
+  },
+  {
    "name": "sales",
    "videos": 9,
    "median_views_per_day": 8.0,
    "vs_channel": 0.28,
    "engagement": 0.0201
-  },
-  {
-   "name": "updates",
-   "videos": 3,
-   "median_views_per_day": 7.3,
-   "vs_channel": 0.26,
-   "engagement": 0.0138
   },
   {
    "name": "records",
@@ -220,7 +220,7 @@
   {
    "name": "list",
    "videos": 4,
-   "median_views_per_day": 117.5,
+   "median_views_per_day": 117.6,
    "vs_channel": 4.16,
    "engagement": 0.0187
   },
@@ -255,15 +255,15 @@
   {
    "name": "qna",
    "videos": 6,
-   "median_views_per_day": 9.5,
-   "vs_channel": 0.34,
+   "median_views_per_day": 9.0,
+   "vs_channel": 0.32,
    "engagement": 0.0203
   },
   {
    "name": "news",
    "videos": 4,
-   "median_views_per_day": 6.3,
-   "vs_channel": 0.22,
+   "median_views_per_day": 7.0,
+   "vs_channel": 0.25,
    "engagement": 0.0222
   }
  ],
@@ -280,7 +280,7 @@
    "videos": 10,
    "median_views_per_day": 53.3,
    "vs_channel": 1.89,
-   "engagement": 0.007
+   "engagement": 0.0066
   },
   {
    "name": "sunset_drive",
@@ -310,7 +310,7 @@
    "videos": 12,
    "median_views_per_day": 41.2,
    "vs_channel": 1.46,
-   "engagement": 0.0056
+   "engagement": 0.0052
   },
   {
    "name": "medium (35-45 s)",
