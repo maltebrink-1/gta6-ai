@@ -100,25 +100,6 @@
    ]
   },
   {
-   "id": "2026-11-26-gta6-first-week-day-by-day",
-   "title": "GTA 6's First Week, Day by Day",
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.7,
-   "engagement": 0.0,
-   "format": "timeline",
-   "theme": "swamp_glow",
-   "length": "long (>45 s)",
-   "topics": [
-    "culture",
-    "records",
-    "release",
-    "sales",
-    "updates"
-   ]
-  },
-  {
    "id": "2026-11-25-gta6-car-theft-old-vs-new",
    "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
    "views": 3,
@@ -131,6 +112,22 @@
    "length": "medium (35-45 s)",
    "topics": [
     "world"
+   ]
+  },
+  {
+   "id": "2026-11-20-gta6-quick-answers",
+   "title": "GTA 6: Your Biggest Questions, Answered Fast",
+   "views": 11,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 1.3,
+   "engagement": 0.0,
+   "format": "qna",
+   "theme": "ocean_breeze",
+   "length": "short (<35 s)",
+   "topics": [
+    "characters",
+    "release"
    ]
   }
  ],
@@ -145,9 +142,9 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 55.4,
-   "vs_channel": 1.8,
-   "engagement": 0.0212
+   "median_views_per_day": 56.3,
+   "vs_channel": 1.83,
+   "engagement": 0.0209
   },
   {
    "name": "characters",
@@ -166,9 +163,9 @@
   {
    "name": "awards",
    "videos": 4,
-   "median_views_per_day": 41.1,
-   "vs_channel": 1.33,
-   "engagement": 0.0022
+   "median_views_per_day": 41.2,
+   "vs_channel": 1.34,
+   "engagement": 0.0021
   },
   {
    "name": "reviews",
@@ -187,7 +184,7 @@
   {
    "name": "release",
    "videos": 12,
-   "median_views_per_day": 26.0,
+   "median_views_per_day": 26.1,
    "vs_channel": 0.85,
    "engagement": 0.0068
   },
@@ -208,8 +205,8 @@
   {
    "name": "records",
    "videos": 2,
-   "median_views_per_day": 16.5,
-   "vs_channel": 0.53,
+   "median_views_per_day": 16.8,
+   "vs_channel": 0.54,
    "engagement": 0.0034
   },
   {
@@ -224,8 +221,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 110.0,
-   "vs_channel": 3.57,
+   "median_views_per_day": 111.3,
+   "vs_channel": 3.61,
    "engagement": 0.0138
   },
   {
@@ -238,8 +235,8 @@
   {
    "name": "spotlight",
    "videos": 8,
-   "median_views_per_day": 62.9,
-   "vs_channel": 2.04,
+   "median_views_per_day": 63.5,
+   "vs_channel": 2.06,
    "engagement": 0.0095
   },
   {
@@ -275,14 +272,14 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 59.9,
-   "vs_channel": 1.94,
+   "median_views_per_day": 60.5,
+   "vs_channel": 1.97,
    "engagement": 0.0289
   },
   {
    "name": "sunset_drive",
    "videos": 9,
-   "median_views_per_day": 36.9,
+   "median_views_per_day": 37.1,
    "vs_channel": 1.2,
    "engagement": 0.0138
   },
@@ -312,9 +309,9 @@
   {
    "name": "short (<35 s)",
    "videos": 10,
-   "median_views_per_day": 41.1,
-   "vs_channel": 1.33,
-   "engagement": 0.0122
+   "median_views_per_day": 41.2,
+   "vs_channel": 1.34,
+   "engagement": 0.0121
   },
   {
    "name": "medium (35-45 s)",
