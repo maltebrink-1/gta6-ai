@@ -67,19 +67,19 @@
    ]
   },
   {
-   "id": "2026-11-19-meet-lucia-and-jason",
-   "title": "Meet Lucia & Jason: GTA 6's Criminal Duo",
-   "views": 1131,
-   "likes": 27,
-   "comments": 3,
-   "views_per_day": 133.1,
-   "engagement": 0.0265,
-   "format": "spotlight",
-   "theme": "ocean_breeze",
+   "id": "2026-11-26-gta6-south-park-qna",
+   "title": "Why Is GTA 6 All Over South Park?",
+   "views": 206,
+   "likes": 5,
+   "comments": 1,
+   "views_per_day": 137.3,
+   "engagement": 0.0291,
+   "format": "qna",
+   "theme": "neon_night",
    "length": "short (<35 s)",
    "topics": [
     "characters",
-    "world"
+    "culture"
    ]
   }
  ],
@@ -133,18 +133,18 @@
  ],
  "topics": [
   {
+   "name": "culture",
+   "videos": 2,
+   "median_views_per_day": 69.3,
+   "vs_channel": 2.25,
+   "engagement": 0.0146
+  },
+  {
    "name": "history",
    "videos": 14,
    "median_views_per_day": 67.8,
    "vs_channel": 2.2,
    "engagement": 0.0192
-  },
-  {
-   "name": "culture",
-   "videos": 2,
-   "median_views_per_day": 66.0,
-   "vs_channel": 2.14,
-   "engagement": 0.0179
   },
   {
    "name": "characters",
@@ -221,8 +221,8 @@
   {
    "name": "qna",
    "videos": 3,
-   "median_views_per_day": 130.7,
-   "vs_channel": 4.24,
+   "median_views_per_day": 137.3,
+   "vs_channel": 4.46,
    "engagement": 0.0138
   },
   {
@@ -235,8 +235,8 @@
   {
    "name": "spotlight",
    "videos": 8,
-   "median_views_per_day": 64.1,
-   "vs_channel": 2.08,
+   "median_views_per_day": 64.3,
+   "vs_channel": 2.09,
    "engagement": 0.0095
   },
   {
@@ -274,7 +274,7 @@
    "videos": 4,
    "median_views_per_day": 66.2,
    "vs_channel": 2.15,
-   "engagement": 0.0287
+   "engagement": 0.0254
   },
   {
    "name": "sunset_drive",
@@ -293,9 +293,9 @@
   {
    "name": "swamp_glow",
    "videos": 10,
-   "median_views_per_day": 19.8,
-   "vs_channel": 0.64,
-   "engagement": 0.0128
+   "median_views_per_day": 20.1,
+   "vs_channel": 0.65,
+   "engagement": 0.0126
   },
   {
    "name": "ocean_breeze",
@@ -318,8 +318,8 @@
    "videos": 25,
    "median_views_per_day": 26.2,
    "vs_channel": 0.85,
-   "engagement": 0.0147
+   "engagement": 0.0143
   }
  ],
- "advice": "Lean into topics history, culture and formats qna, list for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics culture, history and formats qna, list for 3 of 4 scripts; use the 4th for something new."
 }
