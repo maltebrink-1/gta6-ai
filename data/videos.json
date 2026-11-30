@@ -1570,6 +1570,172 @@
       "theme": "swamp_glow",
       "title": "The Gran Turismo Racer Behind GTA 6's Driving",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-27-gta6-album-number-one": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-30T11:12:58+00:00",
+      "duration": 34.99,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_aria_no1",
+        "gta6_the_album",
+        "gta6_album_artists",
+        "gta6_justice_score"
+      ],
+      "format": "list",
+      "id": "2026-11-27-gta6-album-number-one",
+      "platforms": {
+        "youtube": {
+          "id": "9fwoRCEfYjo",
+          "privacy": "public",
+          "published_at": "2026-11-30T11:18:55+00:00",
+          "url": "https://youtube.com/shorts/9fwoRCEfYjo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 77.9,
+      "rendered_at": "2026-11-30T11:12:58+00:00",
+      "review": {
+        "decision": null,
+        "issue": 37,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-album-number-one-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-album-number-one.mp4"
+      },
+      "script": "content/scripts/2026-11-27-gta6-album-number-one.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-27-gta6-criminal-profile-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-30T11:14:41+00:00",
+      "duration": 34.68,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_criminal_profile"
+      ],
+      "format": "qna",
+      "id": "2026-11-27-gta6-criminal-profile-qna",
+      "platforms": {
+        "youtube": {
+          "id": "xZiHgtrdefA",
+          "privacy": "scheduled",
+          "published_at": "2026-11-30T11:18:57+00:00",
+          "scheduled_for": "2026-11-30T11:48:55Z",
+          "url": "https://youtube.com/shorts/xZiHgtrdefA"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 95.4,
+      "rendered_at": "2026-11-30T11:14:41+00:00",
+      "review": {
+        "decision": null,
+        "issue": 38,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-criminal-profile-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-criminal-profile-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-27-gta6-criminal-profile-qna.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Criminal Profile: What Is It Tracking?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-27-gta6-sold-consoles-before-launch": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-30T11:16:39+00:00",
+      "duration": 42.31,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_console_sales_surge",
+        "gta6_release_date",
+        "gta6_prerelease_units",
+        "gta6_ps5_players"
+      ],
+      "format": "qna",
+      "id": "2026-11-27-gta6-sold-consoles-before-launch",
+      "platforms": {
+        "youtube": {
+          "id": "eLHqobNrGHE",
+          "privacy": "scheduled",
+          "published_at": "2026-11-30T11:19:00+00:00",
+          "scheduled_for": "2026-11-30T12:18:55Z",
+          "url": "https://youtube.com/shorts/eLHqobNrGHE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 111.6,
+      "rendered_at": "2026-11-30T11:16:39+00:00",
+      "review": {
+        "decision": null,
+        "issue": 39,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-sold-consoles-before-launch-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-27-gta6-sold-consoles-before-launch.mp4"
+      },
+      "script": "content/scripts/2026-11-27-gta6-sold-consoles-before-launch.yaml",
+      "status": "published",
+      "theme": "swamp_glow",
+      "title": "Was GTA 6 Selling Consoles Before It Even Came Out?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-28-can-gta6-catch-gta5-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-11-30T11:18:48+00:00",
+      "duration": 44.38,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_day_one_sales",
+        "gta5_sales",
+        "gta5_pc_gap",
+        "gta6_prerelease_units",
+        "gta5_24h_record",
+        "gta6_no_pc_date"
+      ],
+      "format": "qna",
+      "id": "2026-11-28-can-gta6-catch-gta5-qna",
+      "platforms": {
+        "youtube": {
+          "id": "jNgjHy4Fj0E",
+          "privacy": "scheduled",
+          "published_at": "2026-11-30T11:19:02+00:00",
+          "scheduled_for": "2026-11-30T12:48:55Z",
+          "url": "https://youtube.com/shorts/jNgjHy4Fj0E"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 122.1,
+      "rendered_at": "2026-11-30T11:18:48+00:00",
+      "review": {
+        "decision": null,
+        "issue": 40,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-can-gta6-catch-gta5-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-can-gta6-catch-gta5-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-28-can-gta6-catch-gta5-qna.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Can GTA 6 Ever Catch GTA 5's Sales?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
