@@ -7,10 +7,10 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 807,
+   "views": 812,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 538.0,
+   "views_per_day": 541.3,
    "engagement": 0.0062,
    "format": "list",
    "theme": "wanted_level",
@@ -132,18 +132,18 @@
  ],
  "topics": [
   {
+   "name": "culture",
+   "videos": 2,
+   "median_views_per_day": 53.6,
+   "vs_channel": 2.38,
+   "engagement": 0.0115
+  },
+  {
    "name": "history",
    "videos": 15,
    "median_views_per_day": 53.1,
    "vs_channel": 2.35,
    "engagement": 0.0201
-  },
-  {
-   "name": "culture",
-   "videos": 2,
-   "median_views_per_day": 49.8,
-   "vs_channel": 2.21,
-   "engagement": 0.0124
   },
   {
    "name": "characters",
@@ -257,7 +257,7 @@
    "videos": 6,
    "median_views_per_day": 8.7,
    "vs_channel": 0.38,
-   "engagement": 0.0193
+   "engagement": 0.0185
   },
   {
    "name": "news",
@@ -271,9 +271,9 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 52.6,
-   "vs_channel": 2.33,
-   "engagement": 0.0233
+   "median_views_per_day": 56.4,
+   "vs_channel": 2.5,
+   "engagement": 0.0224
   },
   {
    "name": "wanted_level",
@@ -320,5 +320,5 @@
    "engagement": 0.0174
   }
  ],
- "advice": "Lean into topics history, culture and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics culture, history and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
