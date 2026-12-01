@@ -1,0 +1,30 @@
+id: 2026-12-01-the-movie-behind-jason-duval
+status: ready
+created: '2026-12-01'
+author: claude
+format: spotlight
+title: "The 1972 Movie Behind GTA 6's Jason Duval"
+hook_text: JASON HAS A MOVIE TWIN
+theme: wanted_level
+lines:
+- text: GTA 6's quietest lead has a surprising movie inspiration.
+  kind: hook
+- text: Rockstar's narrative lead told Destructoid Jason was inspired by Steve McQueen in the 1972 movie The Getaway.
+  kind: claim
+  facts: [jason_the_getaway]
+  card: {type: text, big: THE GETAWAY, small: 1972 · STEVE MCQUEEN}
+- text: He also told Destructoid that research into military veterans, including former Army Rangers, shaped Jason.
+  kind: claim
+  facts: [jason_the_getaway]
+- text: That lines up with Rockstar's bio, which describes Jason as an Army veteran who ended up working for drug runners in the Keys.
+  kind: claim
+  facts: [jason_backstory]
+- text: And Rockstar's narrative boss told TechRadar they want you to believe in Jason and Lucia's relationship.
+  kind: claim
+  facts: [gta6_narrative_connection]
+- text: A GTA lead who says less and means more? That's a bold swap.
+  kind: opinion
+- text: Quiet Jason or a loudmouth lead? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar's narrative lead told Destructoid that Jason Duval was shaped by Steve McQueen in 1972's The Getaway and by research into veterans.
+tags: [GTA 6, Jason Duval, The Getaway, Steve McQueen, GTA 6 characters, GTA VI, Rockstar Games]

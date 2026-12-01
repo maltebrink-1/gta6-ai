@@ -1,0 +1,34 @@
+id: 2026-12-01-why-gta6-casinos-are-locked
+status: ready
+created: '2026-12-01'
+author: claude
+format: explainer
+title: "Why You Can't Enter GTA 6's Casinos"
+hook_text: WHY ARE THE CASINOS LOCKED?
+theme: ocean_breeze
+lines:
+- text: Those GTA 6 casinos you can't walk into? Here's why.
+  kind: hook
+- text: Rockstar's VP of design told Kotaku Jason and Lucia's story wasn't the right place for gambling.
+  kind: claim
+  facts: [gta6_map_long_term]
+  card: {type: text, big: NO GAMBLING, small: NOT IN THIS STORY}
+- text: He also told Kotaku the map was built for the long term.
+  kind: claim
+  facts: [gta6_map_long_term]
+- text: And he told Kotaku a few areas give Rockstar options in the future.
+  kind: claim
+  facts: [gta6_map_long_term]
+  card: {type: text, big: BUILT TO LAST, small: STEPHEN DONKIN · ROCKSTAR}
+- text: To be clear, nothing in that Kotaku interview announces new content or a date.
+  kind: claim
+  facts: [gta6_map_long_term]
+- text: That map is Leonida, a fictional state that's home to Vice City.
+  kind: claim
+  facts: [gta6_setting]
+- text: Until Rockstar says more, treat those casinos as a mystery, not a promise.
+  kind: opinion
+- text: What should Rockstar open up first? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar's VP of design told Kotaku that GTA 6's story wasn't the place for gambling and that the map was built for the long term.
+tags: [GTA 6, GTA 6 map, Leonida, Vice City, GTA 6 casino, GTA VI, Rockstar Games]

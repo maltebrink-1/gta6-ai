@@ -1,0 +1,36 @@
+id: 2026-12-01-justice-gta6-score-what-to-know
+status: ready
+created: '2026-12-01'
+author: claude
+format: list
+title: "GTA 6's Second Album Is Coming. Here's What to Know"
+hook_text: ANOTHER GTA 6 ALBUM
+theme: wanted_level
+lines:
+- text: Rockstar says GTA 6 has a second album on the way.
+  kind: hook
+  facts: [gta6_justice_score]
+- text: One. Rockstar says the original score, by the French duo Justice, drops December 11th with 30 tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+  card: {type: date, big: DEC 11, small: JUSTICE · ORIGINAL SCORE}
+- text: Two. Justice already dropped a preview track called Pusher, featuring Gesaffelstein.
+  kind: claim
+  facts: [gta6_justice_pusher]
+  card: {type: text, big: PUSHER, small: FEAT. GESAFFELSTEIN}
+- text: Three. Pusher came out on October 29th, and it runs about seven minutes.
+  kind: claim
+  facts: [gta6_justice_pusher]
+- text: Four. The score is separate from The Album, the 34-track collection made with Atlantic Records.
+  kind: claim
+  facts: [gta6_justice_pusher, gta6_the_album]
+- text: Five. That album just debuted at number one on the Billboard 200, a first for any game soundtrack.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: text, big: '#1', small: BILLBOARD 200}
+- text: Can the score follow it up the charts? I'd love to see it.
+  kind: opinion
+- text: Score or songs, which are you streaming? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Justice's GTA 6 Original Score arrives December 11 with 30 tracks, after the preview single Pusher featuring Gesaffelstein.
+tags: [GTA 6, GTA 6 soundtrack, Justice, Gesaffelstein, Pusher, GTA 6 score, GTA VI, Rockstar Games]

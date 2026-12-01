@@ -1,0 +1,35 @@
+id: 2026-12-01-how-rockstar-wrote-gta6-criminals
+status: ready
+created: '2026-12-01'
+author: claude
+format: list
+title: "How Rockstar Wrote Criminals You Still Root For"
+hook_text: BAD PEOPLE, GOOD WRITING
+theme: sunset_drive
+lines:
+- text: How do you write criminals players still root for?
+  kind: hook
+- text: One. A Rockstar writer told TechRadar that Florida's real crime headlines were the starting point.
+  kind: claim
+  facts: [gta6_writer_florida_crime]
+  card: {type: text, big: FLORIDA, small: THE STARTING POINT}
+- text: Makes sense, since Leonida is widely seen as Rockstar's version of Florida.
+  kind: claim
+  facts: [leonida_is_florida]
+- text: Two. He told TechRadar that Joan Didion's book Miami was an early inspiration.
+  kind: claim
+  facts: [gta6_writer_florida_crime]
+  card: {type: text, big: MIAMI, small: JOAN DIDION}
+- text: Three. He told TechRadar most of the main characters are full-blown criminals, but also decent human beings.
+  kind: claim
+  facts: [gta6_writer_florida_crime]
+- text: Four. The game tracks your crimes too, with a Criminal Profile that runs from professional all the way to psycho.
+  kind: claim
+  facts: [gta6_criminal_profile]
+  card: {type: text, big: PROFESSIONAL → PSYCHO, small: CRIMINAL PROFILE}
+- text: Bad people you still care about? That's the hardest trick in writing.
+  kind: opinion
+- text: Who's the best GTA 6 character so far? Tell me below and follow for more GTA 6.
+  kind: cta
+description: A Rockstar writer told TechRadar that Florida crime headlines and Joan Didion's Miami shaped GTA 6's criminal characters.
+tags: [GTA 6, GTA 6 characters, Leonida, Florida, GTA 6 story, GTA VI, Rockstar Games]

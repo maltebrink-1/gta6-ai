@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-11-26        # re-verified 2026-11-26: still no PC date; Take-Two says PC news will come from Rockstar
+    as_of: 2026-12-01        # re-verified 2026-12-01: still no official PC date; only unofficial fan ports (hit by Take-Two takedowns)
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -76,6 +76,9 @@ facts:
         publisher: PC Gamer
       - url: https://allthings.how/gta-6-release-date/
         publisher: AllThings.How
+      - url: https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/
+        publisher: Dexerto
+        date: 2026-12-01
       - url: https://tech.yahoo.com/gaming/breaking-news/article/gta-6-is-out-now-and-officially-ready-to-play-everything-you-need-to-know-about-the-rockstar-game-launch-including-reviews-pricing-story-mode-and-more-050048410.html
         publisher: Yahoo Tech
 
@@ -1132,3 +1135,79 @@ facts:
         publisher: TechRadar
       - url: https://tech.yahoo.com/gaming/articles/playing-gta-6-main-thing-100000491.html
         publisher: Yahoo Tech (syndicating TechRadar)
+
+  # ── Added 2026-12-01 ───────────────────────────────────────────────────────
+  - id: jason_the_getaway
+    claim: "Rupert Humphries, Rockstar's narrative lead, told Destructoid that Jason Duval's quiet, reserved manner was inspired by Steve McQueen in the 1972 crime film The Getaway, and by Rockstar's research into military veterans, including former Army Rangers."
+    say:
+      - "Rockstar's narrative lead told Destructoid Jason was inspired by Steve McQueen in the 1972 movie The Getaway."
+      - "He said research into military veterans shaped Jason too."
+    status: reported
+    attribution: Destructoid
+    category: characters
+    as_of: 2026-12-01
+    recheck_days: 180
+    sources:
+      - url: https://www.destructoid.com/gta-6-jason-nonchalant-1970s-heist-movie-inspiration/
+        publisher: Destructoid
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6s-narrative-lead-says-jasons-reserved-demeanor-was-inspired-by-a-1972-crime-movie-and-research-we-were-doing-around-veterans/
+        publisher: GamesRadar+
+      - url: https://mixed-news.com/en/gta-6-jason-duval-getaway-steve-mcqueen-inspiration/
+        publisher: MIXED
+
+  - id: gta6_writer_florida_crime
+    claim: "In developer notes shared with TechRadar Gaming (published December 1, 2026), Rockstar writer Michael Waife said Florida's prolific, headline-grabbing criminal activity was a starting point for researching GTA VI's characters, that Joan Didion's book Miami was an early inspiration, and that most of the main characters are 'undeniably reprehensible on paper, full-blown criminals, but also decent human beings.'"
+    say:
+      - "A Rockstar writer told TechRadar that Florida's real crime headlines were the starting point."
+      - "He told TechRadar Joan Didion's book Miami was an early inspiration."
+      - "He told TechRadar most of the main characters are full-blown criminals, but also decent human beings."
+    status: reported
+    attribution: TechRadar
+    category: characters
+    as_of: 2026-12-01
+    recheck_days: 180
+    sources:
+      - url: https://www.techradar.com/gaming/gta-6-game-writer-says-the-prolific-and-headline-grabbing-criminal-activity-of-florida-was-a-starting-point-for-research-but-while-the-npcs-are-undeniably-reprehensible-on-paper-its-important-how-they-resonate
+        publisher: TechRadar
+        date: 2026-12-01
+      - url: https://www.dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936/
+        publisher: Dexerto
+
+  - id: gta6_justice_pusher
+    claim: "'Pusher', a roughly seven-minute track by Justice featuring Gesaffelstein from Grand Theft Auto VI: Original Score, was released as a preview single on October 29, 2026. It is part of Justice's score, not GTA VI: The Album."
+    say:
+      - "Justice already dropped a preview track called Pusher, featuring Gesaffelstein."
+      - "Pusher came out on October 29th, and it runs about seven minutes."
+    status: confirmed
+    category: music
+    as_of: 2026-12-01
+    recheck_days: 365
+    sources:
+      - url: https://stereogum.com/2515856/justice-gesaffelstein-pusher-grand-theft-auto-vi-soundtrack-score/music
+        publisher: Stereogum
+        date: 2026-10-29
+      - url: https://djmag.com/news/listen-justice-and-gesaffelsteins-new-track-gta-vi-soundtrack-pusher
+        publisher: DJ Mag
+      - url: https://www.beatportal.com/articles/1705765-justice-tap-gesaffelstein-for-first-collab-pusher-ahead-of-gta-vi-score-album
+        publisher: Beatportal
+      - url: https://worthplaying.com/article/2026/10/29/news/151310-grand-theft-auto-vi-original-score-album-by-justice-arrives-in-december-drops-new-instrumental-pusher-ft-gesaffelstein/
+        publisher: WorthPlaying
+
+  - id: gta6_map_long_term
+    claim: "Rockstar VP of design Stephen Donkin told Kotaku that GTA VI's map 'has been built for the long term', that a few areas of the map 'give us options in the future should we have a gameplay or narrative need for them', and that Jason and Lucia's story didn't feel like the right place to introduce gambling, which is why the map's casinos can't be entered. Rockstar has not announced any specific future content."
+    say:
+      - "Rockstar's VP of design told Kotaku the map was built for the long term."
+      - "He told Kotaku a few areas give Rockstar options in the future."
+      - "He told Kotaku Jason and Lucia's story wasn't the right place for gambling."
+    status: reported
+    attribution: Kotaku
+    category: world
+    as_of: 2026-12-01
+    recheck_days: 60
+    sources:
+      - url: https://engadget.com/2321545/rockstar-says-that-gta-6s-map-has-room-to-expand-for-future-storylines/
+        publisher: Engadget (reporting Kotaku's interview)
+      - url: https://www.slashgear.com/2322165/gta-6-map-has-room-for-future-expansion-says-rockstar-games/
+        publisher: SlashGear
+      - url: https://www.bgr.com/2322389/gta-6-future-content-explained-rockstar/
+        publisher: BGR
