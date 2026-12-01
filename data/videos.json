@@ -1736,6 +1736,170 @@
       "theme": "sunset_drive",
       "title": "Can GTA 6 Ever Catch GTA 5's Sales?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-28-gta6-built-by-hand": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-01T12:10:45+00:00",
+      "duration": 41.04,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_no_generative_ai",
+        "gta6_setting",
+        "gta6_wildlife_count",
+        "gta_series_start"
+      ],
+      "format": "spotlight",
+      "id": "2026-11-28-gta6-built-by-hand",
+      "platforms": {
+        "youtube": {
+          "id": "F9xxnDFS7Mw",
+          "privacy": "public",
+          "published_at": "2026-12-01T12:16:34+00:00",
+          "url": "https://youtube.com/shorts/F9xxnDFS7Mw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 98.2,
+      "rendered_at": "2026-12-01T12:10:45+00:00",
+      "review": {
+        "decision": null,
+        "issue": 41,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-gta6-built-by-hand-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-gta6-built-by-hand.mp4"
+      },
+      "script": "content/scripts/2026-11-28-gta6-built-by-hand.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 Was Built Without Generative AI, Says Take-Two",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-28-rockstar-union-vote": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-01T12:12:32+00:00",
+      "duration": 35.41,
+      "engine": "kokoro",
+      "fact_ids": [
+        "rockstar_union_vote",
+        "gta6_release_date"
+      ],
+      "format": "news",
+      "id": "2026-11-28-rockstar-union-vote",
+      "platforms": {
+        "youtube": {
+          "id": "hFKheOg7-Yw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-01T12:16:36+00:00",
+          "scheduled_for": "2026-12-01T12:46:34Z",
+          "url": "https://youtube.com/shorts/hFKheOg7-Yw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 99.0,
+      "rendered_at": "2026-12-01T12:12:32+00:00",
+      "review": {
+        "decision": null,
+        "issue": 42,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-rockstar-union-vote-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-rockstar-union-vote.mp4"
+      },
+      "script": "content/scripts/2026-11-28-rockstar-union-vote.yaml",
+      "status": "published",
+      "theme": "swamp_glow",
+      "title": "Rockstar's UK Staff Just Voted No on a Union",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-28-why-no-mission-replay-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-01T12:14:31+00:00",
+      "duration": 37.1,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_no_mission_replay",
+        "gta6_mission_replay_reason",
+        "gta6_criminal_profile"
+      ],
+      "format": "qna",
+      "id": "2026-11-28-why-no-mission-replay-qna",
+      "platforms": {
+        "youtube": {
+          "id": "4hk1bRt36aw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-01T12:16:38+00:00",
+          "scheduled_for": "2026-12-01T13:16:34Z",
+          "url": "https://youtube.com/shorts/4hk1bRt36aw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 112.2,
+      "rendered_at": "2026-12-01T12:14:31+00:00",
+      "review": {
+        "decision": null,
+        "issue": 43,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-why-no-mission-replay-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-28-why-no-mission-replay-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-28-why-no-mission-replay-qna.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Why Can't You Replay Missions in GTA 6?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-29-did-gta6-sell-53-million-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-01T12:16:28+00:00",
+      "duration": 45.56,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_alinea_first_week",
+        "gta6_prerelease_units",
+        "gta6_day_one_sales",
+        "gta5_24h_record"
+      ],
+      "format": "qna",
+      "id": "2026-11-29-did-gta6-sell-53-million-qna",
+      "platforms": {
+        "youtube": {
+          "id": "16er32UfmhA",
+          "privacy": "scheduled",
+          "published_at": "2026-12-01T12:16:40+00:00",
+          "scheduled_for": "2026-12-01T13:46:34Z",
+          "url": "https://youtube.com/shorts/16er32UfmhA"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 110.1,
+      "rendered_at": "2026-12-01T12:16:28+00:00",
+      "review": {
+        "decision": null,
+        "issue": 44,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-did-gta6-sell-53-million-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-did-gta6-sell-53-million-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-29-did-gta6-sell-53-million-qna.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
