@@ -53,10 +53,10 @@
   {
    "id": "2026-11-22-every-gta-lead-before-lucia",
    "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1045,
+   "views": 1044,
    "likes": 19,
    "comments": 2,
-   "views_per_day": 139.3,
+   "views_per_day": 139.2,
    "engagement": 0.0201,
    "format": "list",
    "theme": "swamp_glow",
@@ -99,27 +99,12 @@
    ]
   },
   {
-   "id": "2026-11-28-why-no-mission-replay-qna",
-   "title": "Why Can't You Replay Missions in GTA 6?",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
-   "format": "qna",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "world"
-   ]
-  },
-  {
    "id": "2026-11-29-did-gta6-sell-53-million-qna",
    "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 1.0,
    "engagement": 0.0,
    "format": "qna",
    "theme": "neon_night",
@@ -127,6 +112,21 @@
    "topics": [
     "history",
     "sales"
+   ]
+  },
+  {
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 1.1,
+   "engagement": 0.0,
+   "format": "versus",
+   "theme": "swamp_glow",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "world"
    ]
   }
  ],
@@ -181,6 +181,13 @@
    "engagement": 0.0101
   },
   {
+   "name": "world",
+   "videos": 9,
+   "median_views_per_day": 10.0,
+   "vs_channel": 0.62,
+   "engagement": 0.0
+  },
+  {
    "name": "sales",
    "videos": 10,
    "median_views_per_day": 10.0,
@@ -202,17 +209,10 @@
    "engagement": 0.0138
   },
   {
-   "name": "world",
-   "videos": 9,
-   "median_views_per_day": 8.7,
-   "vs_channel": 0.54,
-   "engagement": 0.0
-  },
-  {
    "name": "culture",
    "videos": 4,
-   "median_views_per_day": 5.5,
-   "vs_channel": 0.34,
+   "median_views_per_day": 7.5,
+   "vs_channel": 0.46,
    "engagement": 0.0
   }
  ],
@@ -220,7 +220,7 @@
   {
    "name": "list",
    "videos": 4,
-   "median_views_per_day": 102.9,
+   "median_views_per_day": 102.8,
    "vs_channel": 6.33,
    "engagement": 0.0187
   },
@@ -262,8 +262,8 @@
   {
    "name": "news",
    "videos": 5,
-   "median_views_per_day": 4.8,
-   "vs_channel": 0.3,
+   "median_views_per_day": 5.0,
+   "vs_channel": 0.31,
    "engagement": 0.0217
   }
  ],
@@ -322,8 +322,8 @@
   {
    "name": "long (>45 s)",
    "videos": 2,
-   "median_views_per_day": 1.8,
-   "vs_channel": 0.11,
+   "median_views_per_day": 2.3,
+   "vs_channel": 0.14,
    "engagement": 0.0
   }
  ],
