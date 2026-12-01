@@ -7,10 +7,10 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 812,
+   "views": 813,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 541.3,
+   "views_per_day": 542.0,
    "engagement": 0.0062,
    "format": "list",
    "theme": "wanted_level",
@@ -134,9 +134,9 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 53.6,
-   "vs_channel": 2.38,
-   "engagement": 0.0115
+   "median_views_per_day": 54.2,
+   "vs_channel": 2.4,
+   "engagement": 0.0114
   },
   {
    "name": "history",
@@ -183,22 +183,22 @@
   {
    "name": "release",
    "videos": 14,
-   "median_views_per_day": 10.8,
-   "vs_channel": 0.48,
+   "median_views_per_day": 11.2,
+   "vs_channel": 0.5,
    "engagement": 0.0105
   },
   {
    "name": "world",
    "videos": 7,
-   "median_views_per_day": 10.4,
-   "vs_channel": 0.46,
+   "median_views_per_day": 10.8,
+   "vs_channel": 0.48,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 9,
-   "median_views_per_day": 10.0,
-   "vs_channel": 0.44,
+   "median_views_per_day": 10.7,
+   "vs_channel": 0.47,
    "engagement": 0.0201
   },
   {
@@ -229,7 +229,7 @@
    "videos": 8,
    "median_views_per_day": 49.7,
    "vs_channel": 2.2,
-   "engagement": 0.0095
+   "engagement": 0.0094
   },
   {
    "name": "timeline",
@@ -246,18 +246,18 @@
    "engagement": 0.0173
   },
   {
+   "name": "qna",
+   "videos": 6,
+   "median_views_per_day": 9.7,
+   "vs_channel": 0.43,
+   "engagement": 0.0183
+  },
+  {
    "name": "explainer",
    "videos": 3,
    "median_views_per_day": 8.7,
    "vs_channel": 0.39,
    "engagement": 0.0361
-  },
-  {
-   "name": "qna",
-   "videos": 6,
-   "median_views_per_day": 8.7,
-   "vs_channel": 0.38,
-   "engagement": 0.0185
   },
   {
    "name": "news",
@@ -271,9 +271,9 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 56.4,
-   "vs_channel": 2.5,
-   "engagement": 0.0224
+   "median_views_per_day": 57.0,
+   "vs_channel": 2.53,
+   "engagement": 0.0222
   },
   {
    "name": "wanted_level",
