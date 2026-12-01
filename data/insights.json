@@ -7,11 +7,11 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 800,
+   "views": 808,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 533.3,
-   "engagement": 0.0063,
+   "views_per_day": 538.7,
+   "engagement": 0.0062,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -144,7 +144,7 @@
   {
    "name": "culture",
    "videos": 2,
-   "median_views_per_day": 46.8,
+   "median_views_per_day": 47.0,
    "vs_channel": 2.08,
    "engagement": 0.0129
   },
@@ -186,8 +186,8 @@
   {
    "name": "release",
    "videos": 14,
-   "median_views_per_day": 10.2,
-   "vs_channel": 0.45,
+   "median_views_per_day": 10.8,
+   "vs_channel": 0.48,
    "engagement": 0.0105
   },
   {
@@ -200,22 +200,22 @@
   {
    "name": "sales",
    "videos": 9,
-   "median_views_per_day": 8.7,
-   "vs_channel": 0.39,
+   "median_views_per_day": 10.0,
+   "vs_channel": 0.44,
    "engagement": 0.0201
   },
   {
    "name": "updates",
    "videos": 3,
-   "median_views_per_day": 6.0,
-   "vs_channel": 0.27,
+   "median_views_per_day": 5.6,
+   "vs_channel": 0.25,
    "engagement": 0.0138
   },
   {
    "name": "records",
    "videos": 3,
-   "median_views_per_day": 4.7,
-   "vs_channel": 0.21,
+   "median_views_per_day": 5.3,
+   "vs_channel": 0.24,
    "engagement": 0.0069
   }
  ],
@@ -258,15 +258,15 @@
   {
    "name": "qna",
    "videos": 6,
-   "median_views_per_day": 8.0,
-   "vs_channel": 0.35,
+   "median_views_per_day": 8.7,
+   "vs_channel": 0.38,
    "engagement": 0.0198
   },
   {
    "name": "news",
    "videos": 4,
-   "median_views_per_day": 5.4,
-   "vs_channel": 0.24,
+   "median_views_per_day": 5.2,
+   "vs_channel": 0.23,
    "engagement": 0.0222
   }
  ],
@@ -274,8 +274,8 @@
   {
    "name": "neon_night",
    "videos": 4,
-   "median_views_per_day": 50.8,
-   "vs_channel": 2.25,
+   "median_views_per_day": 51.0,
+   "vs_channel": 2.26,
    "engagement": 0.0238
   },
   {
@@ -313,7 +313,7 @@
    "videos": 12,
    "median_views_per_day": 34.8,
    "vs_channel": 1.55,
-   "engagement": 0.0051
+   "engagement": 0.005
   },
   {
    "name": "medium (35-45 s)",

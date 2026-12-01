@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "collected_at": "2026-11-30T23:12:09+00:00",
+ "collected_at": "2026-12-01T01:40:22+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
@@ -209,13 +209,13 @@
     "title": "GTA 6's First Week, Day by Day"
    },
    "0eqPjXSB0JE": {
-    "views": 232,
+    "views": 233,
     "likes": 5,
     "comments": 1,
     "title": "Why Is GTA 6 All Over South Park?"
    },
    "FAVzQEZpYw8": {
-    "views": 15,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "title": "One Week Later, GTA 6 Still Has a 99"
@@ -227,7 +227,7 @@
     "title": "The Gran Turismo Racer Behind GTA 6's Driving"
    },
    "9fwoRCEfYjo": {
-    "views": 800,
+    "views": 808,
     "likes": 5,
     "comments": 0,
     "title": "GTA 6's Album Just Went No. 1. Here's What's on It"
@@ -239,21 +239,61 @@
     "title": "GTA 6's Criminal Profile: What Is It Tracking?"
    },
    "eLHqobNrGHE": {
-    "views": 7,
+    "views": 8,
     "likes": 1,
     "comments": 0,
     "title": "Was GTA 6 Selling Consoles Before It Even Came Out?"
    },
    "jNgjHy4Fj0E": {
-    "views": 13,
+    "views": 15,
     "likes": 1,
     "comments": 0,
     "title": "Can GTA 6 Ever Catch GTA 5's Sales?"
    }
-  }
+  },
+  "daily": [
+   {
+    "day": "2026-11-24",
+    "views": 3005,
+    "likes": 44,
+    "comments": 2,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-25",
+    "views": 2743,
+    "likes": 44,
+    "comments": 0,
+    "subscribersGained": 2,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-26",
+    "views": 558,
+    "likes": 6,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-27",
+    "views": 265,
+    "likes": 4,
+    "comments": 0,
+    "subscribersGained": 1,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-11-28",
+    "views": 289,
+    "likes": 5,
+    "comments": 0,
+    "subscribersGained": 1,
+    "subscribersLost": 1
+   }
+  ]
  },
  "tiktok": null,
- "errors": [
-  "youtube analytics: analytics failed (HTTP 500)"
- ]
+ "errors": []
 }
