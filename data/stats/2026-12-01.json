@@ -1,12 +1,12 @@
 {
  "date": "2026-12-01",
- "collected_at": "2026-12-01T19:58:12+00:00",
+ "collected_at": "2026-12-01T21:57:10+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 13631,
+   "views": 13570,
    "videos": 44
   },
   "videos": {
@@ -185,7 +185,7 @@
     "title": "GTA 6's Awards Season, Date by Date"
    },
    "TAIWCMi-XmY": {
-    "views": 4,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder"
@@ -227,7 +227,7 @@
     "title": "The Gran Turismo Racer Behind GTA 6's Driving"
    },
    "9fwoRCEfYjo": {
-    "views": 813,
+    "views": 809,
     "likes": 5,
     "comments": 0,
     "title": "GTA 6's Album Just Went No. 1. Here's What's on It"
@@ -245,13 +245,13 @@
     "title": "Was GTA 6 Selling Consoles Before It Even Came Out?"
    },
    "jNgjHy4Fj0E": {
-    "views": 16,
+    "views": 18,
     "likes": 1,
     "comments": 0,
     "title": "Can GTA 6 Ever Catch GTA 5's Sales?"
    },
    "F9xxnDFS7Mw": {
-    "views": 11,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Was Built Without Generative AI, Says Take-Two"
@@ -263,7 +263,7 @@
     "title": "Rockstar's UK Staff Just Voted No on a Union"
    },
    "4hk1bRt36aw": {
-    "views": 4,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "title": "Why Can't You Replay Missions in GTA 6?"
@@ -313,6 +313,14 @@
     "views": 289,
     "likes": 5,
     "comments": 0,
+    "subscribersGained": 1,
+    "subscribersLost": 1
+   },
+   {
+    "day": "2026-11-29",
+    "views": 309,
+    "likes": 5,
+    "comments": 1,
     "subscribersGained": 1,
     "subscribersLost": 1
    }
