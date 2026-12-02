@@ -176,29 +176,29 @@
   {
    "name": "world",
    "videos": 9,
-   "median_views_per_day": 9.3,
-   "vs_channel": 0.69,
+   "median_views_per_day": 10.7,
+   "vs_channel": 0.79,
    "engagement": 0.0
   },
   {
    "name": "release",
    "videos": 15,
-   "median_views_per_day": 7.9,
+   "median_views_per_day": 8.0,
    "vs_channel": 0.59,
    "engagement": 0.0101
   },
   {
    "name": "culture",
    "videos": 4,
-   "median_views_per_day": 7.3,
-   "vs_channel": 0.54,
+   "median_views_per_day": 8.0,
+   "vs_channel": 0.59,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 10,
-   "median_views_per_day": 7.2,
-   "vs_channel": 0.53,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.56,
    "engagement": 0.0187
   },
   {
@@ -255,8 +255,8 @@
   {
    "name": "qna",
    "videos": 8,
-   "median_views_per_day": 7.2,
-   "vs_channel": 0.53,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.56,
    "engagement": 0.0069
   },
   {
@@ -278,8 +278,8 @@
   {
    "name": "sunset_drive",
    "videos": 12,
-   "median_views_per_day": 14.3,
-   "vs_channel": 1.06,
+   "median_views_per_day": 15.0,
+   "vs_channel": 1.11,
    "engagement": 0.016
   },
   {
@@ -315,8 +315,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 30,
-   "median_views_per_day": 12.0,
-   "vs_channel": 0.89,
+   "median_views_per_day": 12.3,
+   "vs_channel": 0.91,
    "engagement": 0.0158
   },
   {
