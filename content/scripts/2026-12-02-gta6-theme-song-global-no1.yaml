@@ -1,0 +1,35 @@
+id: 2026-12-02-gta6-theme-song-global-no1
+status: ready
+created: '2026-12-02'
+author: claude
+format: list
+title: "GTA 6's Big Song Just Hit No. 1 Outside the US"
+hook_text: GTA 6 SONG HITS NO. 1
+theme: wanted_level
+lines:
+- text: A GTA 6 song is now number one across the world.
+  kind: hook
+  facts: [gta6_flower_hurricane_global_no1]
+- text: One. Flower in a Hurricane just hit number one on Billboard's Global chart outside the US.
+  kind: claim
+  facts: [gta6_flower_hurricane_global_no1]
+  card: {type: text, big: '#1', small: BILLBOARD GLOBAL EXCL. U.S.}
+- text: Two. It pulled 29.4 million streams outside the US in one week.
+  kind: claim
+  facts: [gta6_flower_hurricane_global_no1]
+  card: {type: stat, big: 29.4M, small: STREAMS OUTSIDE THE US}
+- text: Three. On the full Global 200 it jumped to number two, behind Wham's Last Christmas.
+  kind: claim
+  facts: [gta6_flower_hurricane_global_no1]
+- text: Four. The song is by Justice, featuring Tame Impala, SZA and King Gizzard and the Lizard Wizard.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+- text: Five. It came out on October 15th, with GTA 6's launch trailer, and it's on the game's album.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+- text: Losing only to a Christmas classic in December? I'll call that a win.
+  kind: opinion
+- text: Is this the best song in GTA 6? Tell me below and follow for more.
+  kind: cta
+description: "Flower in a Hurricane by Justice, Tame Impala, SZA and King Gizzard & the Lizard Wizard hit No. 1 on Billboard's Global Excl. U.S. chart and No. 2 on the Global 200."
+tags: [GTA 6, Flower in a Hurricane, Justice, SZA, Tame Impala, GTA 6 soundtrack, Billboard, GTA VI]

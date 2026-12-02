@@ -1,0 +1,35 @@
+id: 2026-12-02-gta6-revived-carly-rae-jepsen
+status: ready
+created: '2026-12-02'
+author: claude
+format: spotlight
+title: "GTA 6 Just Brought Back a 2015 Pop Song"
+hook_text: GTA 6 REVIVED THIS SONG
+theme: neon_night
+lines:
+- text: GTA 6 just sent a 2015 pop song flying back up the charts.
+  kind: hook
+  facts: [gta6_run_away_with_me]
+- text: The song is Carly Rae Jepsen's Run Away With Me.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+  card: {type: text, big: RUN AWAY WITH ME, small: CARLY RAE JEPSEN · 2015}
+- text: A remix plays in the Chapter One mission Day Release, while you're playing as Lucia.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+- text: And the original is on the in-game radio station Flash FM.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+- text: Billboard says it hit 281,000 US streams on November 23rd, about 1,100% more than the day before launch.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+  card: {type: stat, big: '281,000', small: US STREAMS · NOV 23}
+- text: It's the same game whose album just topped the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Rockstar picking a deep-cut pop anthem for Lucia's big moment? That's perfect.
+  kind: opinion
+- text: Which GTA 6 song is stuck in your head? Tell me below and follow for more.
+  kind: cta
+description: A remix of Carly Rae Jepsen's 2015 song Run Away With Me plays in GTA 6's mission Day Release, and Billboard reports a huge US streaming jump.
+tags: [GTA 6, Carly Rae Jepsen, Run Away With Me, GTA 6 soundtrack, Lucia, Flash FM, GTA VI]

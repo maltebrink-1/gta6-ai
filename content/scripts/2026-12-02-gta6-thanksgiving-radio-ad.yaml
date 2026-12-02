@@ -1,0 +1,32 @@
+id: 2026-12-02-gta6-thanksgiving-radio-ad
+status: ready
+created: '2026-12-02'
+author: claude
+format: explainer
+title: "Wait, GTA 6 Knows It's Thanksgiving?"
+hook_text: GTA 6 DID THANKSGIVING
+theme: sunset_drive
+lines:
+- text: GTA 6's radio just did something nobody expected.
+  kind: hook
+- text: Players found a Thanksgiving radio ad on GTA 6's in-game station WKTT.
+  kind: claim
+  facts: [gta6_thanksgiving_radio_ad]
+  card: {type: text, big: WKTT, small: THANKSGIVING AD}
+- text: It's a spoof ad for a fake store called Uncle Jack's Liquor.
+  kind: claim
+  facts: [gta6_thanksgiving_radio_ad]
+- text: It turned up around Thanksgiving, about a week after the November 19th launch.
+  kind: claim
+  facts: [gta6_thanksgiving_radio_ad, gta6_release_date]
+- text: Here's the catch. Rockstar hasn't announced any holiday content, or explained how the ad got there.
+  kind: claim
+  facts: [gta6_thanksgiving_radio_ad]
+- text: So anything you hear about Christmas in Leonida is a guess, not news.
+  kind: opinion
+- text: A world that notices the calendar is a cool touch, though.
+  kind: opinion
+- text: Have you heard it yet? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Players found a Thanksgiving spoof ad for Uncle Jack's Liquor on GTA 6's in-game station WKTT. Rockstar hasn't announced any holiday content.
+tags: [GTA 6, GTA 6 Thanksgiving, GTA 6 radio, WKTT, Leonida, GTA VI, Rockstar Games]

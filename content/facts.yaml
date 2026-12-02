@@ -1211,3 +1211,97 @@ facts:
         publisher: SlashGear
       - url: https://www.bgr.com/2322389/gta-6-future-content-explained-rockstar/
         publisher: BGR
+
+  # ── Added 2026-12-02 ───────────────────────────────────────────────────────
+  - id: gta6_flower_hurricane_single
+    claim: "'Flower in a Hurricane', by Justice featuring Tame Impala, SZA and King Gizzard & the Lizard Wizard, was released on October 15, 2026, debuted with GTA VI's launch trailer, and is on Grand Theft Auto VI: The Album."
+    say:
+      - "Flower in a Hurricane is by Justice, featuring Tame Impala, SZA and King Gizzard and the Lizard Wizard."
+      - "It came out on October 15th, with GTA 6's launch trailer."
+    status: confirmed
+    category: music
+    as_of: 2026-12-02
+    recheck_days: 365
+    sources:
+      - url: https://stereogum.com/2514667/justice-score-gta-vi-share-tame-impala-sza-king-gizzard-collab-flower-in-a-hurricane/music
+        publisher: Stereogum
+        date: 2026-10-15
+      - url: https://au.variety.com/?p=41354
+        publisher: Variety Australia
+      - url: https://spinmagazine.com/2026/10/justice-gta-vi-soundtrack
+        publisher: SPIN
+
+  - id: gta6_flower_hurricane_global_no1
+    claim: "On Billboard's charts dated December 5, 2026 (tracking week November 20-26), 'Flower in a Hurricane' rose 12 places to No. 1 on the Billboard Global Excl. U.S. chart with 29.4 million streams outside the US, and jumped from No. 14 to No. 2 on the Billboard Global 200, behind Wham!'s 'Last Christmas'."
+    say:
+      - "Flower in a Hurricane just hit number one on Billboard's Global chart outside the US."
+      - "It pulled 29.4 million streams outside the US in one week."
+      - "On the full Global 200 it jumped to number two, behind Wham's Last Christmas."
+    status: confirmed
+    category: music
+    as_of: 2026-12-02
+    recheck_days: 30
+    sources:
+      - url: https://www.yahoo.com/entertainment/music/articles/flower-hurricane-gta-vi-wham-195712060.html
+        publisher: Billboard (via Yahoo Entertainment)
+      - url: https://www.inquisitr.com/wham-last-christmas-billboard-global-chart/
+        publisher: Inquisitr
+      - url: https://www.yahoo.com/entertainment/music/articles/grand-theft-auto-vi-ella-181822259.html
+        publisher: Billboard chart highlights (via Yahoo Entertainment)
+
+  - id: gta6_run_away_with_me
+    claim: "A remix of Carly Rae Jepsen's 2015 song 'Run Away With Me' plays in GTA VI's Chapter One mission 'Day Release', which is played as Lucia, and the original is on the in-game station Flash FM. According to Billboard (Luminate data), the song drew 281,000 US on-demand streams on November 23, 2026, about 1,100% more than the day before the game launched."
+    say:
+      - "A remix of Carly Rae Jepsen's Run Away With Me plays in the Chapter One mission Day Release, as Lucia."
+      - "The original is on the in-game station Flash FM."
+      - "Billboard says it hit 281,000 US streams on November 23rd, about 1,100% more than the day before launch."
+    status: confirmed
+    category: music
+    as_of: 2026-12-02
+    recheck_days: 90
+    sources:
+      - url: https://ca.billboard.com/music/pop/carly-rae-jepsen-gta-6
+        publisher: Billboard Canada
+      - url: https://www.nme.com/news/gaming-news/carly-rae-jepsen-run-away-with-me-grand-theft-auto-resurgence-3977027
+        publisher: NME
+      - url: https://www.yahoo.com/entertainment/music/articles/carly-rae-jepsens-run-away-215049644.html
+        publisher: Yahoo Entertainment
+      - url: https://en.wikipedia.org/wiki/Run_Away_with_Me
+        publisher: Wikipedia (2015 release year)
+
+  - id: gta6_couple_on_the_run_films
+    claim: "Rupert Humphries, Rockstar's senior vice president of narrative, told Game Informer (November 2026) that the team started by watching 'couple on the run' movies, and the ones that stuck were Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise and Out of Sight."
+    say:
+      - "Rockstar's narrative boss told Game Informer the team started by watching couple-on-the-run movies."
+      - "He told Game Informer the ones that stuck were Bonnie and Clyde, The Getaway, True Romance, Thelma and Louise and Out of Sight."
+    status: reported
+    attribution: Game Informer
+    category: characters
+    as_of: 2026-12-02
+    recheck_days: 180
+    sources:
+      - url: https://gameinformer.com/exclusive-interview/2026/11/19/exclusive-behind-the-romance-rockstar-talks-gtavis-jason-and-lucia
+        publisher: Game Informer
+        date: 2026-11-19
+      - url: https://insider-gaming.com/gta-6-devs-reveal-movie-inspirations-for-jason-and-lucia/
+        publisher: Insider Gaming
+      - url: https://www.levelup.com/en/news/these-movies-inspired-gta-6-lucia-and-jasons-story-is-based-on-pulp-fiction-bonnie-and-clyde-and-other-cinema-classics/
+        publisher: LevelUp
+
+  - id: gta6_thanksgiving_radio_ad
+    claim: "Around Thanksgiving (November 26, 2026), a week after launch, players found a satirical Thanksgiving radio ad for the fictional Uncle Jack's Liquor on GTA VI's in-game station WKTT, first reported by Game Informer. Rockstar has not said how it was added or announced any holiday content."
+    say:
+      - "Players found a Thanksgiving radio ad on GTA 6's in-game station WKTT."
+      - "It's a spoof ad for a fake store called Uncle Jack's Liquor."
+      - "Rockstar hasn't announced any holiday content."
+    status: confirmed
+    category: world
+    as_of: 2026-12-02
+    recheck_days: 30
+    sources:
+      - url: https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content
+        publisher: Push Square
+      - url: https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/
+        publisher: RockstarINTEL
+      - url: https://www.talkesport.com/gta-6/gta-6-thanksgiving-radio-ad-uncle-jacks-holiday-content/
+        publisher: TalkEsport

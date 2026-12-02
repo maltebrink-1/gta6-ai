@@ -1,0 +1,34 @@
+id: 2026-12-02-movies-behind-lucia-and-jason
+status: ready
+created: '2026-12-02'
+author: claude
+format: list
+title: "The Movies Rockstar Watched to Build Lucia and Jason"
+hook_text: GTA 6'S MOVIE NIGHT
+theme: neon_night
+lines:
+- text: GTA 6's leads started with a crime movie marathon.
+  kind: hook
+- text: Rockstar's narrative boss told Game Informer the team started by watching couple-on-the-run movies.
+  kind: claim
+  facts: [gta6_couple_on_the_run_films]
+- text: He told Game Informer the ones that stuck started with Bonnie and Clyde.
+  kind: claim
+  facts: [gta6_couple_on_the_run_films]
+  card: {type: text, big: BONNIE AND CLYDE, small: VIA GAME INFORMER}
+- text: Then The Getaway and True Romance, according to Game Informer.
+  kind: claim
+  facts: [gta6_couple_on_the_run_films]
+- text: And Game Informer says Thelma and Louise and Out of Sight made the list too.
+  kind: claim
+  facts: [gta6_couple_on_the_run_films]
+  card: {type: text, big: OUT OF SIGHT, small: THELMA AND LOUISE}
+- text: Put that next to the leads, Lucia Caminos and Jason Duval, and it clicks.
+  kind: claim
+  facts: [gta6_protagonists]
+- text: Every one of those is about outlaws sticking together. That's GTA 6 in a sentence.
+  kind: opinion
+- text: Which movie fits Lucia and Jason best? Tell me below and follow for more GTA 6.
+  kind: cta
+description: Rockstar's narrative chief told Game Informer which couple-on-the-run films shaped GTA 6's Lucia and Jason.
+tags: [GTA 6, Lucia, Jason Duval, Bonnie and Clyde, True Romance, GTA 6 characters, GTA VI, Rockstar Games]
