@@ -7,11 +7,11 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 811,
+   "views": 1046,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 324.4,
-   "engagement": 0.0086,
+   "views_per_day": 418.4,
+   "engagement": 0.0067,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -197,15 +197,15 @@
   {
    "name": "sales",
    "videos": 10,
-   "median_views_per_day": 7.6,
-   "vs_channel": 0.55,
+   "median_views_per_day": 7.8,
+   "vs_channel": 0.57,
    "engagement": 0.0187
   },
   {
    "name": "records",
    "videos": 3,
-   "median_views_per_day": 7.2,
-   "vs_channel": 0.52,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.55,
    "engagement": 0.0069
   },
   {
@@ -255,8 +255,8 @@
   {
    "name": "qna",
    "videos": 8,
-   "median_views_per_day": 7.6,
-   "vs_channel": 0.55,
+   "median_views_per_day": 7.8,
+   "vs_channel": 0.57,
    "engagement": 0.0069
   },
   {
@@ -273,7 +273,7 @@
    "videos": 11,
    "median_views_per_day": 22.3,
    "vs_channel": 1.62,
-   "engagement": 0.0069
+   "engagement": 0.0067
   },
   {
    "name": "sunset_drive",
@@ -310,7 +310,7 @@
    "videos": 12,
    "median_views_per_day": 30.2,
    "vs_channel": 2.19,
-   "engagement": 0.0063
+   "engagement": 0.0053
   },
   {
    "name": "medium (35-45 s)",
