@@ -2,16 +2,16 @@
  "generated": "2026-12-02",
  "published_videos": 48,
  "enough_data": true,
- "channel_median_views_per_day": 18.9,
+ "channel_median_views_per_day": 19.5,
  "top_videos": [
   {
    "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
    "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
-   "views": 437,
+   "views": 457,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 437.0,
-   "engagement": 0.0069,
+   "views_per_day": 457.0,
+   "engagement": 0.0066,
    "format": "spotlight",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-11-29-gta6-records-after-launch",
    "title": "GTA 6 Kept Winning After Launch Day",
-   "views": 168,
-   "likes": 2,
+   "views": 229,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 168.0,
-   "engagement": 0.0119,
+   "views_per_day": 229.0,
+   "engagement": 0.0044,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -55,11 +55,11 @@
   {
    "id": "2026-11-29-why-gta6-is-30fps-qna",
    "title": "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?",
-   "views": 150,
+   "views": 181,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 150.0,
-   "engagement": 0.0133,
+   "views_per_day": 181.0,
+   "engagement": 0.011,
    "format": "qna",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -116,19 +116,19 @@
    ]
   },
   {
-   "id": "2026-11-20-gta6-quick-answers",
-   "title": "GTA 6: Your Biggest Questions, Answered Fast",
-   "views": 11,
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 1.0,
+   "views_per_day": 0.7,
    "engagement": 0.0,
    "format": "qna",
-   "theme": "ocean_breeze",
-   "length": "short (<35 s)",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
    "topics": [
-    "characters",
-    "release"
+    "history",
+    "sales"
    ]
   }
  ],
@@ -136,63 +136,63 @@
   {
    "name": "music",
    "videos": 5,
-   "median_views_per_day": 127.0,
-   "vs_channel": 6.72,
-   "engagement": 0.0119
+   "median_views_per_day": 128.0,
+   "vs_channel": 6.58,
+   "engagement": 0.0078
   },
   {
    "name": "characters",
    "videos": 12,
    "median_views_per_day": 38.7,
-   "vs_channel": 2.05,
+   "vs_channel": 1.99,
    "engagement": 0.0192
   },
   {
    "name": "history",
    "videos": 18,
    "median_views_per_day": 34.2,
-   "vs_channel": 1.81,
+   "vs_channel": 1.76,
    "engagement": 0.0178
   },
   {
    "name": "awards",
    "videos": 5,
    "median_views_per_day": 33.2,
-   "vs_channel": 1.76,
+   "vs_channel": 1.71,
    "engagement": 0.0038
   },
   {
    "name": "reviews",
    "videos": 8,
    "median_views_per_day": 27.5,
-   "vs_channel": 1.45,
+   "vs_channel": 1.41,
    "engagement": 0.0207
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 18.2,
-   "vs_channel": 0.96,
+   "vs_channel": 0.94,
    "engagement": 0.0101
+  },
+  {
+   "name": "culture",
+   "videos": 5,
+   "median_views_per_day": 16.0,
+   "vs_channel": 0.82,
+   "engagement": 0.0
   },
   {
    "name": "records",
    "videos": 4,
    "median_views_per_day": 15.2,
-   "vs_channel": 0.8,
-   "engagement": 0.0094
+   "vs_channel": 0.78,
+   "engagement": 0.0057
   },
   {
    "name": "world",
    "videos": 9,
-   "median_views_per_day": 14.0,
-   "vs_channel": 0.74,
-   "engagement": 0.0
-  },
-  {
-   "name": "culture",
-   "videos": 5,
-   "median_views_per_day": 14.0,
+   "median_views_per_day": 14.3,
    "vs_channel": 0.74,
    "engagement": 0.0
   },
@@ -200,21 +200,21 @@
    "name": "release",
    "videos": 15,
    "median_views_per_day": 8.0,
-   "vs_channel": 0.42,
+   "vs_channel": 0.41,
    "engagement": 0.0101
   },
   {
    "name": "sales",
    "videos": 10,
    "median_views_per_day": 8.0,
-   "vs_channel": 0.42,
+   "vs_channel": 0.41,
    "engagement": 0.0187
   },
   {
    "name": "updates",
    "videos": 3,
    "median_views_per_day": 6.3,
-   "vs_channel": 0.33,
+   "vs_channel": 0.32,
    "engagement": 0.0138
   }
  ],
@@ -222,43 +222,43 @@
   {
    "name": "list",
    "videos": 6,
-   "median_views_per_day": 124.9,
-   "vs_channel": 6.61,
-   "engagement": 0.0146
+   "median_views_per_day": 125.4,
+   "vs_channel": 6.45,
+   "engagement": 0.0126
   },
   {
    "name": "spotlight",
    "videos": 10,
    "median_views_per_day": 40.0,
-   "vs_channel": 2.12,
-   "engagement": 0.0069
+   "vs_channel": 2.06,
+   "engagement": 0.0067
   },
   {
    "name": "timeline",
    "videos": 6,
    "median_views_per_day": 21.2,
-   "vs_channel": 1.12,
+   "vs_channel": 1.09,
    "engagement": 0.005
   },
   {
    "name": "versus",
    "videos": 9,
    "median_views_per_day": 19.6,
-   "vs_channel": 1.04,
+   "vs_channel": 1.01,
    "engagement": 0.0173
   },
   {
    "name": "qna",
    "videos": 9,
    "median_views_per_day": 8.0,
-   "vs_channel": 0.42,
-   "engagement": 0.0133
+   "vs_channel": 0.41,
+   "engagement": 0.011
   },
   {
    "name": "explainer",
    "videos": 3,
    "median_views_per_day": 7.9,
-   "vs_channel": 0.42,
+   "vs_channel": 0.41,
    "engagement": 0.0361
   },
   {
@@ -274,35 +274,35 @@
    "name": "neon_night",
    "videos": 7,
    "median_views_per_day": 79.4,
-   "vs_channel": 4.2,
+   "vs_channel": 4.08,
    "engagement": 0.0173
   },
   {
    "name": "wanted_level",
    "videos": 12,
    "median_views_per_day": 40.0,
-   "vs_channel": 2.12,
-   "engagement": 0.0068
+   "vs_channel": 2.06,
+   "engagement": 0.0056
   },
   {
    "name": "sunset_drive",
    "videos": 13,
    "median_views_per_day": 19.6,
-   "vs_channel": 1.04,
+   "vs_channel": 1.01,
    "engagement": 0.0138
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 10.3,
-   "vs_channel": 0.55,
+   "vs_channel": 0.53,
    "engagement": 0.0126
   },
   {
    "name": "ocean_breeze",
    "videos": 4,
    "median_views_per_day": 8.6,
-   "vs_channel": 0.45,
+   "vs_channel": 0.44,
    "engagement": 0.006
   }
  ],
@@ -311,21 +311,21 @@
    "name": "short (<35 s)",
    "videos": 14,
    "median_views_per_day": 45.5,
-   "vs_channel": 2.41,
-   "engagement": 0.0068
+   "vs_channel": 2.34,
+   "engagement": 0.0055
   },
   {
    "name": "medium (35-45 s)",
    "videos": 32,
-   "median_views_per_day": 15.8,
-   "vs_channel": 0.84,
+   "median_views_per_day": 17.1,
+   "vs_channel": 0.88,
    "engagement": 0.014
   },
   {
    "name": "long (>45 s)",
    "videos": 2,
-   "median_views_per_day": 2.0,
-   "vs_channel": 0.1,
+   "median_views_per_day": 1.6,
+   "vs_channel": 0.08,
    "engagement": 0.0
   }
  ],

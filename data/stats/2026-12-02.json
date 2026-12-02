@@ -1,12 +1,12 @@
 {
  "date": "2026-12-02",
- "collected_at": "2026-12-02T18:58:57+00:00",
+ "collected_at": "2026-12-02T21:05:14+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 13685,
+   "views": 13943,
    "videos": 48
   },
   "videos": {
@@ -251,7 +251,7 @@
     "title": "Can GTA 6 Ever Catch GTA 5's Sales?"
    },
    "F9xxnDFS7Mw": {
-    "views": 21,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Was Built Without Generative AI, Says Take-Two"
@@ -263,37 +263,37 @@
     "title": "Rockstar's UK Staff Just Voted No on a Union"
    },
    "4hk1bRt36aw": {
-    "views": 26,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "title": "Why Can't You Replay Missions in GTA 6?"
    },
    "16er32UfmhA": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?"
    },
    "OXHJSzrQ0ak": {
-    "views": 168,
-    "likes": 2,
+    "views": 229,
+    "likes": 1,
     "comments": 0,
     "title": "GTA 6 Kept Winning After Launch Day"
    },
    "yBnZ3PPVzF4": {
-    "views": 437,
+    "views": 457,
     "likes": 3,
     "comments": 0,
     "title": "Even Rockstar Thought GTA 6 Might Never Come Out"
    },
    "3z9JdFTWsvc": {
-    "views": 150,
+    "views": 181,
     "likes": 2,
     "comments": 0,
     "title": "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?"
    },
    "bPvSebcG7jM": {
-    "views": 127,
+    "views": 128,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6's Album Just Made Billboard History"
@@ -337,6 +337,14 @@
     "views": 309,
     "likes": 5,
     "comments": 1,
+    "subscribersGained": 1,
+    "subscribersLost": 1
+   },
+   {
+    "day": "2026-11-30",
+    "views": 947,
+    "likes": 7,
+    "comments": 0,
     "subscribersGained": 1,
     "subscribersLost": 1
    }
