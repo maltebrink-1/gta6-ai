@@ -1900,6 +1900,167 @@
       "theme": "neon_night",
       "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-29-gta6-records-after-launch": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-02T12:12:09+00:00",
+      "duration": 33.56,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_ps5_concurrency_hardware",
+        "gta6_album_aria_no1",
+        "gta6_game_awards_2026"
+      ],
+      "format": "list",
+      "id": "2026-11-29-gta6-records-after-launch",
+      "platforms": {
+        "youtube": {
+          "id": "OXHJSzrQ0ak",
+          "privacy": "public",
+          "published_at": "2026-12-02T12:15:47+00:00",
+          "url": "https://youtube.com/shorts/OXHJSzrQ0ak"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 53.8,
+      "rendered_at": "2026-12-02T12:12:09+00:00",
+      "review": {
+        "decision": null,
+        "issue": 45,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-gta6-records-after-launch-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-gta6-records-after-launch.mp4"
+      },
+      "script": "content/scripts/2026-11-29-gta6-records-after-launch.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 Kept Winning After Launch Day",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-29-rockstar-thought-gta6-would-never-come": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-02T12:13:09+00:00",
+      "duration": 33.24,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_devs_doubted_launch",
+        "gta6_delays"
+      ],
+      "format": "spotlight",
+      "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
+      "platforms": {
+        "youtube": {
+          "id": "yBnZ3PPVzF4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-02T12:15:49+00:00",
+          "scheduled_for": "2026-12-02T12:45:47Z",
+          "url": "https://youtube.com/shorts/yBnZ3PPVzF4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 53.4,
+      "rendered_at": "2026-12-02T12:13:09+00:00",
+      "review": {
+        "decision": null,
+        "issue": 46,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-rockstar-thought-gta6-would-never-come-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-rockstar-thought-gta6-would-never-come.mp4"
+      },
+      "script": "content/scripts/2026-11-29-rockstar-thought-gta6-would-never-come.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-29-why-gta6-is-30fps-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-02T12:14:33+00:00",
+      "duration": 38.78,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_30fps_consoles",
+        "gta6_30fps_cpu_reason"
+      ],
+      "format": "qna",
+      "id": "2026-11-29-why-gta6-is-30fps-qna",
+      "platforms": {
+        "youtube": {
+          "id": "3z9JdFTWsvc",
+          "privacy": "scheduled",
+          "published_at": "2026-12-02T12:15:52+00:00",
+          "scheduled_for": "2026-12-02T13:15:47Z",
+          "url": "https://youtube.com/shorts/3z9JdFTWsvc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 76.4,
+      "rendered_at": "2026-12-02T12:14:33+00:00",
+      "review": {
+        "decision": null,
+        "issue": 47,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-why-gta6-is-30fps-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-29-why-gta6-is-30fps-qna.mp4"
+      },
+      "script": "content/scripts/2026-11-29-why-gta6-is-30fps-qna.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-30-gta6-album-billboard-history": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-02T12:15:41+00:00",
+      "duration": 36.53,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_no1",
+        "gta6_album_aria_no1",
+        "gta6_the_album"
+      ],
+      "format": "list",
+      "id": "2026-11-30-gta6-album-billboard-history",
+      "platforms": {
+        "youtube": {
+          "id": "bPvSebcG7jM",
+          "privacy": "scheduled",
+          "published_at": "2026-12-02T12:15:55+00:00",
+          "scheduled_for": "2026-12-02T13:45:47Z",
+          "url": "https://youtube.com/shorts/bPvSebcG7jM"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 61.2,
+      "rendered_at": "2026-12-02T12:15:41+00:00",
+      "review": {
+        "decision": null,
+        "issue": 48,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-album-billboard-history-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-album-billboard-history.mp4"
+      },
+      "script": "content/scripts/2026-11-30-gta6-album-billboard-history.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6's Album Just Made Billboard History",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
