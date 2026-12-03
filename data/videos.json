@@ -2061,6 +2061,171 @@
       "theme": "neon_night",
       "title": "GTA 6's Album Just Made Billboard History",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-30-gta6-biggest-firsts": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-03T12:21:14+00:00",
+      "duration": 36.31,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_no1",
+        "lucia_first_female_lead",
+        "gta6_new_zealand_first",
+        "gta6_ps5_concurrency_hardware"
+      ],
+      "format": "list",
+      "id": "2026-11-30-gta6-biggest-firsts",
+      "platforms": {
+        "youtube": {
+          "id": "JC3BunwH3zk",
+          "privacy": "public",
+          "published_at": "2026-12-03T12:25:30+00:00",
+          "url": "https://youtube.com/shorts/JC3BunwH3zk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 65.1,
+      "rendered_at": "2026-12-03T12:21:14+00:00",
+      "review": {
+        "decision": null,
+        "issue": 49,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-biggest-firsts-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-biggest-firsts.mp4"
+      },
+      "script": "content/scripts/2026-11-30-gta6-biggest-firsts.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6's Biggest Firsts So Far",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-30-gta6-second-patch-explained": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-03T12:22:43+00:00",
+      "duration": 38.99,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_second_patch",
+        "gta6_first_patch",
+        "gta6_30fps_consoles"
+      ],
+      "format": "explainer",
+      "id": "2026-11-30-gta6-second-patch-explained",
+      "platforms": {
+        "youtube": {
+          "id": "3Z5QJ9sPDA8",
+          "privacy": "scheduled",
+          "published_at": "2026-12-03T12:25:32+00:00",
+          "scheduled_for": "2026-12-03T12:55:30Z",
+          "url": "https://youtube.com/shorts/3Z5QJ9sPDA8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 82.5,
+      "rendered_at": "2026-12-03T12:22:43+00:00",
+      "review": {
+        "decision": null,
+        "issue": 50,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-second-patch-explained-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-gta6-second-patch-explained.mp4"
+      },
+      "script": "content/scripts/2026-11-30-gta6-second-patch-explained.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Second Patch: What It Actually Fixes",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-11-30-what-rockstar-wants-you-to-feel": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-03T12:23:58+00:00",
+      "duration": 39.78,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_narrative_connection",
+        "lucia_backstory",
+        "jason_backstory",
+        "lucia_first_female_lead"
+      ],
+      "format": "spotlight",
+      "id": "2026-11-30-what-rockstar-wants-you-to-feel",
+      "platforms": {
+        "youtube": {
+          "id": "-padu7OVrhM",
+          "privacy": "scheduled",
+          "published_at": "2026-12-03T12:25:35+00:00",
+          "scheduled_for": "2026-12-03T13:25:30Z",
+          "url": "https://youtube.com/shorts/-padu7OVrhM"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 67.1,
+      "rendered_at": "2026-12-03T12:23:58+00:00",
+      "review": {
+        "decision": null,
+        "issue": 51,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-what-rockstar-wants-you-to-feel-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-11-30-what-rockstar-wants-you-to-feel.mp4"
+      },
+      "script": "content/scripts/2026-11-30-what-rockstar-wants-you-to-feel.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "The One Feeling Rockstar Wants GTA 6 to Give You",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-01-how-rockstar-wrote-gta6-criminals": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-03T12:25:23+00:00",
+      "duration": 38.55,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_writer_florida_crime",
+        "leonida_is_florida",
+        "gta6_criminal_profile"
+      ],
+      "format": "list",
+      "id": "2026-12-01-how-rockstar-wrote-gta6-criminals",
+      "platforms": {
+        "youtube": {
+          "id": "nbSpKMuB28c",
+          "privacy": "scheduled",
+          "published_at": "2026-12-03T12:25:37+00:00",
+          "scheduled_for": "2026-12-03T13:55:30Z",
+          "url": "https://youtube.com/shorts/nbSpKMuB28c"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 77.8,
+      "rendered_at": "2026-12-03T12:25:23+00:00",
+      "review": {
+        "decision": null,
+        "issue": 52,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-how-rockstar-wrote-gta6-criminals-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-how-rockstar-wrote-gta6-criminals.mp4"
+      },
+      "script": "content/scripts/2026-12-01-how-rockstar-wrote-gta6-criminals.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "How Rockstar Wrote Criminals You Still Root For",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
