@@ -1,0 +1,34 @@
+id: 2026-12-03-gta6-almost-had-four-leads
+status: ready
+created: '2026-12-03'
+author: claude
+format: spotlight
+title: "GTA 6 Almost Had Four Playable Characters"
+hook_text: GTA 6 ALMOST HAD FOUR LEADS
+theme: sunset_drive
+lines:
+- text: GTA 6 almost had four playable characters, not two.
+  kind: hook
+  facts: [gta6_four_protagonists_considered]
+- text: Rockstar North's Rob Nelson told IGN the team asked how to follow GTA 5's three characters.
+  kind: claim
+  facts: [gta6_four_protagonists_considered]
+- text: GTA 5 had Michael, Franklin and Trevor. So was the answer four?
+  kind: claim
+  facts: [gta_past_protagonists]
+- text: Rob Nelson told IGN they worried about diluting the time you'd spend with each one.
+  kind: claim
+  facts: [gta6_four_protagonists_considered]
+  card: {type: text, big: '"DILUTING THE AMOUNT OF PLAYER TIME"', small: ROB NELSON TO IGN}
+- text: So they went with two, Lucia Caminos and Jason Duval.
+  kind: claim
+  facts: [gta6_protagonists, gta6_four_protagonists_considered]
+- text: Before GTA 5, the 3D games had one lead each, like Tommy Vercetti, CJ and Niko Bellic.
+  kind: claim
+  facts: [gta_past_protagonists]
+- text: Two leads feels right to me. Four would have spread the story way too thin.
+  kind: opinion
+- text: Would you have wanted four? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "Rockstar North co-studio head Rob Nelson told IGN the team discussed four playable characters for GTA 6 before settling on Lucia and Jason."
+tags: [GTA 6, Lucia Caminos, Jason Duval, Rob Nelson, GTA 6 protagonists, GTA 5, GTA VI, Rockstar Games]

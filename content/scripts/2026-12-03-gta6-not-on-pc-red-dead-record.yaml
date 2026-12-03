@@ -1,0 +1,37 @@
+id: 2026-12-03-gta6-not-on-pc-red-dead-record
+status: ready
+created: '2026-12-03'
+author: claude
+format: explainer
+title: "GTA 6 Isn't on PC, So Red Dead Redemption 2 Broke a Record"
+hook_text: RED DEAD JUST BROKE A RECORD
+theme: ocean_breeze
+lines:
+- text: GTA 6 isn't on PC, and Red Dead Redemption just broke a record.
+  kind: hook
+  facts: [rdr2_steam_record_gta6, gta6_platforms]
+- text: On November 29th, Red Dead Redemption 2 hit 105,033 players at once on Steam.
+  kind: claim
+  facts: [rdr2_steam_record_gta6]
+  card: {type: stat, big: '105,033', small: STEAM PLAYERS AT ONCE}
+- text: It's the first time it ever passed 100,000 on Steam.
+  kind: claim
+  facts: [rdr2_steam_record_gta6]
+- text: Why now? GTA 6 is only on PlayStation 5 and Xbox Series X and S.
+  kind: claim
+  facts: [gta6_platforms]
+- text: And Rockstar still hasn't announced a PC release date.
+  kind: claim
+  facts: [gta6_no_pc_date]
+- text: Outlets linked the surge to PC players waiting for GTA 6, and it was 75% off for Black Friday.
+  kind: claim
+  facts: [rdr2_steam_record_gta6]
+- text: Waits happen. Red Dead hit consoles in October 2018 and PC in November 2019.
+  kind: claim
+  facts: [rdr2_pc_gap]
+- text: If you're on PC, Red Dead isn't a bad place to wait.
+  kind: opinion
+- text: Are you waiting for GTA 6 on PC? Tell me below and follow for more.
+  kind: cta
+description: "Red Dead Redemption 2 hit an all-time Steam peak of 105,033 concurrent players on November 29, 2026, during a Black Friday sale, while GTA 6 is still console-only."
+tags: [GTA 6, GTA 6 PC, Red Dead Redemption 2, Steam, SteamDB, Rockstar Games, GTA VI]

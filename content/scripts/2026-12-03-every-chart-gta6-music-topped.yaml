@@ -1,0 +1,38 @@
+id: 2026-12-03-every-chart-gta6-music-topped
+status: ready
+created: '2026-12-03'
+author: claude
+format: list
+title: "Every Chart GTA 6's Music Has Topped So Far"
+hook_text: GTA 6 KEEPS HITTING NO. 1
+theme: wanted_level
+lines:
+- text: GTA 6's music keeps landing at number one.
+  kind: hook
+  facts: [gta6_album_billboard_no1, gta6_album_aria_no1]
+- text: One. The album debuted at number one on Australia's ARIA Albums Chart.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+  card: {type: text, big: '#1', small: ARIA ALBUMS · AUSTRALIA}
+- text: It's the first soundtrack to top that chart this year.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+- text: Two. It debuted at number one on the US Billboard 200, with 165,000 album units.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: stat, big: '165,000', small: FIRST-WEEK US ALBUM UNITS}
+- text: It's the first video game soundtrack ever to top that chart.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Three. Flower in a Hurricane hit number one on Billboard's Global chart outside the US.
+  kind: claim
+  facts: [gta6_flower_hurricane_global_no1]
+- text: Next up, Rockstar says Justice's original score drops December 11th with 30 tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+- text: Game soundtracks just aren't supposed to do this.
+  kind: opinion
+- text: Which chart falls next? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "Grand Theft Auto VI: The Album hit No. 1 on Australia's ARIA chart and the US Billboard 200, and 'Flower in a Hurricane' topped Billboard's Global Excl. U.S. chart. Justice's original score follows on December 11."
+tags: [GTA 6, GTA 6 soundtrack, Billboard 200, ARIA, Flower in a Hurricane, Justice, GTA VI, Rockstar Games]

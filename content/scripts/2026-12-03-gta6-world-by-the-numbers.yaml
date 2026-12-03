@@ -1,0 +1,38 @@
+id: 2026-12-03-gta6-world-by-the-numbers
+status: ready
+created: '2026-12-03'
+author: claude
+format: list
+title: "33,000 NPCs? GTA 6's World by the Numbers"
+hook_text: GTA 6 BY THE NUMBERS
+theme: neon_night
+lines:
+- text: The Washington Post just put real numbers on GTA 6's world.
+  kind: hook
+  facts: [gta6_npc_building_count]
+- text: One. According to The Washington Post, GTA 6 has more than 33,000 unique NPCs.
+  kind: claim
+  facts: [gta6_npc_building_count]
+  card: {type: stat, big: '33,000+', small: UNIQUE NPCS}
+- text: Two. Rob Nelson told The Washington Post every one is the main character in their own story.
+  kind: claim
+  facts: [gta6_npc_building_count]
+- text: Three. The Washington Post reports over 1,000 enterable buildings.
+  kind: claim
+  facts: [gta6_npc_building_count]
+  card: {type: stat, big: '1,000+', small: ENTERABLE BUILDINGS}
+- text: Four. And more than 100 bars, per The Washington Post.
+  kind: claim
+  facts: [gta6_npc_building_count]
+- text: Five. Rockstar says Leonida also has more than 170 animal species.
+  kind: claim
+  facts: [gta6_wildlife_count]
+- text: All that simulation costs something. Rockstar told Kotaku the console CPU is why there's no 60 fps mode.
+  kind: claim
+  facts: [gta6_30fps_cpu_reason]
+- text: Honestly, I'd take a living city over extra frames.
+  kind: opinion
+- text: Would you trade frames for a bigger world? Tell me below and follow for more.
+  kind: cta
+description: "Rockstar North's Rob Nelson spoke to The Washington Post about GTA 6's scale: a reported 33,000+ unique NPCs, 1,000+ enterable buildings and 100+ bars. Rockstar hasn't said how it counts a 'unique' NPC."
+tags: [GTA 6, GTA 6 NPCs, Rob Nelson, Leonida, Vice City, GTA 6 map, GTA VI, Rockstar Games]

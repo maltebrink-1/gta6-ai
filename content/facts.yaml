@@ -134,13 +134,13 @@ facts:
 
   # ── Reviews ────────────────────────────────────────────────────────────────
   - id: gta6_metacritic_99
-    claim: "At launch, GTA VI holds a 99 Metascore on Metacritic, tying the site's all-time highest score alongside The Legend of Zelda: Ocarina of Time."
+    claim: "GTA VI launched (November 2026) with a 99 Metascore on Metacritic, tying the site's all-time highest score alongside The Legend of Zelda: Ocarina of Time. This is a launch-period snapshot; the live score can change."
     say:
       - "It launched with a 99 on Metacritic. That ties the highest score the site has ever given."
     status: confirmed
     category: reviews
-    as_of: 2026-11-26        # re-verified 2026-11-26: still 99, tied with Ocarina of Time, one week after launch
-    recheck_days: 7          # scores can move as more reviews arrive
+    as_of: 2026-12-03        # 2026-12-03: re-scoped to a launch snapshot. Launch 99 re-confirmed (Variety, Kotaku, GamesRadar+, Forbes Nov 23); no December report of the live score found and metacritic.com was unreachable, so scripts must say "launched with", not "still"
+    recheck_days: 90         # historical launch-period claim
     sources:
       - url: https://rollingout.com/2026/11/26/gta-6-one-week-later-rockstar/
         publisher: Rolling Out
@@ -153,15 +153,22 @@ facts:
         publisher: The Next Web
       - url: https://www.macobserver.com/news/gta-6-review-scores-roundup-every-rating-as-metacritic-hits-99/
         publisher: The Mac Observer
+      - url: https://variety.com/2026/gaming/news/gta-6-reviews-highest-rated-video-game-1236951803/
+        publisher: Variety
+      - url: https://kotaku.com/gta-6-review-scores-99-metacritic-rockstar-grand-theft-auto-vi-2000757999
+        publisher: Kotaku
+      - url: https://www.forbes.com/sites/paultassi/2026/11/23/grand-theft-auto-6-is-being-review-bombed-on-metacritic/
+        publisher: Forbes
+        date: 2026-11-23
 
   - id: gta6_beats_gta4
-    claim: "With 99, GTA VI tops GTA IV's 98 to become Rockstar's highest-rated game on Metacritic."
+    claim: "GTA VI launched with a 99 on Metacritic, topping GTA IV's 98 to become Rockstar's highest-rated game on Metacritic at launch."
     say:
-      - "That even beats GTA 4's 98, so it's now Rockstar's highest-rated game ever on Metacritic."
+      - "That even beat GTA 4's 98, making it Rockstar's highest-rated game ever on Metacritic at launch."
     status: confirmed
     category: reviews
-    as_of: 2026-11-26        # re-verified 2026-11-26: GTA VI still at 99; GTA IV's 98 unchanged
-    recheck_days: 7
+    as_of: 2026-12-03        # 2026-12-03: re-scoped to a launch snapshot (see gta6_metacritic_99); live score not re-checkable today
+    recheck_days: 90
     sources:
       - url: https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html
         publisher: Notebookcheck
@@ -169,14 +176,16 @@ facts:
         publisher: Dexerto
       - url: https://www.covers.com/entertainment/gta-6-metacritic-score
         publisher: Covers.com
+      - url: https://variety.com/2026/gaming/news/gta-6-reviews-highest-rated-video-game-1236951803/
+        publisher: Variety
 
   - id: gta6_opencritic_99
     claim: "On OpenCritic, GTA VI launched with a 99 Top Critic Average and 100% of critics recommending it."
     status: reported
     attribution: OpenCritic
     category: reviews
-    as_of: 2026-11-26        # re-verified 2026-11-26 as a launch-day snapshot; some outlets later list 98 / 99% recommend, so keep it attributed and say "launched with"
-    recheck_days: 7
+    as_of: 2026-12-03        # 2026-12-03: launch-day snapshot re-checked in coverage (Dot Esports, Digital Trends); some outlets list 98 / 99% recommend, so keep it attributed and say "launched with"; live page unreachable
+    recheck_days: 90
     sources:
       - url: https://dotesports.com/gta/news/gta-6-review-roundup
         publisher: Dot Esports
@@ -1305,3 +1314,70 @@ facts:
         publisher: RockstarINTEL
       - url: https://www.talkesport.com/gta-6/gta-6-thanksgiving-radio-ad-uncle-jacks-holiday-content/
         publisher: TalkEsport
+
+  # ── Added 2026-12-03 ───────────────────────────────────────────────────────
+  - id: gta6_npc_building_count
+    claim: "In a Washington Post interview published December 3, 2026, Rockstar North co-studio head Rob Nelson's comments were reported as putting GTA VI at more than 33,000 unique NPCs (all able to start interactions with the player), over 1,000 enterable buildings and more than 100 unique bars. Nelson said: 'Every one of those NPCs is the main character in their own story. There's no background characters.' Rockstar has not said how it counts a 'unique' NPC."
+    say:
+      - "According to The Washington Post, GTA 6 has more than 33,000 unique NPCs."
+      - "The Washington Post reports over 1,000 enterable buildings and more than 100 bars."
+      - "Rob Nelson told The Washington Post every NPC is the main character in their own story."
+    status: reported
+    attribution: Washington Post
+    category: tech
+    as_of: 2026-12-03        # original is paywalled; figures checked across several write-ups of the interview
+    recheck_days: 60
+    sources:
+      - url: https://www.gtaboom.com/rob-nelson-puts-a-number-on-gta-6-npcs-and-enterable-buildings-for-the-first-time-aba6
+        publisher: GTA Boom
+      - url: https://vgtimes.com/gaming-news/176646-gta-6-has-more-than-33000-npcs-over-1000-enterable-buildings-and-more-than-100-bars-rockstar-says.html
+        publisher: VGTimes
+      - url: https://powerupgaming.co.uk/2026/12/03/rockstar-reveals-gta-6-development-details-confirms-1000-enterable-buildings/
+        publisher: Power Up Gaming
+        date: 2026-12-03
+      - url: https://www.playstationinfo.de/en/2026/12/03/gta-6-features-over-33000-unique-npcs-rockstar-reveals-new-stats-on-the-massive-game-world/
+        publisher: PlayStationInfo
+        date: 2026-12-03
+      - url: https://tech.yahoo.com/gaming/articles/gta-vi-33-000-unique-192818550.html
+        publisher: Yahoo Tech
+
+  - id: gta6_four_protagonists_considered
+    claim: "Rockstar North co-studio head Rob Nelson told IGN (2026) that after GTA V's three protagonists the team discussed whether GTA VI should have four playable characters, but it 'worried about diluting the amount of player time' with each character and settled on two, Jason and Lucia."
+    say:
+      - "Rob Nelson told IGN Rockstar talked about giving GTA 6 four playable characters."
+      - "He told IGN they worried about diluting the time you'd spend with each one."
+    status: confirmed
+    category: characters
+    as_of: 2026-12-03
+    recheck_days: 365
+    sources:
+      - url: https://www.pcgamer.com/games/grand-theft-auto/rockstar-considered-having-four-protagonists-in-grand-theft-auto-6-but-the-studio-worried-about-diluting-the-amount-of-player-time-with-each-character/
+        publisher: PC Gamer
+      - url: https://www.gamesradar.com/games/grand-theft-auto/rockstar-considered-giving-gta-6-four-protagonists-before-deciding-it-would-suck-we-worried-about-diluting-the-amount-of-player-time-with-each/
+        publisher: GamesRadar+
+      - url: https://www.dexerto.com/gta/gta-6-almost-had-four-playable-characters-instead-of-just-jason-and-lucia-3403255/
+        publisher: Dexerto
+      - url: https://www.psu.com/news/rockstar-originally-toyed-with-the-idea-of-including-4-protagonists-in-grand-theft-auto-vi/
+        publisher: PlayStation Universe
+
+  - id: rdr2_steam_record_gta6
+    claim: "On November 29, 2026, Red Dead Redemption 2 hit an all-time Steam peak of 105,033 concurrent players (SteamDB), its first time above 100,000, during a 75% Black Friday discount, while GTA VI was still console-only. Outlets linked the surge to PC players waiting for GTA VI."
+    say:
+      - "On November 29th, Red Dead Redemption 2 hit 105,033 players at once on Steam."
+      - "It's the first time it ever passed 100,000 on Steam."
+      - "It was also 75% off for Black Friday."
+    status: confirmed
+    category: records
+    as_of: 2026-12-03
+    recheck_days: 365
+    sources:
+      - url: https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its
+        publisher: Video Games Chronicle
+      - url: https://www.techspot.com/news/114756-red-dead-redemption-2-reaches-all-time-peak.html
+        publisher: TechSpot
+      - url: https://www.kitguru.net/desktop-pc/mustafa-mahmoud/red-dead-redemption-2-hits-100000-concurrent-players-on-steam-for-the-first-time/
+        publisher: KitGuru
+      - url: https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/
+        publisher: Dexerto
+      - url: https://www.tweaktown.com/news/114987/pc-gamers-dont-have-gta-6-so-theyre-flocking-back-to-red-dead-redemption-2-which-just-hit-a-new-steam-player-record/index.html
+        publisher: TweakTown
