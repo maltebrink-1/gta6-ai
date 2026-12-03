@@ -7,11 +7,11 @@
   {
    "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
    "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
-   "views": 494,
+   "views": 524,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 329.3,
-   "engagement": 0.0061,
+   "views_per_day": 349.3,
+   "engagement": 0.0057,
    "format": "spotlight",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-11-29-gta6-records-after-launch",
    "title": "GTA 6 Kept Winning After Launch Day",
-   "views": 238,
+   "views": 244,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 158.7,
-   "engagement": 0.0042,
+   "views_per_day": 162.7,
+   "engagement": 0.0041,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -136,9 +136,9 @@
   {
    "name": "music",
    "videos": 5,
-   "median_views_per_day": 86.7,
-   "vs_channel": 5.37,
-   "engagement": 0.0077
+   "median_views_per_day": 88.0,
+   "vs_channel": 5.45,
+   "engagement": 0.0076
   },
   {
    "name": "characters",
@@ -222,8 +222,8 @@
   {
    "name": "list",
    "videos": 6,
-   "median_views_per_day": 98.3,
-   "vs_channel": 6.09,
+   "median_views_per_day": 99.0,
+   "vs_channel": 6.13,
    "engagement": 0.0125
   },
   {
@@ -231,7 +231,7 @@
    "videos": 10,
    "median_views_per_day": 33.3,
    "vs_channel": 2.06,
-   "engagement": 0.0065
+   "engagement": 0.0063
   },
   {
    "name": "timeline",
@@ -259,7 +259,7 @@
    "videos": 9,
    "median_views_per_day": 5.7,
    "vs_channel": 0.35,
-   "engagement": 0.0104
+   "engagement": 0.0138
   },
   {
    "name": "news",
@@ -289,7 +289,7 @@
    "videos": 13,
    "median_views_per_day": 16.6,
    "vs_channel": 1.03,
-   "engagement": 0.0138
+   "engagement": 0.0182
   },
   {
    "name": "swamp_glow",
@@ -312,14 +312,14 @@
    "videos": 14,
    "median_views_per_day": 38.3,
    "vs_channel": 2.37,
-   "engagement": 0.0052
+   "engagement": 0.0049
   },
   {
    "name": "medium (35-45 s)",
    "videos": 32,
-   "median_views_per_day": 12.6,
-   "vs_channel": 0.78,
-   "engagement": 0.014
+   "median_views_per_day": 12.8,
+   "vs_channel": 0.79,
+   "engagement": 0.0158
   },
   {
    "name": "long (>45 s)",
