@@ -1,12 +1,12 @@
 {
  "date": "2026-12-03",
- "collected_at": "2026-12-03T19:56:38+00:00",
+ "collected_at": "2026-12-03T21:55:50+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 15021,
+   "views": 15077,
    "videos": 52
   },
   "videos": {
@@ -263,7 +263,7 @@
     "title": "Rockstar's UK Staff Just Voted No on a Union"
    },
    "4hk1bRt36aw": {
-    "views": 42,
+    "views": 44,
     "likes": 2,
     "comments": 0,
     "title": "Why Can't You Replay Missions in GTA 6?"
@@ -275,7 +275,7 @@
     "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?"
    },
    "OXHJSzrQ0ak": {
-    "views": 245,
+    "views": 247,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6 Kept Winning After Launch Day"
@@ -293,13 +293,13 @@
     "title": "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?"
    },
    "bPvSebcG7jM": {
-    "views": 141,
+    "views": 145,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6's Album Just Made Billboard History"
    },
    "JC3BunwH3zk": {
-    "views": 45,
+    "views": 50,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6's Biggest Firsts So Far"
@@ -317,7 +317,7 @@
     "title": "The One Feeling Rockstar Wants GTA 6 to Give You"
    },
    "nbSpKMuB28c": {
-    "views": 19,
+    "views": 25,
     "likes": 1,
     "comments": 0,
     "title": "How Rockstar Wrote Criminals You Still Root For"
@@ -350,7 +350,7 @@
    },
    {
     "day": "2026-11-29",
-    "views": 309,
+    "views": 301,
     "likes": 5,
     "comments": 1,
     "subscribersGained": 1,
@@ -363,6 +363,14 @@
     "comments": 0,
     "subscribersGained": 1,
     "subscribersLost": 1
+   },
+   {
+    "day": "2026-12-01",
+    "views": 328,
+    "likes": 2,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
    }
   ]
  },
