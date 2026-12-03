@@ -7,10 +7,10 @@
   {
    "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
    "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
-   "views": 524,
+   "views": 528,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 349.3,
+   "views_per_day": 352.0,
    "engagement": 0.0057,
    "format": "spotlight",
    "theme": "neon_night",
@@ -55,11 +55,11 @@
   {
    "id": "2026-11-29-why-gta6-is-30fps-qna",
    "title": "Why Is GTA 6 Only 30 FPS, Even on PS5 Pro?",
-   "views": 192,
+   "views": 197,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 128.0,
-   "engagement": 0.0104,
+   "views_per_day": 131.3,
+   "engagement": 0.0102,
    "format": "qna",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -136,9 +136,9 @@
   {
    "name": "music",
    "videos": 5,
-   "median_views_per_day": 88.0,
-   "vs_channel": 5.45,
-   "engagement": 0.0076
+   "median_views_per_day": 88.7,
+   "vs_channel": 5.49,
+   "engagement": 0.0075
   },
   {
    "name": "characters",
@@ -222,9 +222,9 @@
   {
    "name": "list",
    "videos": 6,
-   "median_views_per_day": 99.0,
-   "vs_channel": 6.13,
-   "engagement": 0.0125
+   "median_views_per_day": 99.3,
+   "vs_channel": 6.15,
+   "engagement": 0.0124
   },
   {
    "name": "spotlight",
@@ -317,8 +317,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 32,
-   "median_views_per_day": 12.8,
-   "vs_channel": 0.79,
+   "median_views_per_day": 13.2,
+   "vs_channel": 0.82,
    "engagement": 0.0158
   },
   {
