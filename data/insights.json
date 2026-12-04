@@ -7,10 +7,10 @@
   {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
-   "views": 1049,
+   "views": 1050,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 233.1,
+   "views_per_day": 233.3,
    "engagement": 0.0067,
    "format": "list",
    "theme": "wanted_level",
@@ -142,8 +142,8 @@
   {
    "name": "music",
    "videos": 6,
-   "median_views_per_day": 47.8,
-   "vs_channel": 2.84,
+   "median_views_per_day": 48.0,
+   "vs_channel": 2.85,
    "engagement": 0.0123
   },
   {
@@ -161,18 +161,18 @@
    "engagement": 0.0038
   },
   {
+   "name": "characters",
+   "videos": 15,
+   "median_views_per_day": 22.0,
+   "vs_channel": 1.31,
+   "engagement": 0.0182
+  },
+  {
    "name": "reviews",
    "videos": 8,
    "median_views_per_day": 21.4,
    "vs_channel": 1.27,
    "engagement": 0.0207
-  },
-  {
-   "name": "characters",
-   "videos": 15,
-   "median_views_per_day": 21.3,
-   "vs_channel": 1.26,
-   "engagement": 0.0182
   },
   {
    "name": "updates",
@@ -228,15 +228,15 @@
   {
    "name": "list",
    "videos": 8,
-   "median_views_per_day": 54.5,
-   "vs_channel": 3.23,
+   "median_views_per_day": 54.7,
+   "vs_channel": 3.25,
    "engagement": 0.0121
   },
   {
    "name": "spotlight",
    "videos": 11,
-   "median_views_per_day": 21.3,
-   "vs_channel": 1.26,
+   "median_views_per_day": 22.0,
+   "vs_channel": 1.31,
    "engagement": 0.0069
   },
   {
@@ -286,8 +286,8 @@
   {
    "name": "wanted_level",
    "videos": 13,
-   "median_views_per_day": 21.3,
-   "vs_channel": 1.26,
+   "median_views_per_day": 22.0,
+   "vs_channel": 1.31,
    "engagement": 0.0067
   },
   {
