@@ -1,13 +1,13 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T19:06:36+00:00",
+ "collected_at": "2026-12-04T20:14:19+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 15291,
-   "videos": 56
+   "views": 15270,
+   "videos": 54
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -251,7 +251,7 @@
     "title": "Can GTA 6 Ever Catch GTA 5's Sales?"
    },
    "F9xxnDFS7Mw": {
-    "views": 26,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Was Built Without Generative AI, Says Take-Two"
@@ -311,25 +311,25 @@
     "title": "GTA 6's Second Patch: What It Actually Fixes"
    },
    "-padu7OVrhM": {
-    "views": 36,
+    "views": 37,
     "likes": 1,
     "comments": 0,
     "title": "The One Feeling Rockstar Wants GTA 6 to Give You"
    },
    "nbSpKMuB28c": {
-    "views": 34,
+    "views": 33,
     "likes": 1,
     "comments": 0,
     "title": "How Rockstar Wrote Criminals You Still Root For"
    },
    "xTTeO4sKOjQ": {
-    "views": 15,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Second Album Is Coming. Here's What to Know"
    },
    "g49XNJrkNFY": {
-    "views": 10,
+    "views": 12,
     "likes": 1,
     "comments": 0,
     "title": "The 1972 Movie Behind GTA 6's Jason Duval"
@@ -384,6 +384,14 @@
     "day": "2026-12-01",
     "views": 328,
     "likes": 2,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-02",
+    "views": 1140,
+    "likes": 8,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
