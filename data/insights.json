@@ -54,10 +54,10 @@
   {
    "id": "2026-11-23-gta6-first-patch-qna",
    "title": "GTA 6's First Patch Is Here: What Does It Fix?",
-   "views": 1014,
+   "views": 1015,
    "likes": 14,
    "comments": 0,
-   "views_per_day": 106.7,
+   "views_per_day": 106.8,
    "engagement": 0.0138,
    "format": "qna",
    "theme": "sunset_drive",
@@ -165,7 +165,7 @@
    "videos": 15,
    "median_views_per_day": 22.0,
    "vs_channel": 1.31,
-   "engagement": 0.0182
+   "engagement": 0.0201
   },
   {
    "name": "reviews",
@@ -200,7 +200,7 @@
    "videos": 10,
    "median_views_per_day": 9.2,
    "vs_channel": 0.54,
-   "engagement": 0.0
+   "engagement": 0.0092
   },
   {
    "name": "culture",
@@ -230,7 +230,7 @@
    "videos": 8,
    "median_views_per_day": 54.7,
    "vs_channel": 3.25,
-   "engagement": 0.0121
+   "engagement": 0.0176
   },
   {
    "name": "spotlight",
@@ -293,9 +293,9 @@
   {
    "name": "sunset_drive",
    "videos": 15,
-   "median_views_per_day": 20.0,
-   "vs_channel": 1.19,
-   "engagement": 0.0182
+   "median_views_per_day": 21.3,
+   "vs_channel": 1.26,
+   "engagement": 0.0217
   },
   {
    "name": "swamp_glow",
@@ -325,7 +325,7 @@
    "videos": 36,
    "median_views_per_day": 15.2,
    "vs_channel": 0.91,
-   "engagement": 0.0173
+   "engagement": 0.0176
   },
   {
    "name": "long (>45 s)",
