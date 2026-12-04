@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-01        # re-verified 2026-12-01: still no official PC date; only unofficial fan ports (hit by Take-Two takedowns)
+    as_of: 2026-12-04        # re-verified 2026-12-04: still no official PC date; coverage of the Leonida takedown (Decrypt, TweakTown, HotHardware) says Rockstar has not announced one
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -1381,3 +1381,133 @@ facts:
         publisher: Dexerto
       - url: https://www.tweaktown.com/news/114987/pc-gamers-dont-have-gta-6-so-theyre-flocking-back-to-red-dead-redemption-2-which-just-hit-a-new-steam-player-record/index.html
         publisher: TweakTown
+
+  # ── Added 2026-12-04 ────────────────────────────────────────────────────────
+  - id: gta6_circana_launch_day
+    claim: "Circana's Mat Piscatella reported (November 20, 2026, from Circana's Player Engagement Tracker) that 61% of US PlayStation 5 players active on November 19, 2026 played GTA VI, as did 56% of active Xbox players worldwide; those GTA VI players averaged 513 minutes (about eight and a half hours) on PS5 and 494 minutes on Xbox that day."
+    say:
+      - "According to Circana, 61% of US PS5 players active on launch day played GTA 6."
+      - "Circana says those PS5 players averaged 513 minutes that day. That's about eight and a half hours."
+    status: confirmed
+    attribution: Circana
+    category: tech
+    as_of: 2026-12-04        # percentages are of players active that day, not of all console owners
+    recheck_days: 180
+    sources:
+      - url: https://www.notebookcheck.net/GTA-6-drew-a-mammoth-61-of-active-U-S-PS5-players-on-launch-day-averaging-more-than-eight-hours-per-player.1456846.0.html
+        publisher: Notebookcheck
+      - url: https://www.vgchartz.com/article/469713/61-of-us-ps5-players-active-on-november-19-played-gta-6-56-of-global-xbox-players/
+        publisher: VGChartz
+      - url: https://mixed-news.com/en/gta-6-circana-active-us-ps5-players-launch-day/
+        publisher: Mixed
+      - url: https://www.ggrecon.com/articles/gta-6-launch-day-playtime-circana/
+        publisher: GGRecon
+
+  - id: gta6_circana_launch_week
+    claim: "Circana's Mat Piscatella reported that in the week ending November 21, 2026, GTA VI took more than 40% of all playtime on US PlayStation 5 and on Xbox Series X|S worldwide, and no other game took more than 7%. GTA VI reached 58% of weekly active US PS5 players and 53% on Xbox Series worldwide, and those players averaged 21.1 hours (PS5) and 23.5 hours (Xbox) that week."
+    say:
+      - "According to Circana, GTA 6 took more than 40% of all playtime on US PS5 and worldwide Xbox Series in launch week."
+      - "Circana says no other game took more than 7%."
+    status: confirmed
+    attribution: Circana
+    category: tech
+    as_of: 2026-12-04        # launch week was partial: the game came out on November 19
+    recheck_days: 180
+    sources:
+      - url: https://wnhub.io/news/stores-and-publishing/item-52869
+        publisher: WN Hub
+      - url: https://theloadout.com/gta-6-took-over-40-percent-of-console-play-time-in-launch-week
+        publisher: The Loadout
+      - url: https://journalarta.com/en/2026/12/01/gta-accounted-over-40-all-us-ps5-global-xbox-series-6-launch-week/
+        publisher: Journal Arta
+        date: 2026-12-01
+      - url: https://criticalhits.com.br/games/gta-6-concentra-mais-de-40-do-tempo-de-jogo-nos-consoles/
+        publisher: Critical Hits
+
+  - id: gta6_pc_port_takedown
+    claim: "In late November 2026, Take-Two filed a DMCA takedown against Leonida, an unofficial fan project trying to get GTA VI running on PC; GitHub removed the project's whole network of 3,007 repositories, including forks. Take-Two cited Rockstar's terms of service, which ban decompiling, decrypting or reverse engineering its games."
+    say:
+      - "Take-Two filed a takedown against Leonida, an unofficial project trying to run GTA 6 on PC."
+      - "GitHub removed the whole network: 3,007 repositories."
+    status: confirmed
+    category: tech
+    as_of: 2026-12-04        # no court has ruled on the project; other fan projects reportedly continue
+    recheck_days: 90
+    sources:
+      - url: https://decrypt.co/383935/take-two-hits-gta-6-pc-port-leonida-with-dmca-taking-down-3007-github-repos
+        publisher: Decrypt
+      - url: https://www.tweaktown.com/news/114877/gta-6-pc-port-takedown-confirmed-take-two-cites-rockstars-ban-on-reverse-engineering/index.html
+        publisher: TweakTown
+      - url: https://hothardware.com/news/gta-6-pc-port-wiped-out-github
+        publisher: HotHardware
+      - url: https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/
+        publisher: PC Guide
+      - url: https://www.ibtimes.co.uk/take-two-removes-unofficial-gta-6-pc-projects-1834878
+        publisher: International Business Times UK
+
+  - id: gta6_banshee_trophy
+    claim: "GTA VI's 'Capital Offense' trophy is earned by driving the Bravado Banshee out of the Sunrise Premium Autos showroom in Vice City's Southside straight through the showroom window and getting away."
+    say:
+      - "GTA 6 has a trophy called Capital Offense."
+      - "You drive a Bravado Banshee straight through a showroom window."
+    status: confirmed
+    category: history
+    as_of: 2026-12-04
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/heres-how-to-get-a-banshee-in-gta-6-and-unlock-a-gta-3-inspired-trophy-2001000076
+        publisher: Kotaku
+      - url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/
+        publisher: PC Gamer
+      - url: https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/
+        publisher: Insider Gaming
+      - url: https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-capital-offense-trophy
+        publisher: Mobalytics
+
+  - id: gta6_banshee_gta3_nod
+    claim: "Kotaku reports that GTA VI's 'Capital Offense' Banshee trophy is a GTA III-inspired nod to how players got a Banshee from a showroom in Grand Theft Auto III."
+    say:
+      - "Kotaku says the trophy is a nod to grabbing a Banshee from a showroom in GTA 3."
+    status: reported
+    attribution: Kotaku
+    category: history
+    as_of: 2026-12-04
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/heres-how-to-get-a-banshee-in-gta-6-and-unlock-a-gta-3-inspired-trophy-2001000076
+        publisher: Kotaku
+
+  - id: gta6_map_poster
+    claim: "Rockstar offers the GTA VI map of Leonida and the cover art as free printable files on its website, and sells a physical double-sided poster (cover art on one side, Leonida map on the other) on the Rockstar Store for $0.99, or free with any Rockstar Store purchase. Rockstar has not said whether a paper map ships in the retail box."
+    say:
+      - "Rockstar sells a double-sided poster with the Leonida map for 99 cents."
+      - "It's free with any other Rockstar Store order, and the map is a free printable file on Rockstar's site."
+    status: confirmed
+    category: release
+    as_of: 2026-12-04
+    recheck_days: 60
+    sources:
+      - url: https://gamesradar.com/games/grand-theft-auto/the-grand-theft-auto-bonus-that-used-to-be-free-with-every-physical-game-is-now-a-separate-usd1-purchase-for-gta-6
+        publisher: GamesRadar+
+      - url: https://www.bgr.com/2322430/how-to-get-physical-gta-6-map/
+        publisher: BGR
+      - url: https://beebom.com/gta-6-free-map/
+        publisher: Beebom
+      - url: https://www.gfinityesports.com/article/rockstar-announces-a-physical-gta-6-poster-and-leonida-map
+        publisher: Gfinity
+      - url: https://www.digitalcitizen.life/gta-6s-traditional-physical-map-will-cost-0-99-instead-of-being-included-with-the-game/
+        publisher: Digital Citizen
+
+  - id: gta_past_paper_maps
+    claim: "Physical copies of Grand Theft Auto V (2013) and Red Dead Redemption 2 (2018) came with a fold-out paper map in the box."
+    say:
+      - "Boxed copies of GTA 5 and Red Dead Redemption 2 came with a paper map."
+    status: confirmed
+    category: history
+    as_of: 2026-12-04
+    recheck_days: 365
+    sources:
+      - url: https://gamesradar.com/games/grand-theft-auto/the-grand-theft-auto-bonus-that-used-to-be-free-with-every-physical-game-is-now-a-separate-usd1-purchase-for-gta-6
+        publisher: GamesRadar+
+      - url: https://beebom.com/is-gta-6-physical-map-included-in-box/
+        publisher: Beebom

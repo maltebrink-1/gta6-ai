@@ -1,0 +1,38 @@
+id: 2026-12-04-gta6-ate-console-playtime
+status: ready
+created: '2026-12-04'
+author: claude
+format: list
+title: "GTA 6 Ate Over 40% of Console Playtime"
+hook_text: GTA 6 TOOK OVER CONSOLES
+theme: neon_night
+lines:
+- text: Circana says GTA 6 ate over 40% of console playtime.
+  kind: hook
+  facts: [gta6_circana_launch_week]
+- text: One. On launch day, Circana says 61% of active US PS5 players were in GTA 6.
+  kind: claim
+  facts: [gta6_circana_launch_day]
+  card: {type: stat, big: '61%', small: ACTIVE US PS5 PLAYERS ON DAY ONE}
+- text: Two. Circana says 56% of active Xbox players worldwide did the same.
+  kind: claim
+  facts: [gta6_circana_launch_day]
+- text: Three. Per Circana, those PS5 players averaged 513 minutes that day. That's about eight and a half hours.
+  kind: claim
+  facts: [gta6_circana_launch_day]
+- text: Four. In launch week, Circana says GTA 6 took more than 40% of all playtime on US PS5 and Xbox Series worldwide.
+  kind: claim
+  facts: [gta6_circana_launch_week]
+  card: {type: stat, big: '40%+', small: OF ALL PLAYTIME IN LAUNCH WEEK}
+- text: Five. According to Circana, no other game got more than 7%.
+  kind: claim
+  facts: [gta6_circana_launch_week]
+- text: Six. Circana says Xbox players in GTA 6 averaged 23.5 hours that week.
+  kind: claim
+  facts: [gta6_circana_launch_week]
+- text: That's not a hit. That's a takeover.
+  kind: opinion
+- text: How many hours did you play? Tell me below and follow for more.
+  kind: cta
+description: "Circana's Mat Piscatella shared player-engagement data for GTA 6's launch: 61% of US PS5 players active on November 19 played it, and in launch week it took more than 40% of playtime on US PS5 and Xbox Series worldwide. Percentages are of active players, not all console owners."
+tags: [GTA 6, Circana, Mat Piscatella, GTA 6 playtime, PS5, Xbox Series X, GTA VI, Rockstar Games]

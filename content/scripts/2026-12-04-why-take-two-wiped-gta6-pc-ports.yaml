@@ -1,0 +1,40 @@
+id: 2026-12-04-why-take-two-wiped-gta6-pc-ports
+status: ready
+created: '2026-12-04'
+author: claude
+format: explainer
+title: "Why Take-Two Wiped 3,007 GTA 6 PC Projects"
+hook_text: 3,007 GTA 6 PROJECTS GONE
+theme: wanted_level
+lines:
+- text: Take-Two just wiped 3,007 GTA 6 projects off GitHub.
+  kind: hook
+  facts: [gta6_pc_port_takedown]
+- text: They were tied to Leonida, a fan project trying to run GTA 6 on PC.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+- text: Take-Two filed a DMCA takedown, and GitHub removed the whole network, forks included.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+  card: {type: stat, big: '3,007', small: GITHUB REPOSITORIES REMOVED}
+- text: So why? Take-Two pointed to Rockstar's terms of service.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+- text: Those terms ban decompiling, decrypting or reverse engineering Rockstar's games.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+- text: And here's the catch. Rockstar still hasn't announced a PC release date.
+  kind: claim
+  facts: [gta6_no_pc_date]
+- text: Right now GTA 6 is only on PlayStation 5 and Xbox Series X and S.
+  kind: claim
+  facts: [gta6_platforms]
+- text: History says PC players wait. GTA 5 hit consoles in 2013 and PC in 2015.
+  kind: claim
+  facts: [gta5_pc_gap]
+- text: I get protecting the game, but PC players are clearly hungry.
+  kind: opinion
+- text: Would you wait for Rockstar's own PC version? Tell me below and follow for more.
+  kind: cta
+description: "Take-Two filed a DMCA takedown against Leonida, an unofficial project to run GTA 6 on PC, and GitHub removed its network of 3,007 repositories. Take-Two cited Rockstar's terms of service. Rockstar has not announced a PC release date."
+tags: [GTA 6, GTA 6 PC, Take-Two, Leonida, DMCA, GitHub, GTA VI, Rockstar Games]

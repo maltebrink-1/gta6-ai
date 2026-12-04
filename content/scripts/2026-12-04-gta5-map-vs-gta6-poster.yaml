@@ -1,0 +1,40 @@
+id: 2026-12-04-gta5-map-vs-gta6-poster
+status: ready
+created: '2026-12-04'
+author: claude
+format: versus
+title: "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster"
+hook_text: WHERE'S THE GTA 6 MAP?
+theme: sunset_drive
+lines:
+- text: Old GTA boxes had a map. GTA 6's poster costs 99 cents.
+  kind: hook
+  facts: [gta_past_paper_maps, gta6_map_poster]
+- text: Boxed copies of GTA 5 and Red Dead Redemption 2 came with a fold-out paper map.
+  kind: claim
+  facts: [gta_past_paper_maps]
+- text: GTA 6's physical box holds a download code, not even a disc.
+  kind: claim
+  facts: [gta6_physical_no_disc]
+- text: And Rockstar hasn't said whether a paper map ships in the box.
+  kind: claim
+  facts: [gta6_map_poster]
+- text: Instead, the Rockstar Store sells a double-sided poster for 99 cents.
+  kind: claim
+  facts: [gta6_map_poster]
+  card: {type: stat, big: '$0.99', small: DOUBLE-SIDED POSTER}
+- text: One side is the cover art. The other is the map of Leonida.
+  kind: claim
+  facts: [gta6_map_poster]
+- text: It's free with any other Rockstar Store order.
+  kind: claim
+  facts: [gta6_map_poster]
+- text: Rockstar also has the map as a free printable file on its site.
+  kind: claim
+  facts: [gta6_map_poster]
+- text: It's cheap, but I miss unfolding a map straight out of the box.
+  kind: opinion
+- text: Paper map or poster? Tell me below and follow for more.
+  kind: cta
+description: "Boxed copies of GTA 5 and Red Dead Redemption 2 came with a paper map. For GTA 6, Rockstar sells a double-sided cover art and Leonida map poster for $0.99 (free with any Rockstar Store order) and offers the map as a free printable file."
+tags: [GTA 6, GTA 6 map, Leonida, Rockstar Store, GTA 5, Red Dead Redemption 2, GTA VI, Rockstar Games]

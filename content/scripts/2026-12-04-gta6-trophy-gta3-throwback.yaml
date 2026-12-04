@@ -1,0 +1,37 @@
+id: 2026-12-04-gta6-trophy-gta3-throwback
+status: ready
+created: '2026-12-04'
+author: claude
+format: explainer
+title: "The GTA 6 Trophy That's a GTA 3 Throwback"
+hook_text: A GTA 3 THROWBACK IN GTA 6
+theme: sunset_drive
+lines:
+- text: Kotaku spotted a GTA 3 throwback hiding in a GTA 6 trophy.
+  kind: hook
+  facts: [gta6_banshee_gta3_nod]
+- text: The trophy is called Capital Offense.
+  kind: claim
+  facts: [gta6_banshee_trophy]
+  card: {type: text, big: CAPITAL OFFENSE, small: GTA 6 TROPHY}
+- text: You take a Bravado Banshee from the Sunrise Premium Autos showroom in Vice City's Southside.
+  kind: claim
+  facts: [gta6_banshee_trophy]
+- text: And you don't use the door. You drive it straight through the showroom window, then get away.
+  kind: claim
+  facts: [gta6_banshee_trophy]
+- text: Kotaku says it's a nod to how players grabbed a Banshee from a showroom in GTA 3.
+  kind: claim
+  facts: [gta6_banshee_gta3_nod]
+- text: GTA 3 came out in 2001, starring a lead called Claude.
+  kind: claim
+  facts: [gta_past_protagonists]
+- text: And Vice City itself first showed up back in 2002.
+  kind: claim
+  facts: [vice_city_2002]
+- text: That's the kind of detail only longtime fans catch, and I love it.
+  kind: opinion
+- text: Did you get Capital Offense yet? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "GTA 6's Capital Offense trophy has you drive a Bravado Banshee through a showroom window. Kotaku says it's a nod to grabbing a Banshee from a showroom in GTA 3 (2001)."
+tags: [GTA 6, GTA 6 trophies, Capital Offense, Bravado Banshee, GTA 3, Vice City, GTA VI, Rockstar Games]
