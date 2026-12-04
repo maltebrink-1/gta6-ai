@@ -2226,6 +2226,168 @@
       "theme": "sunset_drive",
       "title": "How Rockstar Wrote Criminals You Still Root For",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-01-justice-gta6-score-what-to-know": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-04T10:59:37+00:00",
+      "duration": 38.07,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_justice_score",
+        "gta6_justice_pusher",
+        "gta6_the_album",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "list",
+      "id": "2026-12-01-justice-gta6-score-what-to-know",
+      "platforms": {
+        "youtube": {
+          "id": "xTTeO4sKOjQ",
+          "privacy": "public",
+          "published_at": "2026-12-04T11:04:40+00:00",
+          "url": "https://youtube.com/shorts/xTTeO4sKOjQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 88.5,
+      "rendered_at": "2026-12-04T10:59:37+00:00",
+      "review": {
+        "decision": null,
+        "issue": 53,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-justice-gta6-score-what-to-know-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-justice-gta6-score-what-to-know.mp4"
+      },
+      "script": "content/scripts/2026-12-01-justice-gta6-score-what-to-know.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Second Album Is Coming. Here's What to Know",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-01-the-movie-behind-jason-duval": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-04T11:01:16+00:00",
+      "duration": 40.27,
+      "engine": "kokoro",
+      "fact_ids": [
+        "jason_the_getaway",
+        "jason_backstory",
+        "gta6_narrative_connection"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-01-the-movie-behind-jason-duval",
+      "platforms": {
+        "youtube": {
+          "id": "g49XNJrkNFY",
+          "privacy": "scheduled",
+          "published_at": "2026-12-04T11:04:43+00:00",
+          "scheduled_for": "2026-12-04T11:34:40Z",
+          "url": "https://youtube.com/shorts/g49XNJrkNFY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 92.6,
+      "rendered_at": "2026-12-04T11:01:16+00:00",
+      "review": {
+        "decision": null,
+        "issue": 54,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-the-movie-behind-jason-duval-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-the-movie-behind-jason-duval.mp4"
+      },
+      "script": "content/scripts/2026-12-01-the-movie-behind-jason-duval.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "The 1972 Movie Behind GTA 6's Jason Duval",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-01-why-gta6-casinos-are-locked": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-04T11:03:00+00:00",
+      "duration": 33.36,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_map_long_term",
+        "gta6_setting"
+      ],
+      "format": "explainer",
+      "id": "2026-12-01-why-gta6-casinos-are-locked",
+      "platforms": {
+        "youtube": {
+          "id": "Mmrixjn423w",
+          "privacy": "scheduled",
+          "published_at": "2026-12-04T11:04:45+00:00",
+          "scheduled_for": "2026-12-04T12:04:40Z",
+          "url": "https://youtube.com/shorts/Mmrixjn423w"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 97.3,
+      "rendered_at": "2026-12-04T11:03:00+00:00",
+      "review": {
+        "decision": null,
+        "issue": 55,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-why-gta6-casinos-are-locked-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-01-why-gta6-casinos-are-locked.mp4"
+      },
+      "script": "content/scripts/2026-12-01-why-gta6-casinos-are-locked.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Why You Can't Enter GTA 6's Casinos",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-02-gta6-revived-carly-rae-jepsen": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-04T11:04:34+00:00",
+      "duration": 36.18,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_run_away_with_me",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-02-gta6-revived-carly-rae-jepsen",
+      "platforms": {
+        "youtube": {
+          "id": "eL6Rw9pTvZc",
+          "privacy": "scheduled",
+          "published_at": "2026-12-04T11:04:47+00:00",
+          "scheduled_for": "2026-12-04T12:34:40Z",
+          "url": "https://youtube.com/shorts/eL6Rw9pTvZc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 87.9,
+      "rendered_at": "2026-12-04T11:04:34+00:00",
+      "review": {
+        "decision": null,
+        "issue": 56,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-revived-carly-rae-jepsen-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-revived-carly-rae-jepsen.mp4"
+      },
+      "script": "content/scripts/2026-12-02-gta6-revived-carly-rae-jepsen.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6 Just Brought Back a 2015 Pop Song",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
