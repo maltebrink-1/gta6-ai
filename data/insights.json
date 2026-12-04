@@ -100,33 +100,34 @@
    ]
   },
   {
-   "id": "2026-12-01-why-gta6-casinos-are-locked",
-   "title": "Why You Can't Enter GTA 6's Casinos",
-   "views": 0,
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 0.3,
    "engagement": 0.0,
-   "format": "explainer",
-   "theme": "ocean_breeze",
-   "length": "short (<35 s)",
+   "format": "qna",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
    "topics": [
-    "world"
+    "history",
+    "sales"
    ]
   },
   {
-   "id": "2026-12-02-gta6-revived-carly-rae-jepsen",
-   "title": "GTA 6 Just Brought Back a 2015 Pop Song",
-   "views": 0,
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 3,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 0.5,
    "engagement": 0.0,
-   "format": "spotlight",
-   "theme": "neon_night",
+   "format": "versus",
+   "theme": "swamp_glow",
    "length": "medium (35-45 s)",
    "topics": [
-    "music"
+    "world"
    ]
   }
  ],
@@ -164,7 +165,7 @@
    "videos": 16,
    "median_views_per_day": 23.0,
    "vs_channel": 1.63,
-   "engagement": 0.0192
+   "engagement": 0.0209
   },
   {
    "name": "reviews",
@@ -236,7 +237,7 @@
    "videos": 13,
    "median_views_per_day": 17.1,
    "vs_channel": 1.21,
-   "engagement": 0.0057
+   "engagement": 0.0069
   },
   {
    "name": "timeline",
@@ -294,7 +295,7 @@
    "videos": 15,
    "median_views_per_day": 17.1,
    "vs_channel": 1.21,
-   "engagement": 0.004
+   "engagement": 0.0067
   },
   {
    "name": "swamp_glow",
@@ -324,7 +325,7 @@
    "videos": 39,
    "median_views_per_day": 12.9,
    "vs_channel": 0.91,
-   "engagement": 0.0173
+   "engagement": 0.0174
   },
   {
    "name": "long (>45 s)",
