@@ -2388,6 +2388,167 @@
       "theme": "neon_night",
       "title": "GTA 6 Just Brought Back a 2015 Pop Song",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-02-gta6-thanksgiving-radio-ad": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-05T10:56:34+00:00",
+      "duration": 32.38,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_thanksgiving_radio_ad",
+        "gta6_release_date"
+      ],
+      "format": "explainer",
+      "id": "2026-12-02-gta6-thanksgiving-radio-ad",
+      "platforms": {
+        "youtube": {
+          "id": "EKm2fZlB7Zc",
+          "privacy": "public",
+          "published_at": "2026-12-05T11:02:00+00:00",
+          "url": "https://youtube.com/shorts/EKm2fZlB7Zc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 115.5,
+      "rendered_at": "2026-12-05T10:56:34+00:00",
+      "review": {
+        "decision": null,
+        "issue": 57,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-thanksgiving-radio-ad-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-thanksgiving-radio-ad.mp4"
+      },
+      "script": "content/scripts/2026-12-02-gta6-thanksgiving-radio-ad.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Wait, GTA 6 Knows It's Thanksgiving?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-02-gta6-theme-song-global-no1": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-05T10:58:20+00:00",
+      "duration": 37.33,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_flower_hurricane_global_no1",
+        "gta6_flower_hurricane_single"
+      ],
+      "format": "list",
+      "id": "2026-12-02-gta6-theme-song-global-no1",
+      "platforms": {
+        "youtube": {
+          "id": "ds33PhpTA9M",
+          "privacy": "scheduled",
+          "published_at": "2026-12-05T11:02:02+00:00",
+          "scheduled_for": "2026-12-05T11:32:00Z",
+          "url": "https://youtube.com/shorts/ds33PhpTA9M"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 99.5,
+      "rendered_at": "2026-12-05T10:58:20+00:00",
+      "review": {
+        "decision": null,
+        "issue": 58,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-theme-song-global-no1-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-gta6-theme-song-global-no1.mp4"
+      },
+      "script": "content/scripts/2026-12-02-gta6-theme-song-global-no1.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Big Song Just Hit No. 1 Outside the US",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-02-movies-behind-lucia-and-jason": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-05T11:00:02+00:00",
+      "duration": 34.34,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_couple_on_the_run_films",
+        "gta6_protagonists"
+      ],
+      "format": "list",
+      "id": "2026-12-02-movies-behind-lucia-and-jason",
+      "platforms": {
+        "youtube": {
+          "id": "EAn7MI1pRkI",
+          "privacy": "scheduled",
+          "published_at": "2026-12-05T11:02:04+00:00",
+          "scheduled_for": "2026-12-05T12:02:00Z",
+          "url": "https://youtube.com/shorts/EAn7MI1pRkI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 95.7,
+      "rendered_at": "2026-12-05T11:00:02+00:00",
+      "review": {
+        "decision": null,
+        "issue": 59,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-movies-behind-lucia-and-jason-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-02-movies-behind-lucia-and-jason.mp4"
+      },
+      "script": "content/scripts/2026-12-02-movies-behind-lucia-and-jason.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "The Movies Rockstar Watched to Build Lucia and Jason",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-03-every-chart-gta6-music-topped": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-05T11:01:53+00:00",
+      "duration": 36.87,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_no1",
+        "gta6_album_aria_no1",
+        "gta6_flower_hurricane_global_no1",
+        "gta6_justice_score"
+      ],
+      "format": "list",
+      "id": "2026-12-03-every-chart-gta6-music-topped",
+      "platforms": {
+        "youtube": {
+          "id": "3JbXsCl4aqs",
+          "privacy": "scheduled",
+          "published_at": "2026-12-05T11:02:07+00:00",
+          "scheduled_for": "2026-12-05T12:32:00Z",
+          "url": "https://youtube.com/shorts/3JbXsCl4aqs"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 104.3,
+      "rendered_at": "2026-12-05T11:01:53+00:00",
+      "review": {
+        "decision": null,
+        "issue": 60,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-every-chart-gta6-music-topped-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-every-chart-gta6-music-topped.mp4"
+      },
+      "script": "content/scripts/2026-12-03-every-chart-gta6-music-topped.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Every Chart GTA 6's Music Has Topped So Far",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
