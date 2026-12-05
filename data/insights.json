@@ -147,18 +147,18 @@
    "engagement": 0.0178
   },
   {
+   "name": "music",
+   "videos": 8,
+   "median_views_per_day": 24.2,
+   "vs_channel": 1.58,
+   "engagement": 0.0066
+  },
+  {
    "name": "awards",
    "videos": 5,
    "median_views_per_day": 23.7,
    "vs_channel": 1.55,
    "engagement": 0.0038
-  },
-  {
-   "name": "music",
-   "videos": 8,
-   "median_views_per_day": 22.4,
-   "vs_channel": 1.47,
-   "engagement": 0.0066
   },
   {
    "name": "reviews",
@@ -235,8 +235,8 @@
   {
    "name": "explainer",
    "videos": 5,
-   "median_views_per_day": 18.0,
-   "vs_channel": 1.18,
+   "median_views_per_day": 18.4,
+   "vs_channel": 1.2,
    "engagement": 0.0217
   },
   {
@@ -279,8 +279,8 @@
   {
    "name": "neon_night",
    "videos": 9,
-   "median_views_per_day": 21.2,
-   "vs_channel": 1.39,
+   "median_views_per_day": 24.7,
+   "vs_channel": 1.61,
    "engagement": 0.0173
   },
   {
