@@ -168,18 +168,18 @@
    "engagement": 0.0207
   },
   {
+   "name": "characters",
+   "videos": 16,
+   "median_views_per_day": 15.3,
+   "vs_channel": 1.02,
+   "engagement": 0.0209
+  },
+  {
    "name": "records",
    "videos": 5,
    "median_views_per_day": 15.3,
    "vs_channel": 1.02,
    "engagement": 0.0069
-  },
-  {
-   "name": "characters",
-   "videos": 16,
-   "median_views_per_day": 14.4,
-   "vs_channel": 0.96,
-   "engagement": 0.0209
   },
   {
    "name": "trailers",
@@ -242,8 +242,8 @@
   {
    "name": "spotlight",
    "videos": 13,
-   "median_views_per_day": 15.6,
-   "vs_channel": 1.04,
+   "median_views_per_day": 16.0,
+   "vs_channel": 1.06,
    "engagement": 0.0069
   },
   {
@@ -286,8 +286,8 @@
   {
    "name": "wanted_level",
    "videos": 15,
-   "median_views_per_day": 15.6,
-   "vs_channel": 1.04,
+   "median_views_per_day": 16.0,
+   "vs_channel": 1.06,
    "engagement": 0.0066
   },
   {
@@ -323,8 +323,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 39,
-   "median_views_per_day": 13.2,
-   "vs_channel": 0.88,
+   "median_views_per_day": 14.7,
+   "vs_channel": 0.98,
    "engagement": 0.0174
   },
   {
