@@ -156,7 +156,7 @@
   {
    "name": "music",
    "videos": 8,
-   "median_views_per_day": 22.5,
+   "median_views_per_day": 22.4,
    "vs_channel": 1.47,
    "engagement": 0.0066
   },
@@ -170,8 +170,8 @@
   {
    "name": "characters",
    "videos": 16,
-   "median_views_per_day": 15.4,
-   "vs_channel": 1.01,
+   "median_views_per_day": 15.7,
+   "vs_channel": 1.02,
    "engagement": 0.0209
   },
   {
@@ -228,22 +228,22 @@
   {
    "name": "list",
    "videos": 9,
-   "median_views_per_day": 42.6,
-   "vs_channel": 2.78,
+   "median_views_per_day": 42.9,
+   "vs_channel": 2.8,
    "engagement": 0.0174
   },
   {
    "name": "explainer",
    "videos": 5,
-   "median_views_per_day": 18.4,
-   "vs_channel": 1.2,
+   "median_views_per_day": 18.0,
+   "vs_channel": 1.18,
    "engagement": 0.0217
   },
   {
    "name": "spotlight",
    "videos": 13,
-   "median_views_per_day": 15.6,
-   "vs_channel": 1.02,
+   "median_views_per_day": 16.0,
+   "vs_channel": 1.05,
    "engagement": 0.0069
   },
   {
@@ -279,15 +279,15 @@
   {
    "name": "neon_night",
    "videos": 9,
-   "median_views_per_day": 21.3,
+   "median_views_per_day": 21.2,
    "vs_channel": 1.39,
    "engagement": 0.0173
   },
   {
    "name": "wanted_level",
    "videos": 15,
-   "median_views_per_day": 15.6,
-   "vs_channel": 1.02,
+   "median_views_per_day": 16.0,
+   "vs_channel": 1.05,
    "engagement": 0.0066
   },
   {
