@@ -36,6 +36,22 @@
    ]
   },
   {
+   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
+   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
+   "views": 114,
+   "likes": 2,
+   "comments": 0,
+   "views_per_day": 114.0,
+   "engagement": 0.0175,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "release",
+    "world"
+   ]
+  },
+  {
    "id": "2026-11-22-lucia-a-first-for-gta",
    "title": "Why Lucia Is a First for GTA",
    "views": 1043,
@@ -64,22 +80,6 @@
    "length": "medium (35-45 s)",
    "topics": [
     "updates"
-   ]
-  },
-  {
-   "id": "2026-11-22-every-gta-lead-before-lucia",
-   "title": "Every GTA Lead Before Lucia and Jason",
-   "views": 1044,
-   "likes": 19,
-   "comments": 2,
-   "views_per_day": 90.8,
-   "engagement": 0.0201,
-   "format": "list",
-   "theme": "swamp_glow",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "characters",
-    "history"
    ]
   }
  ],
@@ -142,8 +142,8 @@
   {
    "name": "music",
    "videos": 10,
-   "median_views_per_day": 30.0,
-   "vs_channel": 1.71,
+   "median_views_per_day": 27.4,
+   "vs_channel": 1.56,
    "engagement": 0.0054
   },
   {
@@ -200,7 +200,7 @@
    "videos": 12,
    "median_views_per_day": 9.9,
    "vs_channel": 0.56,
-   "engagement": 0.0057
+   "engagement": 0.0088
   },
   {
    "name": "release",
@@ -228,8 +228,8 @@
   {
    "name": "list",
    "videos": 12,
-   "median_views_per_day": 35.0,
-   "vs_channel": 1.99,
+   "median_views_per_day": 35.5,
+   "vs_channel": 2.02,
    "engagement": 0.012
   },
   {
@@ -237,7 +237,7 @@
    "videos": 6,
    "median_views_per_day": 18.9,
    "vs_channel": 1.08,
-   "engagement": 0.0166
+   "engagement": 0.0196
   },
   {
    "name": "spotlight",
@@ -279,8 +279,8 @@
   {
    "name": "neon_night",
    "videos": 10,
-   "median_views_per_day": 30.0,
-   "vs_channel": 1.71,
+   "median_views_per_day": 29.4,
+   "vs_channel": 1.67,
    "engagement": 0.0181
   },
   {
@@ -316,8 +316,8 @@
   {
    "name": "short (<35 s)",
    "videos": 17,
-   "median_views_per_day": 30.0,
-   "vs_channel": 1.71,
+   "median_views_per_day": 28.0,
+   "vs_channel": 1.6,
    "engagement": 0.0057
   },
   {
