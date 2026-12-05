@@ -116,18 +116,18 @@
    ]
   },
   {
-   "id": "2026-12-02-gta6-theme-song-global-no1",
-   "title": "GTA 6's Big Song Just Hit No. 1 Outside the US",
+   "id": "2026-12-02-movies-behind-lucia-and-jason",
+   "title": "The Movies Rockstar Watched to Build Lucia and Jason",
    "views": 0,
    "likes": 0,
    "comments": 0,
    "views_per_day": 0.0,
    "engagement": 0.0,
    "format": "list",
-   "theme": "wanted_level",
-   "length": "medium (35-45 s)",
+   "theme": "neon_night",
+   "length": "short (<35 s)",
    "topics": [
-    "music"
+    "characters"
    ]
   }
  ],
@@ -279,8 +279,8 @@
   {
    "name": "neon_night",
    "videos": 10,
-   "median_views_per_day": 23.9,
-   "vs_channel": 1.69,
+   "median_views_per_day": 25.2,
+   "vs_channel": 1.78,
    "engagement": 0.012
   },
   {
