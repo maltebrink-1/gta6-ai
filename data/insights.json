@@ -38,11 +38,11 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 141,
+   "views": 143,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 141.0,
-   "engagement": 0.0213,
+   "views_per_day": 143.0,
+   "engagement": 0.021,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -142,8 +142,8 @@
   {
    "name": "music",
    "videos": 10,
-   "median_views_per_day": 35.6,
-   "vs_channel": 1.96,
+   "median_views_per_day": 36.5,
+   "vs_channel": 2.01,
    "engagement": 0.0054
   },
   {
@@ -228,8 +228,8 @@
   {
    "name": "list",
    "videos": 12,
-   "median_views_per_day": 41.5,
-   "vs_channel": 2.28,
+   "median_views_per_day": 42.0,
+   "vs_channel": 2.3,
    "engagement": 0.012
   },
   {
@@ -237,7 +237,7 @@
    "videos": 6,
    "median_views_per_day": 18.9,
    "vs_channel": 1.04,
-   "engagement": 0.0215
+   "engagement": 0.0214
   },
   {
    "name": "spotlight",
@@ -279,15 +279,15 @@
   {
    "name": "neon_night",
    "videos": 10,
-   "median_views_per_day": 35.1,
-   "vs_channel": 1.93,
+   "median_views_per_day": 35.5,
+   "vs_channel": 1.95,
    "engagement": 0.0181
   },
   {
    "name": "wanted_level",
    "videos": 17,
-   "median_views_per_day": 21.3,
-   "vs_channel": 1.17,
+   "median_views_per_day": 23.3,
+   "vs_channel": 1.28,
    "engagement": 0.0041
   },
   {
@@ -295,7 +295,7 @@
    "videos": 16,
    "median_views_per_day": 17.2,
    "vs_channel": 0.95,
-   "engagement": 0.0215
+   "engagement": 0.0214
   },
   {
    "name": "swamp_glow",
