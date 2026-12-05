@@ -228,15 +228,15 @@
   {
    "name": "list",
    "videos": 9,
-   "median_views_per_day": 42.6,
-   "vs_channel": 2.83,
+   "median_views_per_day": 42.9,
+   "vs_channel": 2.85,
    "engagement": 0.0174
   },
   {
    "name": "explainer",
    "videos": 5,
-   "median_views_per_day": 17.3,
-   "vs_channel": 1.15,
+   "median_views_per_day": 18.0,
+   "vs_channel": 1.2,
    "engagement": 0.0217
   },
   {
