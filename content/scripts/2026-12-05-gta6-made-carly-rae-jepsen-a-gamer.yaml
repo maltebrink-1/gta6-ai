@@ -1,0 +1,35 @@
+id: 2026-12-05-gta6-made-carly-rae-jepsen-a-gamer
+status: ready
+created: '2026-12-05'
+author: claude
+format: list
+title: "GTA 6 Might Turn Carly Rae Jepsen Into a Gamer"
+hook_text: CARLY RAE JEPSEN, GAMER?
+theme: neon_night
+lines:
+- text: GTA 6 might turn Carly Rae Jepsen into a gamer.
+  kind: hook
+  facts: [jepsen_late_in_life_gamer]
+- text: One. A remix of her 2015 song Run Away With Me plays in the Chapter One mission Day Release, as Lucia.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+- text: Two. The original is on the in-game station Flash FM.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+- text: Three. Billboard says it hit 281,000 US streams on November 23rd, about 1,100% more than the day before launch.
+  kind: claim
+  facts: [gta6_run_away_with_me]
+  card: {type: stat, big: '1,100%', small: MORE US STREAMS IN DAYS}
+- text: Four. GTA 6's own album debuted at number one on the Billboard 200, a first for any video game soundtrack.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Five. And Jepsen said she's going to become a late-in-life gamer.
+  kind: claim
+  facts: [jepsen_late_in_life_gamer]
+  card: {type: text, big: '"A LATE IN LIFE GAMER"', small: CARLY RAE JEPSEN}
+- text: An old favourite, a brand new audience, and maybe a new player too.
+  kind: opinion
+- text: Which GTA 6 song is stuck in your head? Comment and follow for more.
+  kind: cta
+description: "Carly Rae Jepsen's 2015 hit Run Away With Me plays in GTA 6's Chapter One mission Day Release, and its US streams jumped about 1,100% (Billboard, Luminate data). Jepsen said in interviews she's going to become a 'late in life gamer'."
+tags: [GTA 6, Carly Rae Jepsen, Run Away With Me, GTA 6 soundtrack, GTA 6 music, GTA VI, Rockstar Games]

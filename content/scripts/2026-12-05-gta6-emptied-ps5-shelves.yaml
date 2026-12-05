@@ -1,0 +1,38 @@
+id: 2026-12-05-gta6-emptied-ps5-shelves
+status: ready
+created: '2026-12-05'
+author: claude
+format: explainer
+title: "How GTA 6 Emptied PS5 Shelves Before Black Friday"
+hook_text: WHERE DID ALL THE PS5s GO?
+theme: wanted_level
+lines:
+- text: Tried to buy a PS5 lately? Blame GTA 6.
+  kind: hook
+  facts: [gta6_ps5_sold_out_us]
+- text: The rush started early. Circana says US PS5 sales hit more than 2.4 times last year's level in the week before GTA 6 launched.
+  kind: claim
+  facts: [gta6_console_sales_surge]
+  card: {type: stat, big: '2.4x', small: US PS5 SALES BEFORE LAUNCH}
+- text: Then GTA 6 officially launched on November 19th, 2026.
+  kind: claim
+  facts: [gta6_release_date]
+- text: Sony says more than 39 million people played GTA 6 on PS5 in its first four days.
+  kind: claim
+  facts: [gta6_ps5_players]
+- text: According to Circana, 61% of US PS5 players active on launch day played GTA 6.
+  kind: claim
+  facts: [gta6_circana_launch_day]
+- text: About a week after launch, PS5s were reported sold out at PlayStation Direct, Best Buy and Amazon.
+  kind: claim
+  facts: [gta6_ps5_sold_out_us]
+  card: {type: stat, big: SOLD OUT, small: PS DIRECT · BEST BUY · AMAZON}
+- text: That hit just as Black Friday shopping kicked off.
+  kind: claim
+  facts: [gta6_ps5_sold_out_us]
+- text: One game, and the shelves went quiet.
+  kind: opinion
+- text: Did you buy a console for GTA 6? Tell me below and follow for more.
+  kind: cta
+description: "Circana data showed US PS5 sales up more than 2.4x in the week before GTA 6 launched, and about a week after launch PS5s were reported sold out at PlayStation Direct, Best Buy and Amazon as Black Friday began (Push Square, GGRecon, Notebookcheck)."
+tags: [GTA 6, PS5, PS5 sold out, Black Friday, Circana, PlayStation 5, GTA VI, Rockstar Games]

@@ -1,0 +1,37 @@
+id: 2026-12-05-king-of-the-hill-voice-in-gta6
+status: ready
+created: '2026-12-05'
+author: claude
+format: list
+title: "Fans Heard Stephen Root in GTA 6 Before He Said a Word"
+hook_text: FANS KNEW THAT VOICE
+theme: neon_night
+lines:
+- text: Fans spotted this GTA 6 actor by his voice alone.
+  kind: hook
+  facts: [stephen_root_brian_heder]
+- text: One. Fans recognised Stephen Root's voice in Trailer 2.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: Two. Then Root confirmed to the Associated Press that he's in GTA 6.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: Three. He plays Brian Heder, a drug runner in the Leonida Keys and a mentor figure to Jason.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+  card: {type: stat, big: BRIAN HEDER, small: PLAYED BY STEPHEN ROOT}
+- text: Four. That fits. Rockstar describes Jason as an Army veteran who ended up working for drug runners in the Keys.
+  kind: claim
+  facts: [jason_backstory]
+- text: Five. Root was the first GTA 6 actor to confirm a role publicly.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: Six. The leads only went public on launch day. The credits list Manni L. Perez as Lucia and Dylan Rourke as Jason.
+  kind: claim
+  facts: [gta6_lead_actors]
+- text: Some voices are just impossible to hide.
+  kind: opinion
+- text: Which GTA 6 voice did you recognise? Comment and follow for more.
+  kind: cta
+description: "Stephen Root confirmed to the Associated Press that he plays Brian Heder in GTA 6, a Leonida Keys drug runner and mentor figure to Jason. Fans had recognised his voice in Trailer 2, and he was the first cast member to confirm a role publicly."
+tags: [GTA 6, Stephen Root, Brian Heder, GTA 6 cast, Jason Duval, GTA 6 voice actors, GTA VI, Rockstar Games]

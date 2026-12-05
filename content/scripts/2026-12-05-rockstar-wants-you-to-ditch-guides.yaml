@@ -1,0 +1,35 @@
+id: 2026-12-05-rockstar-wants-you-to-ditch-guides
+status: ready
+created: '2026-12-05'
+author: claude
+format: spotlight
+title: "Rockstar Hopes You'll Stop Using GTA 6 Guides"
+hook_text: PUT THE GUIDE DOWN
+theme: sunset_drive
+lines:
+- text: Rockstar's Stephen Donkin wants you to stop chasing checklists.
+  kind: hook
+  facts: [donkin_stop_thinking_in_tasks]
+- text: Rockstar's design boss Stephen Donkin hopes you'll stop thinking in tasks, completion percentages and online guides.
+  kind: claim
+  facts: [donkin_stop_thinking_in_tasks]
+  card: {type: text, big: '"STOP THINKING IN TASKS"', small: STEPHEN DONKIN · ROCKSTAR}
+- text: Donkin says the idea is to follow your curiosity and let Leonida unfold.
+  kind: claim
+  facts: [donkin_stop_thinking_in_tasks]
+- text: And there's a lot to stumble into. Rockstar says Leonida has more than 170 animal species.
+  kind: claim
+  facts: [gta6_wildlife_count]
+  card: {type: stat, big: '170+', small: ANIMAL SPECIES IN LEONIDA}
+- text: Rockstar says that includes more than 60 types of birds and over 30 land mammals.
+  kind: claim
+  facts: [gta6_wildlife_count]
+- text: Donkin also told Kotaku the map was built for the long term.
+  kind: claim
+  facts: [gta6_map_long_term]
+- text: Honestly? Getting lost might be the best way to play.
+  kind: opinion
+- text: Are you a guide player or a wanderer? Comment and follow for more.
+  kind: cta
+description: "Rockstar VP of design Stephen Donkin said he hopes GTA 6 players will stop thinking in tasks, completion percentages and online guides, and let Leonida unfold. Rockstar says the state has more than 170 animal species."
+tags: [GTA 6, Stephen Donkin, Leonida, GTA 6 exploration, GTA 6 wildlife, GTA VI, Rockstar Games]

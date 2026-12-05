@@ -1511,3 +1511,74 @@ facts:
         publisher: GamesRadar+
       - url: https://beebom.com/is-gta-6-physical-map-included-in-box/
         publisher: Beebom
+
+  # ── Added 2026-12-05 ────────────────────────────────────────────────────────
+  - id: stephen_root_brian_heder
+    claim: "Actor Stephen Root confirmed to the Associated Press in September 2026 that he is in GTA VI, playing Brian Heder, a drug runner in the Leonida Keys and a mentor figure to Jason. Fans had linked his voice to the character after Trailer 2, and he was the first GTA VI cast member to confirm a role publicly."
+    say:
+      - "Stephen Root confirmed to the Associated Press that he's in GTA 6."
+      - "He plays Brian Heder, a drug runner in the Leonida Keys and a mentor figure to Jason."
+      - "Fans recognised his voice in Trailer 2, months before he said a word."
+      - "He was the first GTA 6 actor to confirm a role publicly."
+    status: confirmed
+    category: characters
+    as_of: 2026-12-05
+    recheck_days: 365
+    sources:
+      - url: https://au.variety.com/2026/digital/news/stephen-root-gta-6-drug-trafficker-40399/
+        publisher: Variety Australia (citing the AP interview)
+      - url: https://www.pushsquare.com/news/2026/09/the-first-gta-6-actor-has-confirmed-their-involvement-and-nobodys-surprised
+        publisher: Push Square
+      - url: https://shacknews.com/article/150721/stephen-root-gta-6
+        publisher: Shacknews
+      - url: https://beebom.com/stephen-root-confirms-his-gta-6-role-as-brian-heder/amp/
+        publisher: Beebom
+
+  - id: gta6_ps5_sold_out_us
+    claim: "About a week after GTA VI's November 19, 2026 launch, PS5 consoles were reported sold out at major US retailers including PlayStation Direct, Best Buy and Amazon, just as Black Friday shopping began (reports from November 24-25, 2026). Isolated stock could still turn up in stores."
+    say:
+      - "About a week after launch, PS5s were reported sold out at PlayStation Direct, Best Buy and Amazon."
+      - "That hit just as Black Friday shopping kicked off."
+    status: confirmed
+    category: tech
+    as_of: 2026-12-05
+    recheck_days: 30
+    sources:
+      - url: https://pushsquare.com/news/2026/11/gta-6-causes-ps5-consoles-to-sell-out-in-us-before-black-friday
+        publisher: Push Square
+      - url: https://www.ggrecon.com/articles/ps5-sold-out-gta-6-launch/
+        publisher: GGRecon
+      - url: https://notebookcheck.net/GTA-6-release-date-causes-mass-PS5-console-shortage-before-Black-Friday-sales.1459434.0.html
+        publisher: Notebookcheck
+
+  - id: jepsen_late_in_life_gamer
+    claim: "After 'Run Away With Me' took off again through GTA VI, Carly Rae Jepsen said in interviews (late November 2026) that she is 'going to become a late in life gamer'."
+    say:
+      - "Carly Rae Jepsen said she's going to become a late-in-life gamer."
+    status: confirmed
+    category: music
+    as_of: 2026-12-05
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693
+        publisher: Kotaku
+      - url: https://www.gtaboom.com/gta-6-just-got-carly-rae-jepsen-to-buy-a-playstation-9d5e
+        publisher: GTA Boom
+      - url: https://dnyuz.com/?p=343884
+        publisher: DNYUZ (republishing the Los Angeles Times interview)
+
+  - id: donkin_stop_thinking_in_tasks
+    claim: "Rockstar VP of design Stephen Donkin said he hopes GTA VI players will eventually stop thinking in tasks, completion percentages and online guides, and instead follow their curiosity and let Leonida unfold as they spend time in it."
+    say:
+      - "Rockstar's design boss Stephen Donkin hopes you'll stop thinking in tasks, completion percentages and online guides."
+      - "Donkin says the idea is to follow your curiosity and let Leonida unfold."
+    status: reported
+    attribution: Donkin
+    category: culture
+    as_of: 2026-12-05
+    recheck_days: 180
+    sources:
+      - url: https://rockstarintel.com/rockstar-developer-explains-how-players-should-experience-gta-vi/
+        publisher: RockstarINTEL
+      - url: https://mixed-news.com/en/gta-6-rockstar-design-boss-stop-thinking-in-tasks-explore-leonida/
+        publisher: Mixed
