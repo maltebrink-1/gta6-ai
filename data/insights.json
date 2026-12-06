@@ -7,11 +7,11 @@
   {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 171,
+   "views": 181,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 171.0,
-   "engagement": 0.0117,
+   "views_per_day": 181.0,
+   "engagement": 0.011,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -36,35 +36,35 @@
    ]
   },
   {
-   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
-   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 237,
-   "likes": 4,
-   "comments": 0,
-   "views_per_day": 158.0,
-   "engagement": 0.0169,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "release",
-    "world"
-   ]
-  },
-  {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 157,
+   "views": 161,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 157.0,
-   "engagement": 0.0064,
+   "views_per_day": 161.0,
+   "engagement": 0.0062,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
     "characters",
     "history"
+   ]
+  },
+  {
+   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
+   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
+   "views": 238,
+   "likes": 4,
+   "comments": 0,
+   "views_per_day": 158.7,
+   "engagement": 0.0168,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "release",
+    "world"
    ]
   },
   {
@@ -134,18 +134,18 @@
  ],
  "topics": [
   {
+   "name": "history",
+   "videos": 21,
+   "median_views_per_day": 43.0,
+   "vs_channel": 2.84,
+   "engagement": 0.0174
+  },
+  {
    "name": "tech",
    "videos": 3,
    "median_views_per_day": 36.0,
    "vs_channel": 2.38,
    "engagement": 0.0217
-  },
-  {
-   "name": "history",
-   "videos": 21,
-   "median_views_per_day": 32.0,
-   "vs_channel": 2.11,
-   "engagement": 0.0174
   },
   {
    "name": "music",
@@ -173,7 +173,7 @@
    "videos": 19,
    "median_views_per_day": 15.1,
    "vs_channel": 1.0,
-   "engagement": 0.0117
+   "engagement": 0.011
   },
   {
    "name": "records",
@@ -201,7 +201,7 @@
    "videos": 13,
    "median_views_per_day": 8.9,
    "vs_channel": 0.59,
-   "engagement": 0.0169
+   "engagement": 0.0168
   },
   {
    "name": "updates",
@@ -336,5 +336,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics tech, history and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, tech and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
