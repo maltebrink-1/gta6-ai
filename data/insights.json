@@ -22,10 +22,10 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 236,
+   "views": 237,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 157.3,
+   "views_per_day": 158.0,
    "engagement": 0.0169,
    "format": "explainer",
    "theme": "sunset_drive",
@@ -36,12 +36,28 @@
    ]
   },
   {
+   "id": "2026-12-04-gta5-map-vs-gta6-poster",
+   "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
+   "views": 152,
+   "likes": 2,
+   "comments": 0,
+   "views_per_day": 152.0,
+   "engagement": 0.0132,
+   "format": "versus",
+   "theme": "sunset_drive",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "history",
+    "release"
+   ]
+  },
+  {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 141,
+   "views": 130,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 141.0,
+   "views_per_day": 130.0,
    "engagement": 0.0,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -49,22 +65,6 @@
    "topics": [
     "characters",
     "history"
-   ]
-  },
-  {
-   "id": "2026-12-04-gta5-map-vs-gta6-poster",
-   "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 140,
-   "likes": 2,
-   "comments": 0,
-   "views_per_day": 140.0,
-   "engagement": 0.0143,
-   "format": "versus",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "history",
-    "release"
    ]
   },
   {
@@ -143,8 +143,8 @@
   {
    "name": "tech",
    "videos": 3,
-   "median_views_per_day": 32.0,
-   "vs_channel": 2.11,
+   "median_views_per_day": 31.0,
+   "vs_channel": 2.05,
    "engagement": 0.0217
   },
   {
@@ -173,7 +173,7 @@
    "videos": 19,
    "median_views_per_day": 15.1,
    "vs_channel": 1.0,
-   "engagement": 0.0143
+   "engagement": 0.0132
   },
   {
    "name": "records",
@@ -280,8 +280,8 @@
   {
    "name": "neon_night",
    "videos": 11,
-   "median_views_per_day": 31.3,
-   "vs_channel": 2.07,
+   "median_views_per_day": 31.0,
+   "vs_channel": 2.05,
    "engagement": 0.0189
   },
   {
