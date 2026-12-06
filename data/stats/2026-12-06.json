@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "collected_at": "2026-12-06T19:55:26+00:00",
+ "collected_at": "2026-12-06T20:51:02+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
@@ -353,7 +353,7 @@
     "title": "Wait, GTA 6 Knows It's Thanksgiving?"
    },
    "ds33PhpTA9M": {
-    "views": 54,
+    "views": 55,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Big Song Just Hit No. 1 Outside the US"
@@ -371,8 +371,8 @@
     "title": "Every Chart GTA 6's Music Has Topped So Far"
    },
    "EBfPXSgZth8": {
-    "views": 130,
-    "likes": 0,
+    "views": 157,
+    "likes": 1,
     "comments": 0,
     "title": "GTA 6 Almost Had Four Playable Characters"
    },
@@ -383,13 +383,13 @@
     "title": "GTA 6 Isn't on PC, So Red Dead Redemption 2 Broke a Record"
    },
    "FjDRC8PNENk": {
-    "views": 31,
+    "views": 36,
     "likes": 1,
     "comments": 0,
     "title": "33,000 NPCs? GTA 6's World by the Numbers"
    },
    "iynLABVljn8": {
-    "views": 152,
+    "views": 171,
     "likes": 2,
     "comments": 0,
     "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster"
@@ -432,6 +432,14 @@
     "day": "2026-12-03",
     "views": 215,
     "likes": 5,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-04",
+    "views": 146,
+    "likes": 1,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0

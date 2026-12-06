@@ -5,6 +5,22 @@
  "channel_median_views_per_day": 15.1,
  "top_videos": [
   {
+   "id": "2026-12-04-gta5-map-vs-gta6-poster",
+   "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
+   "views": 171,
+   "likes": 2,
+   "comments": 0,
+   "views_per_day": 171.0,
+   "engagement": 0.0117,
+   "format": "versus",
+   "theme": "sunset_drive",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "history",
+    "release"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1054,
@@ -36,29 +52,13 @@
    ]
   },
   {
-   "id": "2026-12-04-gta5-map-vs-gta6-poster",
-   "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 152,
-   "likes": 2,
-   "comments": 0,
-   "views_per_day": 152.0,
-   "engagement": 0.0132,
-   "format": "versus",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "history",
-    "release"
-   ]
-  },
-  {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 130,
-   "likes": 0,
+   "views": 157,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 130.0,
-   "engagement": 0.0,
+   "views_per_day": 157.0,
+   "engagement": 0.0064,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -134,18 +134,18 @@
  ],
  "topics": [
   {
+   "name": "tech",
+   "videos": 3,
+   "median_views_per_day": 36.0,
+   "vs_channel": 2.38,
+   "engagement": 0.0217
+  },
+  {
    "name": "history",
    "videos": 21,
    "median_views_per_day": 32.0,
    "vs_channel": 2.11,
    "engagement": 0.0174
-  },
-  {
-   "name": "tech",
-   "videos": 3,
-   "median_views_per_day": 31.0,
-   "vs_channel": 2.05,
-   "engagement": 0.0217
   },
   {
    "name": "music",
@@ -173,7 +173,7 @@
    "videos": 19,
    "median_views_per_day": 15.1,
    "vs_channel": 1.0,
-   "engagement": 0.0132
+   "engagement": 0.0117
   },
   {
    "name": "records",
@@ -229,8 +229,8 @@
   {
    "name": "list",
    "videos": 13,
-   "median_views_per_day": 33.6,
-   "vs_channel": 2.22,
+   "median_views_per_day": 36.0,
+   "vs_channel": 2.38,
    "engagement": 0.0174
   },
   {
@@ -238,7 +238,7 @@
    "videos": 14,
    "median_views_per_day": 19.1,
    "vs_channel": 1.26,
-   "engagement": 0.0063
+   "engagement": 0.0066
   },
   {
    "name": "explainer",
@@ -280,8 +280,8 @@
   {
    "name": "neon_night",
    "videos": 11,
-   "median_views_per_day": 31.0,
-   "vs_channel": 2.05,
+   "median_views_per_day": 31.3,
+   "vs_channel": 2.07,
    "engagement": 0.0189
   },
   {
@@ -336,5 +336,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics history, tech and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics tech, history and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
