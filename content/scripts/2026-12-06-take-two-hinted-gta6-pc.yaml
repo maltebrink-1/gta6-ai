@@ -1,0 +1,34 @@
+id: 2026-12-06-take-two-hinted-gta6-pc
+status: ready
+created: '2026-12-06'
+author: claude
+format: news
+title: "Did Take-Two Just Hint at GTA 6 on PC?"
+hook_text: TAKE-TWO'S PC SLIP?
+theme: sunset_drive
+lines:
+- text: Take-Two's own legal notices just mentioned GTA 6 on PC.
+  kind: hook
+  facts: [gta6_dmca_commercial_release]
+- text: In early December, Take-Two sent GitHub new takedown notices against unofficial GTA 6 PC ports.
+  kind: claim
+  facts: [gta6_dmca_commercial_release]
+- text: The notices say those projects tried to make a PC version "prior to Take-Two's commercial release."
+  kind: claim
+  facts: [gta6_dmca_commercial_release]
+  card: {type: text, big: '"PRIOR TO TAKE-TWO''S COMMERCIAL RELEASE"', small: TAKE-TWO DMCA NOTICES}
+- text: Several outlets read that as a hint that an official PC version is planned.
+  kind: claim
+  facts: [gta6_dmca_commercial_release]
+- text: But that's not an announcement. Rockstar still hasn't confirmed a PC version or a date.
+  kind: claim
+  facts: [gta6_dmca_commercial_release, gta6_no_pc_date]
+- text: For history, GTA 5 hit PC in April 2015, about a year and a half after consoles.
+  kind: claim
+  facts: [gta5_pc_gap]
+- text: So don't sell your console yet, but the wait might not be forever.
+  kind: opinion
+- text: Waiting for PC or already playing? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "Take-Two's December 2026 DMCA notices against unofficial GTA 6 PC ports refer to a PC version 'prior to Take-Two's commercial release'; Rockstar has not announced a PC version or date (Gamereactor, Notebookcheck, XDA)."
+tags: [GTA 6, GTA 6 PC, Take-Two, DMCA, GitHub, PC port, GTA VI, Rockstar Games]

@@ -1,0 +1,35 @@
+id: 2026-12-06-gta6-music-big-week
+status: ready
+created: '2026-12-06'
+author: claude
+format: list
+title: "GTA 6's Music Is About to Have a Huge Week"
+hook_text: GTA 6 MUSIC'S BIGGEST WEEK
+theme: wanted_level
+lines:
+- text: GTA 6's music is about to have a huge week.
+  kind: hook
+  facts: [tga_2026_gta6_music_performance]
+- text: First, the album. GTA 6's album debuted at number one on the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: It's the first video game soundtrack ever to top that chart.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Next, December 10th. The Game Awards just announced a live performance called The Music of Grand Theft Auto 6.
+  kind: claim
+  facts: [tga_2026_gta6_music_performance]
+  card: {type: text, big: DEC 10, small: LIVE AT THE GAME AWARDS}
+- text: That's the same night GTA 6 goes for awards, after getting eight nominations.
+  kind: claim
+  facts: [gta6_game_awards_2026, tga_2026_gta6_music_performance]
+- text: Then December 11th. Rockstar says the original score, by the French duo Justice, drops with 30 tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+  card: {type: stat, big: '30', small: TRACKS ON THE JUSTICE SCORE}
+- text: A chart record, a live show and a new release in one month. Not bad for a game.
+  kind: opinion
+- text: Which GTA 6 song is stuck in your head? Tell me below and follow for more.
+  kind: cta
+description: "GTA 6's album topped the Billboard 200, The Game Awards will feature 'The Music of Grand Theft Auto VI' on December 10, and Rockstar's Justice score releases December 11 (Billboard, Final Weapon, Insider Gaming, Rockstar)."
+tags: [GTA 6, GTA 6 music, The Game Awards 2026, Justice, GTA 6 soundtrack, Billboard 200, GTA VI, Rockstar Games]

@@ -1582,3 +1582,82 @@ facts:
         publisher: RockstarINTEL
       - url: https://mixed-news.com/en/gta-6-rockstar-design-boss-stop-thinking-in-tasks-explore-leonida/
         publisher: Mixed
+
+  # ── Added 2026-12-06 ───────────────────────────────────────────────────────
+  - id: gta6_bnf_archive
+    claim: "On December 3, 2026, Rockstar deposited a copy of GTA VI and unpublished development material (including sketches and working versions of the game) with the Bibliothèque nationale de France (BnF), France's national library, in Paris. Rockstar VP of technology Alex Hadjadj handed it to BnF director general Philippe Lonné, and Justice's Xavier de Rosnay deposited the game's score the same day. The material is meant for researchers; reports say access opens in 2027."
+    say:
+      - "Rockstar just handed GTA 6 to France's national library."
+      - "Not just the game, but unpublished development material, like sketches and working versions."
+      - "Justice deposited the game's score the same day."
+    status: confirmed
+    category: history
+    as_of: 2026-12-06       # exact access date differs between reports ("early 2027" vs. ~1 year of cataloguing)
+    recheck_days: 90
+    sources:
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/
+        publisher: GamesRadar+
+      - url: https://rockstarintel.com/rockstar-puts-gta-vi-early-builds-and-design-documents-in-library/
+        publisher: RockstarINTEL (citing Le Parisien)
+      - url: https://shattered.io/rockstar-gta-vi-development-archive-bnf-france-early-2027-dec-6/
+        publisher: Shattered
+      - url: https://thegta6news.com/news/gta-6-bnf-archives-national-library-france
+        publisher: TheGTA6News (citing AFP and the BnF press kit)
+
+  - id: gta6_physical_best_seller_2026
+    claim: "Circana's Mat Piscatella said that after one week on sale, GTA VI was 2026's best-selling physical video game in the US, and the biggest US physical launch, in both units and dollars, since The Legend of Zelda: Tears of the Kingdom in 2023 — even though the boxed version contains a download code, not a disc."
+    say:
+      - "Circana says GTA 6 is already the best-selling physical game of 2026 in the US."
+      - "It's the biggest US physical launch since Zelda: Tears of the Kingdom in 2023."
+    status: confirmed
+    attribution: Circana
+    category: records
+    as_of: 2026-12-06
+    recheck_days: 60
+    sources:
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/
+        publisher: GamesRadar+
+      - url: https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026
+        publisher: Push Square
+      - url: https://stocktwits.com/news-articles/markets/equity/gta-6-marks-biggest-us-physical-game-launch-since-2023-says-mat-piscatella/cN5Tq9LR9px
+        publisher: Stocktwits
+      - url: https://www.levelup.com/en/news/gta-6-breaks-another-sales-record-proving-the-boycott-against-playstation-and-sony-was-doomed-to-fail/
+        publisher: LevelUp
+
+  - id: tga_2026_gta6_music_performance
+    claim: "On December 4, 2026, Geoff Keighley announced that The Game Awards 2026 (December 10, 2026) will include a live performance titled 'The Music of Grand Theft Auto VI'."
+    say:
+      - "The Game Awards just announced a live performance called The Music of Grand Theft Auto 6."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-06       # performer(s) not consistently reported — do not name them
+    recheck_days: 7
+    sources:
+      - url: https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
+        publisher: Final Weapon
+        date: 2026-12-04
+      - url: https://insider-gaming.com/music-of-gta-6-live-game-awards/
+        publisher: Insider Gaming
+      - url: https://news.instant-gaming.com/en/articles/23359-gta-vi-will-have-a-live-musical-performance-at-the-game-awards-2026
+        publisher: Instant Gaming News
+      - url: https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
+        publisher: Beebom
+
+  - id: gta6_dmca_commercial_release
+    claim: "Take-Two's DMCA notices to GitHub in early December 2026 against unofficial GTA VI PC port projects describe them as attempts to make a PC version 'prior to Take-Two's commercial release'. Several outlets read the wording as a hint that an official PC version is planned, but Rockstar and Take-Two have not announced a PC version or date."
+    say:
+      - "Take-Two's own takedown notices talk about a PC version 'prior to Take-Two's commercial release'."
+      - "That's not an announcement. Rockstar still hasn't confirmed a PC version or a date."
+    status: confirmed
+    category: tech
+    as_of: 2026-12-06
+    recheck_days: 30
+    sources:
+      - url: https://www.gamereactor.eu/take-two-dmca-notice-hints-gta-6-pc-release/
+        publisher: Gamereactor
+      - url: https://notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html
+        publisher: Notebookcheck
+      - url: https://www.dlcompare.com/gaming-news/gta-6-pc-confirmed-take-two-dmca-filing-hints-at-release-94065
+        publisher: dlcompare
+      - url: https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/
+        publisher: XDA Developers

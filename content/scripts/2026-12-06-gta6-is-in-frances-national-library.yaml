@@ -1,0 +1,34 @@
+id: 2026-12-06-gta6-is-in-frances-national-library
+status: ready
+created: '2026-12-06'
+author: claude
+format: spotlight
+title: "GTA 6 Just Got Archived in France's National Library"
+hook_text: GTA 6 IS IN A LIBRARY NOW
+theme: neon_night
+lines:
+- text: GTA 6 just got a spot in France's national library.
+  kind: hook
+  facts: [gta6_bnf_archive]
+- text: On December 3rd, Rockstar handed a copy of the game to the Bibliothèque nationale de France in Paris.
+  kind: claim
+  facts: [gta6_bnf_archive]
+  card: {type: text, big: BnF · PARIS, small: DECEMBER 3, 2026}
+- text: And not just the finished game. Unpublished development material came too, like sketches and working versions.
+  kind: claim
+  facts: [gta6_bnf_archive]
+- text: Rockstar's Alex Hadjadj handed it to the library's director, Philippe Lonné.
+  kind: claim
+  facts: [gta6_bnf_archive]
+- text: The same day, Justice deposited the game's score.
+  kind: claim
+  facts: [gta6_bnf_archive]
+- text: It's meant for researchers, and reports say access opens in 2027.
+  kind: claim
+  facts: [gta6_bnf_archive]
+- text: A game that came out weeks ago is already being saved for history. That's wild.
+  kind: opinion
+- text: What would you want to see in those files? Tell me below and follow for more GTA 6.
+  kind: cta
+description: "On December 3, 2026, Rockstar deposited GTA 6 and unpublished development material with the Bibliothèque nationale de France, and Justice deposited the score (GamesRadar+, RockstarINTEL, Shattered)."
+tags: [GTA 6, BnF, National Library of France, Rockstar Games, Justice, game preservation, GTA VI, GTA history]

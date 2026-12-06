@@ -1,0 +1,34 @@
+id: 2026-12-06-gta6-best-selling-box-without-a-disc
+status: ready
+created: '2026-12-06'
+author: claude
+format: list
+title: "3 Things in GTA 6's Box, and the One Thing That Isn't"
+hook_text: NO DISC. STILL NO. 1
+theme: neon_night
+lines:
+- text: GTA 6's box has no disc. So what's actually inside?
+  kind: hook
+  facts: [gta6_physical_no_disc]
+- text: Number one, the missing piece. Rockstar confirmed the box holds a download code, not a disc.
+  kind: claim
+  facts: [gta6_physical_no_disc]
+- text: Number two, the old paper map. GTA 5 and Red Dead Redemption 2 shipped with one in the box.
+  kind: claim
+  facts: [gta_past_paper_maps]
+- text: For GTA 6, Rockstar sells a double-sided poster with the Leonida map for 99 cents.
+  kind: claim
+  facts: [gta6_map_poster]
+- text: Number three, the sales. Circana says GTA 6 is already 2026's best-selling physical game in the US.
+  kind: claim
+  facts: [gta6_physical_best_seller_2026]
+  card: {type: stat, big: 'NO. 1', small: US PHYSICAL GAME OF 2026}
+- text: Circana also says it's the biggest US physical launch since Zelda Tears of the Kingdom in 2023.
+  kind: claim
+  facts: [gta6_physical_best_seller_2026]
+- text: Turns out people still want a box, even with no disc inside.
+  kind: opinion
+- text: Do you buy boxed games or digital? Tell me below and follow for more.
+  kind: cta
+description: "GTA 6's boxed version contains a download code instead of a disc, yet Circana's Mat Piscatella says it is 2026's best-selling physical game in the US and the biggest US physical launch since Zelda: Tears of the Kingdom (GamesRadar+, Push Square)."
+tags: [GTA 6, GTA 6 physical, no disc, Circana, Mat Piscatella, Zelda Tears of the Kingdom, GTA VI, Rockstar Games]
