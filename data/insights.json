@@ -22,11 +22,11 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 219,
+   "views": 216,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 146.0,
-   "engagement": 0.0183,
+   "views_per_day": 144.0,
+   "engagement": 0.0185,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -237,7 +237,7 @@
    "videos": 6,
    "median_views_per_day": 14.1,
    "vs_channel": 1.04,
-   "engagement": 0.02
+   "engagement": 0.0201
   },
   {
    "name": "spotlight",
@@ -286,8 +286,8 @@
   {
    "name": "wanted_level",
    "videos": 17,
-   "median_views_per_day": 14.8,
-   "vs_channel": 1.09,
+   "median_views_per_day": 16.0,
+   "vs_channel": 1.18,
    "engagement": 0.0041
   },
   {
@@ -295,7 +295,7 @@
    "videos": 16,
    "median_views_per_day": 12.2,
    "vs_channel": 0.9,
-   "engagement": 0.02
+   "engagement": 0.0201
   },
   {
    "name": "swamp_glow",
