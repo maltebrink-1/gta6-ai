@@ -20,6 +20,22 @@
    ]
   },
   {
+   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
+   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
+   "views": 187,
+   "likes": 4,
+   "comments": 0,
+   "views_per_day": 124.7,
+   "engagement": 0.0214,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "release",
+    "world"
+   ]
+  },
+  {
    "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
    "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
    "views": 527,
@@ -33,22 +49,6 @@
    "topics": [
     "culture",
     "history"
-   ]
-  },
-  {
-   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
-   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 141,
-   "likes": 3,
-   "comments": 0,
-   "views_per_day": 94.0,
-   "engagement": 0.0213,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "release",
-    "world"
    ]
   },
   {
@@ -142,8 +142,8 @@
   {
    "name": "music",
    "videos": 10,
-   "median_views_per_day": 25.2,
-   "vs_channel": 1.85,
+   "median_views_per_day": 24.9,
+   "vs_channel": 1.83,
    "engagement": 0.0054
   },
   {
@@ -228,8 +228,8 @@
   {
    "name": "list",
    "videos": 12,
-   "median_views_per_day": 31.0,
-   "vs_channel": 2.28,
+   "median_views_per_day": 31.3,
+   "vs_channel": 2.3,
    "engagement": 0.012
   },
   {
@@ -279,8 +279,8 @@
   {
    "name": "neon_night",
    "videos": 10,
-   "median_views_per_day": 23.0,
-   "vs_channel": 1.69,
+   "median_views_per_day": 25.5,
+   "vs_channel": 1.87,
    "engagement": 0.0181
   },
   {
@@ -316,8 +316,8 @@
   {
    "name": "short (<35 s)",
    "videos": 17,
-   "median_views_per_day": 26.0,
-   "vs_channel": 1.91,
+   "median_views_per_day": 29.3,
+   "vs_channel": 2.15,
    "engagement": 0.0057
   },
   {
