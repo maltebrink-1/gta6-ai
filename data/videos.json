@@ -2549,6 +2549,170 @@
       "theme": "wanted_level",
       "title": "Every Chart GTA 6's Music Has Topped So Far",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-03-gta6-almost-had-four-leads": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-06T10:55:08+00:00",
+      "duration": 36.13,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_four_protagonists_considered",
+        "gta_past_protagonists",
+        "gta6_protagonists"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-03-gta6-almost-had-four-leads",
+      "platforms": {
+        "youtube": {
+          "id": "EBfPXSgZth8",
+          "privacy": "public",
+          "published_at": "2026-12-06T11:01:05+00:00",
+          "url": "https://youtube.com/shorts/EBfPXSgZth8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 107.7,
+      "rendered_at": "2026-12-06T10:55:08+00:00",
+      "review": {
+        "decision": null,
+        "issue": 61,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-almost-had-four-leads-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-almost-had-four-leads.mp4"
+      },
+      "script": "content/scripts/2026-12-03-gta6-almost-had-four-leads.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6 Almost Had Four Playable Characters",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-03-gta6-not-on-pc-red-dead-record": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-06T10:57:17+00:00",
+      "duration": 43.25,
+      "engine": "kokoro",
+      "fact_ids": [
+        "rdr2_steam_record_gta6",
+        "gta6_platforms",
+        "gta6_no_pc_date",
+        "rdr2_pc_gap"
+      ],
+      "format": "explainer",
+      "id": "2026-12-03-gta6-not-on-pc-red-dead-record",
+      "platforms": {
+        "youtube": {
+          "id": "pxRwJwIMj_M",
+          "privacy": "scheduled",
+          "published_at": "2026-12-06T11:01:08+00:00",
+          "scheduled_for": "2026-12-06T11:31:05Z",
+          "url": "https://youtube.com/shorts/pxRwJwIMj_M"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 122.5,
+      "rendered_at": "2026-12-06T10:57:17+00:00",
+      "review": {
+        "decision": null,
+        "issue": 62,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-not-on-pc-red-dead-record-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-not-on-pc-red-dead-record.mp4"
+      },
+      "script": "content/scripts/2026-12-03-gta6-not-on-pc-red-dead-record.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "GTA 6 Isn't on PC, So Red Dead Redemption 2 Broke a Record",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-03-gta6-world-by-the-numbers": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-06T10:59:02+00:00",
+      "duration": 41.45,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_npc_building_count",
+        "gta6_wildlife_count",
+        "gta6_30fps_cpu_reason"
+      ],
+      "format": "list",
+      "id": "2026-12-03-gta6-world-by-the-numbers",
+      "platforms": {
+        "youtube": {
+          "id": "FjDRC8PNENk",
+          "privacy": "scheduled",
+          "published_at": "2026-12-06T11:01:10+00:00",
+          "scheduled_for": "2026-12-06T12:01:05Z",
+          "url": "https://youtube.com/shorts/FjDRC8PNENk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 98.3,
+      "rendered_at": "2026-12-06T10:59:02+00:00",
+      "review": {
+        "decision": null,
+        "issue": 63,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-world-by-the-numbers-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-03-gta6-world-by-the-numbers.mp4"
+      },
+      "script": "content/scripts/2026-12-03-gta6-world-by-the-numbers.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "33,000 NPCs? GTA 6's World by the Numbers",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-04-gta5-map-vs-gta6-poster": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-06T11:01:00+00:00",
+      "duration": 37.85,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta_past_paper_maps",
+        "gta6_map_poster",
+        "gta6_physical_no_disc"
+      ],
+      "format": "versus",
+      "id": "2026-12-04-gta5-map-vs-gta6-poster",
+      "platforms": {
+        "youtube": {
+          "id": "iynLABVljn8",
+          "privacy": "scheduled",
+          "published_at": "2026-12-06T11:01:12+00:00",
+          "scheduled_for": "2026-12-06T12:31:05Z",
+          "url": "https://youtube.com/shorts/iynLABVljn8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 111.7,
+      "rendered_at": "2026-12-06T11:01:00+00:00",
+      "review": {
+        "decision": null,
+        "issue": 64,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta5-map-vs-gta6-poster-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta5-map-vs-gta6-poster.mp4"
+      },
+      "script": "content/scripts/2026-12-04-gta5-map-vs-gta6-poster.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
