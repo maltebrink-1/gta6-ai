@@ -2,7 +2,7 @@
  "generated": "2026-12-06",
  "published_videos": 64,
  "enough_data": true,
- "channel_median_views_per_day": 13.6,
+ "channel_median_views_per_day": 14.4,
  "top_videos": [
   {
    "id": "2026-11-27-gta6-album-number-one",
@@ -22,11 +22,11 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 227,
+   "views": 235,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 151.3,
-   "engagement": 0.0176,
+   "views_per_day": 156.7,
+   "engagement": 0.017,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -133,94 +133,94 @@
  ],
  "topics": [
   {
-   "name": "music",
-   "videos": 10,
-   "median_views_per_day": 28.4,
-   "vs_channel": 2.09,
-   "engagement": 0.0054
-  },
-  {
    "name": "history",
    "videos": 21,
-   "median_views_per_day": 23.0,
-   "vs_channel": 1.69,
-   "engagement": 0.0173
+   "median_views_per_day": 31.8,
+   "vs_channel": 2.2,
+   "engagement": 0.0174
+  },
+  {
+   "name": "music",
+   "videos": 10,
+   "median_views_per_day": 29.0,
+   "vs_channel": 2.01,
+   "engagement": 0.0054
   },
   {
    "name": "awards",
    "videos": 5,
    "median_views_per_day": 21.7,
-   "vs_channel": 1.6,
+   "vs_channel": 1.5,
    "engagement": 0.0037
   },
   {
    "name": "reviews",
    "videos": 8,
    "median_views_per_day": 17.6,
-   "vs_channel": 1.29,
+   "vs_channel": 1.21,
    "engagement": 0.0207
+  },
+  {
+   "name": "release",
+   "videos": 19,
+   "median_views_per_day": 15.1,
+   "vs_channel": 1.04,
+   "engagement": 0.0109
+  },
+  {
+   "name": "records",
+   "videos": 6,
+   "median_views_per_day": 14.4,
+   "vs_channel": 1.0,
+   "engagement": 0.0055
   },
   {
    "name": "characters",
    "videos": 18,
    "median_views_per_day": 13.2,
-   "vs_channel": 0.97,
+   "vs_channel": 0.92,
    "engagement": 0.0209
   },
   {
    "name": "tech",
    "videos": 3,
    "median_views_per_day": 13.1,
-   "vs_channel": 0.96,
-   "engagement": 0.0092
+   "vs_channel": 0.91,
+   "engagement": 0.0217
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 11.2,
-   "vs_channel": 0.82,
+   "vs_channel": 0.78,
    "engagement": 0.0101
-  },
-  {
-   "name": "records",
-   "videos": 6,
-   "median_views_per_day": 8.5,
-   "vs_channel": 0.62,
-   "engagement": 0.0055
   },
   {
    "name": "world",
    "videos": 13,
-   "median_views_per_day": 8.2,
-   "vs_channel": 0.6,
-   "engagement": 0.0
+   "median_views_per_day": 8.9,
+   "vs_channel": 0.62,
+   "engagement": 0.017
   },
   {
    "name": "updates",
    "videos": 4,
    "median_views_per_day": 8.0,
-   "vs_channel": 0.59,
+   "vs_channel": 0.55,
    "engagement": 0.0178
-  },
-  {
-   "name": "release",
-   "videos": 19,
-   "median_views_per_day": 5.7,
-   "vs_channel": 0.42,
-   "engagement": 0.0101
   },
   {
    "name": "culture",
    "videos": 5,
    "median_views_per_day": 4.4,
-   "vs_channel": 0.32,
+   "vs_channel": 0.3,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 10,
    "median_views_per_day": 4.0,
-   "vs_channel": 0.29,
+   "vs_channel": 0.27,
    "engagement": 0.0187
   }
  ],
@@ -228,50 +228,50 @@
   {
    "name": "list",
    "videos": 13,
-   "median_views_per_day": 33.3,
-   "vs_channel": 2.45,
-   "engagement": 0.0066
+   "median_views_per_day": 33.6,
+   "vs_channel": 2.33,
+   "engagement": 0.0174
   },
   {
    "name": "spotlight",
    "videos": 14,
-   "median_views_per_day": 18.7,
-   "vs_channel": 1.38,
+   "median_views_per_day": 19.1,
+   "vs_channel": 1.32,
    "engagement": 0.0063
+  },
+  {
+   "name": "explainer",
+   "videos": 7,
+   "median_views_per_day": 15.2,
+   "vs_channel": 1.05,
+   "engagement": 0.017
   },
   {
    "name": "timeline",
    "videos": 6,
    "median_views_per_day": 13.3,
-   "vs_channel": 0.98,
+   "vs_channel": 0.92,
    "engagement": 0.005
-  },
-  {
-   "name": "explainer",
-   "videos": 7,
-   "median_views_per_day": 13.1,
-   "vs_channel": 0.96,
-   "engagement": 0.0176
   },
   {
    "name": "versus",
    "videos": 10,
    "median_views_per_day": 12.4,
-   "vs_channel": 0.91,
-   "engagement": 0.0158
+   "vs_channel": 0.86,
+   "engagement": 0.0193
   },
   {
    "name": "qna",
    "videos": 9,
    "median_views_per_day": 3.2,
-   "vs_channel": 0.24,
+   "vs_channel": 0.22,
    "engagement": 0.0138
   },
   {
    "name": "news",
    "videos": 5,
    "median_views_per_day": 2.9,
-   "vs_channel": 0.21,
+   "vs_channel": 0.2,
    "engagement": 0.0217
   }
  ],
@@ -279,53 +279,53 @@
   {
    "name": "neon_night",
    "videos": 11,
-   "median_views_per_day": 23.6,
-   "vs_channel": 1.74,
-   "engagement": 0.0173
+   "median_views_per_day": 24.4,
+   "vs_channel": 1.69,
+   "engagement": 0.0189
   },
   {
    "name": "wanted_level",
    "videos": 17,
-   "median_views_per_day": 16.8,
-   "vs_channel": 1.24,
+   "median_views_per_day": 17.2,
+   "vs_channel": 1.19,
    "engagement": 0.0041
   },
   {
    "name": "sunset_drive",
    "videos": 18,
    "median_views_per_day": 15.4,
-   "vs_channel": 1.13,
-   "engagement": 0.0179
+   "vs_channel": 1.07,
+   "engagement": 0.02
+  },
+  {
+   "name": "ocean_breeze",
+   "videos": 6,
+   "median_views_per_day": 10.5,
+   "vs_channel": 0.73,
+   "engagement": 0.0
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 6.1,
-   "vs_channel": 0.44,
+   "vs_channel": 0.42,
    "engagement": 0.0126
-  },
-  {
-   "name": "ocean_breeze",
-   "videos": 6,
-   "median_views_per_day": 5.3,
-   "vs_channel": 0.39,
-   "engagement": 0.0
   }
  ],
  "lengths": [
   {
    "name": "short (<35 s)",
    "videos": 17,
-   "median_views_per_day": 30.7,
-   "vs_channel": 2.26,
+   "median_views_per_day": 31.3,
+   "vs_channel": 2.17,
    "engagement": 0.0057
   },
   {
    "name": "medium (35-45 s)",
    "videos": 45,
-   "median_views_per_day": 11.4,
-   "vs_channel": 0.84,
-   "engagement": 0.0138
+   "median_views_per_day": 13.1,
+   "vs_channel": 0.91,
+   "engagement": 0.0173
   },
   {
    "name": "long (>45 s)",
@@ -335,5 +335,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics music, history and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, music and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
