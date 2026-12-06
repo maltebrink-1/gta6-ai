@@ -36,13 +36,29 @@
    ]
   },
   {
+   "id": "2026-12-03-gta6-almost-had-four-leads",
+   "title": "GTA 6 Almost Had Four Playable Characters",
+   "views": 141,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 141.0,
+   "engagement": 0.0,
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "characters",
+    "history"
+   ]
+  },
+  {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 144,
+   "views": 140,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 144.0,
-   "engagement": 0.0139,
+   "views_per_day": 140.0,
+   "engagement": 0.0143,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -64,22 +80,6 @@
    "length": "short (<35 s)",
    "topics": [
     "culture",
-    "history"
-   ]
-  },
-  {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1043,
-   "likes": 19,
-   "comments": 0,
-   "views_per_day": 90.7,
-   "engagement": 0.0182,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "characters",
     "history"
    ]
   }
@@ -136,15 +136,15 @@
   {
    "name": "history",
    "videos": 21,
-   "median_views_per_day": 33.0,
-   "vs_channel": 2.18,
+   "median_views_per_day": 32.0,
+   "vs_channel": 2.11,
    "engagement": 0.0174
   },
   {
    "name": "tech",
    "videos": 3,
-   "median_views_per_day": 31.0,
-   "vs_channel": 2.05,
+   "median_views_per_day": 32.0,
+   "vs_channel": 2.11,
    "engagement": 0.0217
   },
   {
@@ -173,7 +173,7 @@
    "videos": 19,
    "median_views_per_day": 15.1,
    "vs_channel": 1.0,
-   "engagement": 0.0139
+   "engagement": 0.0143
   },
   {
    "name": "records",
@@ -280,15 +280,15 @@
   {
    "name": "neon_night",
    "videos": 11,
-   "median_views_per_day": 31.0,
-   "vs_channel": 2.05,
+   "median_views_per_day": 31.3,
+   "vs_channel": 2.07,
    "engagement": 0.0189
   },
   {
    "name": "wanted_level",
    "videos": 17,
-   "median_views_per_day": 17.2,
-   "vs_channel": 1.14,
+   "median_views_per_day": 16.8,
+   "vs_channel": 1.11,
    "engagement": 0.0041
   },
   {
@@ -317,8 +317,8 @@
   {
    "name": "short (<35 s)",
    "videos": 17,
-   "median_views_per_day": 32.0,
-   "vs_channel": 2.11,
+   "median_views_per_day": 31.3,
+   "vs_channel": 2.07,
    "engagement": 0.0057
   },
   {
