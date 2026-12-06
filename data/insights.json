@@ -22,11 +22,11 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 227,
+   "views": 236,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 151.3,
-   "engagement": 0.0176,
+   "views_per_day": 157.3,
+   "engagement": 0.0169,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 139,
-   "likes": 3,
+   "views": 144,
+   "likes": 2,
    "comments": 0,
-   "views_per_day": 139.0,
-   "engagement": 0.0216,
+   "views_per_day": 144.0,
+   "engagement": 0.0139,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -136,9 +136,16 @@
   {
    "name": "history",
    "videos": 21,
-   "median_views_per_day": 31.8,
-   "vs_channel": 2.1,
+   "median_views_per_day": 33.0,
+   "vs_channel": 2.18,
    "engagement": 0.0174
+  },
+  {
+   "name": "tech",
+   "videos": 3,
+   "median_views_per_day": 31.0,
+   "vs_channel": 2.05,
+   "engagement": 0.0217
   },
   {
    "name": "music",
@@ -162,25 +169,18 @@
    "engagement": 0.0207
   },
   {
-   "name": "tech",
-   "videos": 3,
-   "median_views_per_day": 16.0,
-   "vs_channel": 1.06,
-   "engagement": 0.0217
-  },
-  {
    "name": "release",
    "videos": 19,
    "median_views_per_day": 15.1,
    "vs_channel": 1.0,
-   "engagement": 0.0109
+   "engagement": 0.0139
   },
   {
    "name": "records",
    "videos": 6,
    "median_views_per_day": 14.4,
    "vs_channel": 0.95,
-   "engagement": 0.0055
+   "engagement": 0.0129
   },
   {
    "name": "characters",
@@ -201,7 +201,7 @@
    "videos": 13,
    "median_views_per_day": 8.9,
    "vs_channel": 0.59,
-   "engagement": 0.0176
+   "engagement": 0.0169
   },
   {
    "name": "updates",
@@ -245,7 +245,7 @@
    "videos": 7,
    "median_views_per_day": 15.2,
    "vs_channel": 1.0,
-   "engagement": 0.0176
+   "engagement": 0.0217
   },
   {
    "name": "timeline",
@@ -259,7 +259,7 @@
    "videos": 10,
    "median_views_per_day": 12.4,
    "vs_channel": 0.82,
-   "engagement": 0.0193
+   "engagement": 0.0158
   },
   {
    "name": "qna",
@@ -280,8 +280,8 @@
   {
    "name": "neon_night",
    "videos": 11,
-   "median_views_per_day": 24.4,
-   "vs_channel": 1.61,
+   "median_views_per_day": 31.0,
+   "vs_channel": 2.05,
    "engagement": 0.0189
   },
   {
@@ -296,14 +296,14 @@
    "videos": 18,
    "median_views_per_day": 15.4,
    "vs_channel": 1.02,
-   "engagement": 0.0199
+   "engagement": 0.0175
   },
   {
    "name": "ocean_breeze",
    "videos": 6,
    "median_views_per_day": 10.5,
    "vs_channel": 0.69,
-   "engagement": 0.0
+   "engagement": 0.006
   },
   {
    "name": "swamp_glow",
@@ -336,5 +336,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics history, music and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, tech and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
