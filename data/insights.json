@@ -22,11 +22,11 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 219,
+   "views": 222,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 146.0,
-   "engagement": 0.0183,
+   "views_per_day": 148.0,
+   "engagement": 0.018,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -100,22 +100,6 @@
    ]
   },
   {
-   "id": "2026-12-03-gta6-almost-had-four-leads",
-   "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "characters",
-    "history"
-   ]
-  },
-  {
    "id": "2026-12-03-gta6-world-by-the-numbers",
    "title": "33,000 NPCs? GTA 6's World by the Numbers",
    "views": 0,
@@ -129,6 +113,22 @@
    "topics": [
     "tech",
     "world"
+   ]
+  },
+  {
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 0.2,
+   "engagement": 0.0,
+   "format": "qna",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
+   "topics": [
+    "history",
+    "sales"
    ]
   }
  ],
@@ -245,7 +245,7 @@
    "videos": 7,
    "median_views_per_day": 13.1,
    "vs_channel": 1.07,
-   "engagement": 0.0183
+   "engagement": 0.018
   },
   {
    "name": "spotlight",
@@ -287,8 +287,8 @@
   {
    "name": "wanted_level",
    "videos": 17,
-   "median_views_per_day": 16.0,
-   "vs_channel": 1.31,
+   "median_views_per_day": 16.8,
+   "vs_channel": 1.37,
    "engagement": 0.0041
   },
   {
@@ -296,7 +296,7 @@
    "videos": 18,
    "median_views_per_day": 11.4,
    "vs_channel": 0.93,
-   "engagement": 0.0183
+   "engagement": 0.0181
   },
   {
    "name": "swamp_glow",
