@@ -142,9 +142,9 @@
   {
    "name": "music",
    "videos": 10,
-   "median_views_per_day": 27.6,
-   "vs_channel": 2.03,
-   "engagement": 0.0054
+   "median_views_per_day": 28.0,
+   "vs_channel": 2.06,
+   "engagement": 0.0066
   },
   {
    "name": "history",
@@ -244,7 +244,7 @@
    "videos": 13,
    "median_views_per_day": 13.8,
    "vs_channel": 1.01,
-   "engagement": 0.0069
+   "engagement": 0.0119
   },
   {
    "name": "timeline",
@@ -279,9 +279,9 @@
   {
    "name": "neon_night",
    "videos": 10,
-   "median_views_per_day": 26.0,
-   "vs_channel": 1.91,
-   "engagement": 0.0181
+   "median_views_per_day": 26.4,
+   "vs_channel": 1.94,
+   "engagement": 0.0182
   },
   {
    "name": "wanted_level",
@@ -325,7 +325,7 @@
    "videos": 41,
    "median_views_per_day": 11.4,
    "vs_channel": 0.84,
-   "engagement": 0.0173
+   "engagement": 0.0174
   },
   {
    "name": "long (>45 s)",
