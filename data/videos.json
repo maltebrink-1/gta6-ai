@@ -2713,6 +2713,172 @@
       "theme": "sunset_drive",
       "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-04-gta6-ate-console-playtime": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-07T11:13:57+00:00",
+      "duration": 47.44,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_circana_launch_week",
+        "gta6_circana_launch_day"
+      ],
+      "format": "list",
+      "id": "2026-12-04-gta6-ate-console-playtime",
+      "platforms": {
+        "youtube": {
+          "id": "5s6L87XvhlQ",
+          "privacy": "public",
+          "published_at": "2026-12-07T11:18:02+00:00",
+          "url": "https://youtube.com/shorts/5s6L87XvhlQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 76.6,
+      "rendered_at": "2026-12-07T11:13:57+00:00",
+      "review": {
+        "decision": null,
+        "issue": 65,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta6-ate-console-playtime-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta6-ate-console-playtime.mp4"
+      },
+      "script": "content/scripts/2026-12-04-gta6-ate-console-playtime.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6 Ate Over 40% of Console Playtime",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-04-gta6-trophy-gta3-throwback": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-07T11:15:19+00:00",
+      "duration": 36.68,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_banshee_gta3_nod",
+        "gta6_banshee_trophy",
+        "gta_past_protagonists",
+        "vice_city_2002"
+      ],
+      "format": "explainer",
+      "id": "2026-12-04-gta6-trophy-gta3-throwback",
+      "platforms": {
+        "youtube": {
+          "id": "GK-Mjx2bnnc",
+          "privacy": "scheduled",
+          "published_at": "2026-12-07T11:18:05+00:00",
+          "scheduled_for": "2026-12-07T11:48:02Z",
+          "url": "https://youtube.com/shorts/GK-Mjx2bnnc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 75.2,
+      "rendered_at": "2026-12-07T11:15:19+00:00",
+      "review": {
+        "decision": null,
+        "issue": 66,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta6-trophy-gta3-throwback-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-gta6-trophy-gta3-throwback.mp4"
+      },
+      "script": "content/scripts/2026-12-04-gta6-trophy-gta3-throwback.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "The GTA 6 Trophy That's a GTA 3 Throwback",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-04-why-take-two-wiped-gta6-pc-ports": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-07T11:16:37+00:00",
+      "duration": 47.03,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_pc_port_takedown",
+        "gta6_no_pc_date",
+        "gta6_platforms",
+        "gta5_pc_gap"
+      ],
+      "format": "explainer",
+      "id": "2026-12-04-why-take-two-wiped-gta6-pc-ports",
+      "platforms": {
+        "youtube": {
+          "id": "t9qPkldTLhI",
+          "privacy": "scheduled",
+          "published_at": "2026-12-07T11:18:08+00:00",
+          "scheduled_for": "2026-12-07T12:18:02Z",
+          "url": "https://youtube.com/shorts/t9qPkldTLhI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 70.6,
+      "rendered_at": "2026-12-07T11:16:37+00:00",
+      "review": {
+        "decision": null,
+        "issue": 67,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-why-take-two-wiped-gta6-pc-ports-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-04-why-take-two-wiped-gta6-pc-ports.mp4"
+      },
+      "script": "content/scripts/2026-12-04-why-take-two-wiped-gta6-pc-ports.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Why Take-Two Wiped 3,007 GTA 6 PC Projects",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-05-gta6-emptied-ps5-shelves": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-07T11:17:55+00:00",
+      "duration": 45.57,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_ps5_sold_out_us",
+        "gta6_console_sales_surge",
+        "gta6_release_date",
+        "gta6_ps5_players",
+        "gta6_circana_launch_day"
+      ],
+      "format": "explainer",
+      "id": "2026-12-05-gta6-emptied-ps5-shelves",
+      "platforms": {
+        "youtube": {
+          "id": "H0Xq2PO8SfE",
+          "privacy": "scheduled",
+          "published_at": "2026-12-07T11:18:10+00:00",
+          "scheduled_for": "2026-12-07T12:48:02Z",
+          "url": "https://youtube.com/shorts/H0Xq2PO8SfE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 70.7,
+      "rendered_at": "2026-12-07T11:17:55+00:00",
+      "review": {
+        "decision": null,
+        "issue": 68,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-gta6-emptied-ps5-shelves-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-gta6-emptied-ps5-shelves.mp4"
+      },
+      "script": "content/scripts/2026-12-05-gta6-emptied-ps5-shelves.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "How GTA 6 Emptied PS5 Shelves Before Black Friday",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
