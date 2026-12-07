@@ -1,0 +1,37 @@
+id: 2026-12-07-most-players-stuck-chapter-4
+status: ready
+created: '2026-12-07'
+author: claude
+format: news
+title: "Almost 90% of Tracked GTA 6 Players Haven't Beaten Chapter 4"
+hook_text: STILL NOT PAST CHAPTER 4?
+theme: sunset_drive
+lines:
+- text: Still on GTA 6's Chapter 4? Forbes says you're not alone.
+  kind: hook
+  facts: [gta6_chapter4_trophy_data]
+- text: GTA 6 came out on November 19th, 2026.
+  kind: claim
+  facts: [gta6_release_date]
+- text: Forbes then looked at trophy tracking data for over 170,000 GTA 6 players.
+  kind: claim
+  facts: [gta6_chapter4_trophy_data]
+- text: According to Forbes, only about 10 percent of tracked PS5 players had finished Chapter 4.
+  kind: claim
+  facts: [gta6_chapter4_trophy_data]
+  card: {type: stat, big: 10%, small: TRACKED PS5 PLAYERS PAST CHAPTER 4}
+- text: On Xbox, Forbes says it was 8 percent.
+  kind: claim
+  facts: [gta6_chapter4_trophy_data]
+- text: So, per Forbes, almost 90 percent of tracked players hadn't finished it yet.
+  kind: claim
+  facts: [gta6_chapter4_trophy_data]
+- text: Forbes' numbers come from trophy trackers, not from Rockstar itself.
+  kind: claim
+  facts: [gta6_chapter4_trophy_data]
+- text: Honestly, with a map this big, taking your time makes sense.
+  kind: opinion
+- text: What chapter are you on? Comment below and follow for more.
+  kind: cta
+description: "Forbes reported trophy-tracker data showing about 10% of 141,824 tracked PS5 players and 8% of 32,384 tracked Xbox players had finished GTA 6's Chapter 4. Tracker samples, not official Rockstar figures."
+tags: [GTA 6, GTA 6 Chapter 4, GTA 6 trophies, GTA 6 story, GTA 6 players, GTA VI, Rockstar Games]

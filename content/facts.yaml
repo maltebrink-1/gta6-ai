@@ -707,9 +707,13 @@ facts:
       - "Rockstar's patch notes list fixes for crashes, stuck weather, autosave, phone calls and an unshakeable Wanted Level."
     status: confirmed
     category: updates
-    as_of: 2026-11-23
-    recheck_days: 14
+    as_of: 2026-12-07        # 2026-12-07: re-verified (Push Square patch-notes guide, Techloy, esports.gg still list 01.002.002 from Nov 23 with these fixes); historical patch, so recheck rarely
+    recheck_days: 90
     sources:
+      - url: https://www.pushsquare.com/guides/gta-6-patch-notes
+        publisher: Push Square (patch notes guide)
+      - url: https://www.techloy.com/gta-6-update-01-002-002-patch-notes/
+        publisher: Techloy
       - url: https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/
         publisher: VICE
       - url: https://www.thesixthaxis.com/2026/11/23/here-are-the-patch-notes-for-gta-6-update-01-002-002/
@@ -1661,3 +1665,90 @@ facts:
         publisher: dlcompare
       - url: https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/
         publisher: XDA Developers
+
+  # ── Added 2026-12-07 ────────────────────────────────────────────────────────
+  - id: gta6_album_billboard_week2
+    claim: "Grand Theft Auto VI: The Album spent a second week at No. 1 on the US Billboard 200 (chart dated December 12, 2026), earning 109,000 equivalent album units in the week ending December 3, according to Luminate, down 34% from its debut week. Billboard says it is the first soundtrack to spend its first two weeks at No. 1 since 2018 (A Star Is Born)."
+    say:
+      - "GTA 6's album just spent a second week at number one on the Billboard 200."
+      - "It moved another 109,000 album units in its second US week."
+      - "Billboard says it's the first soundtrack to spend its first two weeks at number one since 2018."
+    status: confirmed
+    category: music
+    as_of: 2026-12-07
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/
+        publisher: Billboard
+      - url: https://hypebeast.com/2026/12/gta-vi-the-album-logs-a-second-week-at-no-1-on-the-billboard-200
+        publisher: Hypebeast
+      - url: https://thatgrapejuice.net/2026/12/billboard-200-gta-6-soundtrack-scores-second-week-at-1/
+        publisher: That Grape Juice
+      - url: https://thesource.com/2026/12/07/gta-vi-album-second-week-number-one-billboard-200/
+        publisher: The Source
+        date: 2026-12-07
+
+  - id: gta6_metacritic_ocarina_retakes_top
+    claim: "Around December 4-6, 2026, The Legend of Zelda: Ocarina of Time (1998) moved back above GTA VI to No. 1 on Metacritic's all-time ranking, with GTA VI reported at No. 2. Both still display a 99 Metascore; the order depends on unrounded averages, and outlets attribute the change to late critic reviews, including an 80/100 from Cubed3. GTA VI has roughly 150+ critic reviews on the site versus 22 for Ocarina of Time."
+    say:
+      - "Ocarina of Time, from 1998, just took back Metacritic's top spot from GTA 6."
+      - "Both games still show a 99. The tiebreak comes down to decimals."
+      - "Outlets point to late reviews, including an 80 out of 100 from Cubed3."
+      - "GTA 6 has more than 150 critic reviews there. Ocarina has 22."
+    status: confirmed
+    category: reviews
+    as_of: 2026-12-07
+    recheck_days: 30
+    sources:
+      - url: https://comicbook.com/gaming/news/gta-6-the-legend-of-zelda-ocarina-of-time-highest-rated-game/
+        publisher: ComicBook.com
+      - url: https://tech.yahoo.com/gaming/articles/gta-6-officially-dethroned-greatest-165426571.html
+        publisher: Yahoo Tech
+      - url: https://www.dualshockers.com/zelda-ocarina-of-time-has-reclaimed-its-spot-as-the-highest-rated-game-ever/
+        publisher: DualShockers
+      - url: https://opencritic.com/news/40995/gta-6-loses-greatest-game-of-all-time-spot-on-metacritic-to-an-old-classic
+        publisher: ScreenRant (via OpenCritic news)
+      - url: https://tech4gamers.com/ocarina-of-time-gta-6-metacritic/
+        publisher: Tech4Gamers
+
+  - id: emily_kinney_gta6_role
+    claim: "Emily Kinney, known for playing Beth Greene on The Walking Dead, confirmed in a TikTok video posted December 4, 2026 that she voiced a character in GTA VI ('Yes, that was me in GTA 6'). She said the production was very secretive and that she did two days of recording. She has not named the role herself and Rockstar has not commented."
+    say:
+      - "Emily Kinney, Beth from The Walking Dead, says she's in GTA 6."
+      - "In a TikTok, she said: yes, that was me in GTA 6."
+      - "She says it was super secretive, and she recorded for two days."
+    status: confirmed
+    attribution: Emily Kinney
+    category: characters
+    as_of: 2026-12-07
+    recheck_days: 365
+    sources:
+      - url: https://www.cbr.com/grand-theft-auto-gta-6-emily-kinney-role/
+        publisher: CBR
+      - url: https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role/
+        publisher: Game Rant
+      - url: https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/
+        publisher: Insider Gaming
+      - url: https://fandomwire.com/the-walking-dead-emily-kinney-confirms-gta-6-role/
+        publisher: FandomWire
+
+  - id: gta6_chapter4_trophy_data
+    claim: "Forbes reported on December 5, 2026, using trophy and achievement tracking data, that about 10% (10.01%) of 141,824 tracked PS5 players and 8% of 32,384 tracked Xbox players had completed GTA VI's Chapter 4, so almost 90% of tracked players had not. These are tracker samples, not official Rockstar figures."
+    say:
+      - "Forbes looked at trophy tracking data for over 170,000 GTA 6 players."
+      - "Only about 10 percent of tracked PS5 players had finished Chapter 4."
+      - "On Xbox, it was 8 percent."
+      - "That means almost 90 percent of tracked players hadn't finished it yet."
+    status: reported
+    attribution: Forbes
+    category: culture
+    as_of: 2026-12-07
+    recheck_days: 30
+    sources:
+      - url: https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/
+        publisher: Forbes
+        date: 2026-12-05
+      - url: https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html
+        publisher: Yahoo News (Forbes syndication)
+      - url: https://www.newsy-today.com/most-tracked-gta-6-players-have-not-finished-chapter-4-trophy-data-shows/
+        publisher: Newsy Today

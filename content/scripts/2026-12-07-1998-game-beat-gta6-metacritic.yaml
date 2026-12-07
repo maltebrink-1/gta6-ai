@@ -1,0 +1,38 @@
+id: 2026-12-07-1998-game-beat-gta6-metacritic
+status: ready
+created: '2026-12-07'
+author: claude
+format: spotlight
+title: "A 1998 Game Just Took Back Metacritic's Top Spot From GTA 6"
+hook_text: A 1998 GAME BEAT GTA 6
+theme: sunset_drive
+lines:
+- text: A game from 1998 just knocked GTA 6 off the top.
+  kind: hook
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: GTA 6 launched with a 99 on Metacritic. That tied the highest score the site has ever given.
+  kind: claim
+  facts: [gta6_metacritic_99]
+- text: The game it tied was Zelda, Ocarina of Time.
+  kind: claim
+  facts: [gta6_metacritic_99]
+- text: Now Ocarina of Time has taken back Metacritic's top spot.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+  card: {type: text, big: '1998', small: BACK ON TOP}
+- text: Both games still show a 99. The tiebreak comes down to decimals.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: Outlets point to late reviews, including an 80 out of 100 from Cubed3.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: And GTA 6 has more than 150 critic reviews there. Ocarina has just 22.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+  card: {type: stat, big: '150+ vs 22', small: CRITIC REVIEWS}
+- text: Losing first place by a decimal still counts as a flex.
+  kind: opinion
+- text: Which one deserves the crown? Vote in the comments and follow for more.
+  kind: cta
+description: "Zelda: Ocarina of Time moved back above GTA 6 on Metacritic's all-time list. Both still show a 99; outlets point to late reviews including Cubed3's 80 (ComicBook.com, Yahoo Tech, DualShockers)."
+tags: [GTA 6, GTA 6 Metacritic, Ocarina of Time, GTA 6 reviews, Highest rated game, GTA VI, Rockstar Games]

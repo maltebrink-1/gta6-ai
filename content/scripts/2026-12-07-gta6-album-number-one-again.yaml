@@ -1,0 +1,35 @@
+id: 2026-12-07-gta6-album-number-one-again
+status: ready
+created: '2026-12-07'
+author: claude
+format: list
+title: "GTA 6's Album Just Went No. 1 Again"
+hook_text: NO. 1 AGAIN
+theme: neon_night
+lines:
+- text: GTA 6's album just went number one. Again.
+  kind: hook
+  facts: [gta6_album_billboard_week2]
+- text: One. It debuted at number one on the Billboard 200 with 165,000 album units.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Two. That made it the first video game soundtrack ever to top that chart.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Three. Now it's spent a second week at number one.
+  kind: claim
+  facts: [gta6_album_billboard_week2]
+  card: {type: text, big: TWO WEEKS, small: NO. 1 ON THE BILLBOARD 200}
+- text: Four. It moved another 109,000 album units in that second US week.
+  kind: claim
+  facts: [gta6_album_billboard_week2]
+  card: {type: stat, big: '109,000', small: UNITS IN WEEK TWO}
+- text: Five. Billboard says it's the first soundtrack to spend its first two weeks at number one since 2018.
+  kind: claim
+  facts: [gta6_album_billboard_week2]
+- text: A game soundtrack beating the whole chart twice in a row is wild.
+  kind: opinion
+- text: Will it make it three weeks? Comment your guess and follow for more.
+  kind: cta
+description: "Grand Theft Auto VI: The Album spent a second week at No. 1 on the Billboard 200 with 109,000 units (Luminate), after a 165,000-unit debut. Billboard says it's the first soundtrack with its first two weeks at No. 1 since 2018."
+tags: [GTA 6, GTA 6 album, Billboard 200, GTA 6 soundtrack, GTA 6 music, GTA VI, Rockstar Games]

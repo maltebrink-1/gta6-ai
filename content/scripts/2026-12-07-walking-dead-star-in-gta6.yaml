@@ -1,0 +1,37 @@
+id: 2026-12-07-walking-dead-star-in-gta6
+status: ready
+created: '2026-12-07'
+author: claude
+format: spotlight
+title: "The Walking Dead's Beth Is Secretly in GTA 6"
+hook_text: BETH FROM TWD IS IN GTA 6
+theme: neon_night
+lines:
+- text: The Walking Dead's Emily Kinney says she's secretly in GTA 6.
+  kind: hook
+  facts: [emily_kinney_gta6_role]
+- text: Emily Kinney played Beth on The Walking Dead, and she says she's in GTA 6.
+  kind: claim
+  facts: [emily_kinney_gta6_role]
+- text: In a TikTok, Emily Kinney said, yes, that was me in GTA 6.
+  kind: claim
+  facts: [emily_kinney_gta6_role]
+- text: Emily Kinney says the project was super secretive, and she recorded for two days.
+  kind: claim
+  facts: [emily_kinney_gta6_role]
+  card: {type: stat, big: TWO DAYS, small: IN THE RECORDING BOOTH}
+- text: Emily Kinney hasn't named her character, so the hunt is on.
+  kind: claim
+  facts: [emily_kinney_gta6_role]
+- text: She's not the only surprise voice. Stephen Root confirmed to the Associated Press that he's in GTA 6 too.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: He plays Brian Heder, a drug runner in the Leonida Keys.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: Rockstar keeps its cast quiet, and fans keep cracking it anyway.
+  kind: opinion
+- text: Did you hear her in the game? Tell me where and follow for more.
+  kind: cta
+description: "Emily Kinney, Beth Greene on The Walking Dead, said on TikTok 'Yes, that was me in GTA 6' and that she recorded for two days (CBR, Game Rant, Insider Gaming). Stephen Root also confirmed his role to the AP."
+tags: [GTA 6, Emily Kinney, The Walking Dead, GTA 6 cast, GTA 6 voice actors, Stephen Root, GTA VI, Rockstar Games]
