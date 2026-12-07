@@ -22,11 +22,11 @@
   {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 190,
+   "views": 192,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 126.7,
-   "engagement": 0.0105,
+   "views_per_day": 128.0,
+   "engagement": 0.0104,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 171,
+   "views": 170,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 114.0,
-   "engagement": 0.0058,
+   "views_per_day": 113.3,
+   "engagement": 0.0059,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -54,10 +54,10 @@
   {
    "id": "2026-12-02-gta6-thanksgiving-radio-ad",
    "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 239,
+   "views": 240,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 95.6,
+   "views_per_day": 96.0,
    "engagement": 0.0167,
    "format": "explainer",
    "theme": "sunset_drive",
@@ -136,8 +136,8 @@
   {
    "name": "history",
    "videos": 21,
-   "median_views_per_day": 32.7,
-   "vs_channel": 2.69,
+   "median_views_per_day": 33.3,
+   "vs_channel": 2.74,
    "engagement": 0.0174
   },
   {
@@ -238,7 +238,7 @@
    "videos": 14,
    "median_views_per_day": 15.0,
    "vs_channel": 1.23,
-   "engagement": 0.0063
+   "engagement": 0.0064
   },
   {
    "name": "timeline",
@@ -259,7 +259,7 @@
    "videos": 7,
    "median_views_per_day": 10.9,
    "vs_channel": 0.9,
-   "engagement": 0.0204
+   "engagement": 0.02
   },
   {
    "name": "qna",
