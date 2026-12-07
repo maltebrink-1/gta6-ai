@@ -1741,7 +1741,7 @@ facts:
       - "That means almost 90 percent of tracked players hadn't finished it yet."
     status: reported
     attribution: Forbes
-    category: culture
+    category: records
     as_of: 2026-12-07
     recheck_days: 30
     sources:
