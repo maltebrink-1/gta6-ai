@@ -38,11 +38,11 @@
   {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 181,
+   "views": 188,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 120.7,
-   "engagement": 0.0055,
+   "views_per_day": 125.3,
+   "engagement": 0.0053,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -101,24 +101,6 @@
    ]
   },
   {
-   "id": "2026-12-05-gta6-emptied-ps5-shelves",
-   "title": "How GTA 6 Emptied PS5 Shelves Before Black Friday",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
-   "format": "explainer",
-   "theme": "wanted_level",
-   "length": "long (>45 s)",
-   "topics": [
-    "records",
-    "release",
-    "sales",
-    "tech"
-   ]
-  },
-  {
    "id": "2026-11-29-did-gta6-sell-53-million-qna",
    "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
    "views": 1,
@@ -133,6 +115,21 @@
     "history",
     "sales"
    ]
+  },
+  {
+   "id": "2026-11-25-gta6-car-theft-old-vs-new",
+   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 0.3,
+   "engagement": 0.0,
+   "format": "versus",
+   "theme": "swamp_glow",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "world"
+   ]
   }
  ],
  "topics": [
@@ -141,7 +138,7 @@
    "videos": 23,
    "median_views_per_day": 29.5,
    "vs_channel": 2.6,
-   "engagement": 0.0169
+   "engagement": 0.0164
   },
   {
    "name": "music",
@@ -195,8 +192,8 @@
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 6.6,
-   "vs_channel": 0.58,
+   "median_views_per_day": 7.1,
+   "vs_channel": 0.63,
    "engagement": 0.0155
   },
   {
@@ -262,7 +259,7 @@
    "videos": 10,
    "median_views_per_day": 7.8,
    "vs_channel": 0.69,
-   "engagement": 0.0083
+   "engagement": 0.0082
   },
   {
    "name": "qna",
@@ -329,13 +326,13 @@
    "videos": 46,
    "median_views_per_day": 11.1,
    "vs_channel": 0.97,
-   "engagement": 0.0156
+   "engagement": 0.0154
   },
   {
    "name": "long (>45 s)",
    "videos": 5,
-   "median_views_per_day": 1.1,
-   "vs_channel": 0.1,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.18,
    "engagement": 0.0
   }
  ],
