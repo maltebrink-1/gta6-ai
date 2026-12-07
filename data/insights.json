@@ -22,11 +22,11 @@
   {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 195,
+   "views": 200,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 130.0,
-   "engagement": 0.0103,
+   "views_per_day": 133.3,
+   "engagement": 0.01,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 188,
+   "views": 180,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 125.3,
-   "engagement": 0.0053,
+   "views_per_day": 120.0,
+   "engagement": 0.0056,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -192,8 +192,8 @@
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 7.1,
-   "vs_channel": 0.63,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.67,
    "engagement": 0.0155
   },
   {
@@ -208,7 +208,7 @@
    "videos": 21,
    "median_views_per_day": 5.4,
    "vs_channel": 0.48,
-   "engagement": 0.0103
+   "engagement": 0.0101
   },
   {
    "name": "culture",
@@ -220,8 +220,8 @@
   {
    "name": "sales",
    "videos": 11,
-   "median_views_per_day": 2.8,
-   "vs_channel": 0.25,
+   "median_views_per_day": 3.0,
+   "vs_channel": 0.26,
    "engagement": 0.0173
   }
  ],
@@ -229,8 +229,8 @@
   {
    "name": "list",
    "videos": 14,
-   "median_views_per_day": 24.8,
-   "vs_channel": 2.19,
+   "median_views_per_day": 25.1,
+   "vs_channel": 2.22,
    "engagement": 0.0181
   },
   {
