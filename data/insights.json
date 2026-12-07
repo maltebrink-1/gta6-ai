@@ -138,7 +138,7 @@
    "videos": 23,
    "median_views_per_day": 29.5,
    "vs_channel": 2.48,
-   "engagement": 0.0156
+   "engagement": 0.0149
   },
   {
    "name": "music",
@@ -185,16 +185,9 @@
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 10.1,
-   "vs_channel": 0.85,
+   "median_views_per_day": 9.1,
+   "vs_channel": 0.76,
    "engagement": 0.0155
-  },
-  {
-   "name": "release",
-   "videos": 21,
-   "median_views_per_day": 10.0,
-   "vs_channel": 0.84,
-   "engagement": 0.0101
   },
   {
    "name": "world",
@@ -202,6 +195,13 @@
    "median_views_per_day": 8.1,
    "vs_channel": 0.68,
    "engagement": 0.0165
+  },
+  {
+   "name": "release",
+   "videos": 21,
+   "median_views_per_day": 8.0,
+   "vs_channel": 0.67,
+   "engagement": 0.0101
   },
   {
    "name": "updates",
@@ -259,7 +259,7 @@
    "videos": 10,
    "median_views_per_day": 10.6,
    "vs_channel": 0.89,
-   "engagement": 0.0078
+   "engagement": 0.0075
   },
   {
    "name": "qna",
@@ -326,7 +326,7 @@
    "videos": 46,
    "median_views_per_day": 11.9,
    "vs_channel": 1.0,
-   "engagement": 0.0149
+   "engagement": 0.0146
   },
   {
    "name": "long (>45 s)",
