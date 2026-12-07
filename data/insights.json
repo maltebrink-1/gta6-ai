@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "published_videos": 68,
  "enough_data": true,
- "channel_median_views_per_day": 11.9,
+ "channel_median_views_per_day": 9.5,
  "top_videos": [
   {
    "id": "2026-11-27-gta6-album-number-one",
@@ -10,7 +10,7 @@
    "views": 1055,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 140.7,
+   "views_per_day": 124.1,
    "engagement": 0.0066,
    "format": "list",
    "theme": "wanted_level",
@@ -25,7 +25,7 @@
    "views": 206,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 137.3,
+   "views_per_day": 82.4,
    "engagement": 0.0097,
    "format": "versus",
    "theme": "sunset_drive",
@@ -36,13 +36,29 @@
    ]
   },
   {
+   "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
+   "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
+   "views": 525,
+   "likes": 3,
+   "comments": 0,
+   "views_per_day": 80.8,
+   "engagement": 0.0057,
+   "format": "spotlight",
+   "theme": "neon_night",
+   "length": "short (<35 s)",
+   "topics": [
+    "culture",
+    "history"
+   ]
+  },
+  {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 193,
+   "views": 197,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 128.7,
-   "engagement": 0.0052,
+   "views_per_day": 78.8,
+   "engagement": 0.0051,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -52,34 +68,18 @@
    ]
   },
   {
-   "id": "2026-12-02-gta6-thanksgiving-radio-ad",
-   "title": "Wait, GTA 6 Knows It's Thanksgiving?",
-   "views": 243,
-   "likes": 4,
+   "id": "2026-11-22-lucia-a-first-for-gta",
+   "title": "Why Lucia Is a First for GTA",
+   "views": 1044,
+   "likes": 19,
    "comments": 0,
-   "views_per_day": 97.2,
-   "engagement": 0.0165,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "release",
-    "world"
-   ]
-  },
-  {
-   "id": "2026-11-29-rockstar-thought-gta6-would-never-come",
-   "title": "Even Rockstar Thought GTA 6 Might Never Come Out",
-   "views": 525,
-   "likes": 3,
-   "comments": 0,
-   "views_per_day": 95.5,
-   "engagement": 0.0057,
+   "views_per_day": 77.3,
+   "engagement": 0.0182,
    "format": "spotlight",
-   "theme": "neon_night",
-   "length": "short (<35 s)",
+   "theme": "sunset_drive",
+   "length": "medium (35-45 s)",
    "topics": [
-    "culture",
+    "characters",
     "history"
    ]
   }
@@ -106,7 +106,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.2,
+   "views_per_day": 0.1,
    "engagement": 0.0,
    "format": "qna",
    "theme": "neon_night",
@@ -136,92 +136,92 @@
   {
    "name": "history",
    "videos": 23,
-   "median_views_per_day": 29.5,
-   "vs_channel": 2.48,
+   "median_views_per_day": 26.8,
+   "vs_channel": 2.82,
    "engagement": 0.0149
-  },
-  {
-   "name": "music",
-   "videos": 10,
-   "median_views_per_day": 21.8,
-   "vs_channel": 1.83,
-   "engagement": 0.0054
   },
   {
    "name": "awards",
    "videos": 5,
-   "median_views_per_day": 19.9,
-   "vs_channel": 1.67,
+   "median_views_per_day": 18.4,
+   "vs_channel": 1.94,
    "engagement": 0.0036
+  },
+  {
+   "name": "music",
+   "videos": 10,
+   "median_views_per_day": 17.6,
+   "vs_channel": 1.86,
+   "engagement": 0.0054
   },
   {
    "name": "reviews",
    "videos": 8,
-   "median_views_per_day": 16.1,
-   "vs_channel": 1.35,
+   "median_views_per_day": 14.8,
+   "vs_channel": 1.56,
    "engagement": 0.0207
   },
   {
    "name": "records",
    "videos": 7,
-   "median_views_per_day": 11.8,
-   "vs_channel": 0.99,
+   "median_views_per_day": 9.6,
+   "vs_channel": 1.01,
    "engagement": 0.0069
   },
   {
    "name": "characters",
    "videos": 18,
-   "median_views_per_day": 11.1,
-   "vs_channel": 0.93,
+   "median_views_per_day": 9.5,
+   "vs_channel": 1.0,
    "engagement": 0.0209
   },
   {
    "name": "trailers",
    "videos": 5,
-   "median_views_per_day": 10.3,
-   "vs_channel": 0.87,
+   "median_views_per_day": 9.4,
+   "vs_channel": 0.99,
    "engagement": 0.0101
   },
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 9.1,
-   "vs_channel": 0.76,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.79,
    "engagement": 0.0155
   },
   {
    "name": "world",
    "videos": 13,
-   "median_views_per_day": 8.1,
-   "vs_channel": 0.68,
+   "median_views_per_day": 7.3,
+   "vs_channel": 0.77,
    "engagement": 0.0165
   },
   {
    "name": "release",
    "videos": 21,
-   "median_views_per_day": 8.0,
-   "vs_channel": 0.67,
+   "median_views_per_day": 6.7,
+   "vs_channel": 0.71,
    "engagement": 0.0101
   },
   {
    "name": "updates",
    "videos": 4,
-   "median_views_per_day": 6.4,
-   "vs_channel": 0.54,
+   "median_views_per_day": 5.4,
+   "vs_channel": 0.57,
    "engagement": 0.0178
   },
   {
    "name": "sales",
    "videos": 11,
-   "median_views_per_day": 4.4,
-   "vs_channel": 0.37,
+   "median_views_per_day": 4.1,
+   "vs_channel": 0.43,
    "engagement": 0.0173
   },
   {
    "name": "culture",
    "videos": 5,
-   "median_views_per_day": 3.8,
-   "vs_channel": 0.32,
+   "median_views_per_day": 3.3,
+   "vs_channel": 0.35,
    "engagement": 0.0
   }
  ],
@@ -229,50 +229,50 @@
   {
    "name": "list",
    "videos": 14,
-   "median_views_per_day": 25.1,
-   "vs_channel": 2.11,
+   "median_views_per_day": 16.2,
+   "vs_channel": 1.71,
    "engagement": 0.0181
   },
   {
    "name": "spotlight",
    "videos": 14,
-   "median_views_per_day": 15.0,
-   "vs_channel": 1.26,
+   "median_views_per_day": 12.6,
+   "vs_channel": 1.33,
    "engagement": 0.0063
   },
   {
    "name": "timeline",
    "videos": 6,
-   "median_views_per_day": 12.1,
-   "vs_channel": 1.02,
+   "median_views_per_day": 11.2,
+   "vs_channel": 1.18,
    "engagement": 0.005
   },
   {
    "name": "versus",
    "videos": 10,
-   "median_views_per_day": 11.3,
-   "vs_channel": 0.95,
+   "median_views_per_day": 10.4,
+   "vs_channel": 1.09,
    "engagement": 0.0158
   },
   {
    "name": "explainer",
    "videos": 10,
-   "median_views_per_day": 10.6,
-   "vs_channel": 0.89,
+   "median_views_per_day": 8.4,
+   "vs_channel": 0.88,
    "engagement": 0.0075
   },
   {
    "name": "qna",
    "videos": 9,
-   "median_views_per_day": 2.8,
-   "vs_channel": 0.24,
+   "median_views_per_day": 2.5,
+   "vs_channel": 0.26,
    "engagement": 0.0138
   },
   {
    "name": "news",
    "videos": 5,
-   "median_views_per_day": 2.7,
-   "vs_channel": 0.23,
+   "median_views_per_day": 2.4,
+   "vs_channel": 0.25,
    "engagement": 0.0217
   }
  ],
@@ -280,36 +280,36 @@
   {
    "name": "neon_night",
    "videos": 12,
-   "median_views_per_day": 18.7,
-   "vs_channel": 1.57,
+   "median_views_per_day": 13.9,
+   "vs_channel": 1.47,
    "engagement": 0.0203
-  },
-  {
-   "name": "sunset_drive",
-   "videos": 19,
-   "median_views_per_day": 15.0,
-   "vs_channel": 1.26,
-   "engagement": 0.0165
   },
   {
    "name": "wanted_level",
    "videos": 19,
-   "median_views_per_day": 12.3,
-   "vs_channel": 1.03,
+   "median_views_per_day": 11.3,
+   "vs_channel": 1.19,
    "engagement": 0.0036
+  },
+  {
+   "name": "sunset_drive",
+   "videos": 19,
+   "median_views_per_day": 10.0,
+   "vs_channel": 1.05,
+   "engagement": 0.0165
   },
   {
    "name": "ocean_breeze",
    "videos": 6,
-   "median_views_per_day": 8.2,
-   "vs_channel": 0.68,
+   "median_views_per_day": 6.8,
+   "vs_channel": 0.71,
    "engagement": 0.006
   },
   {
    "name": "swamp_glow",
    "videos": 12,
-   "median_views_per_day": 5.6,
-   "vs_channel": 0.47,
+   "median_views_per_day": 5.1,
+   "vs_channel": 0.54,
    "engagement": 0.0126
   }
  ],
@@ -317,24 +317,24 @@
   {
    "name": "short (<35 s)",
    "videos": 17,
-   "median_views_per_day": 20.0,
-   "vs_channel": 1.68,
+   "median_views_per_day": 18.4,
+   "vs_channel": 1.94,
    "engagement": 0.0057
   },
   {
    "name": "medium (35-45 s)",
    "videos": 46,
-   "median_views_per_day": 11.9,
+   "median_views_per_day": 9.5,
    "vs_channel": 1.0,
    "engagement": 0.0146
   },
   {
    "name": "long (>45 s)",
    "videos": 5,
-   "median_views_per_day": 5.0,
-   "vs_channel": 0.42,
+   "median_views_per_day": 3.3,
+   "vs_channel": 0.35,
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics history, music and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics history, awards and formats list, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
