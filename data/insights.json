@@ -2,7 +2,7 @@
  "generated": "2026-12-08",
  "published_videos": 72,
  "enough_data": true,
- "channel_median_views_per_day": 9.8,
+ "channel_median_views_per_day": 10.1,
  "top_videos": [
   {
    "id": "2026-11-27-gta6-album-number-one",
@@ -137,91 +137,91 @@
    "name": "history",
    "videos": 24,
    "median_views_per_day": 21.6,
-   "vs_channel": 2.2,
+   "vs_channel": 2.13,
    "engagement": 0.016
   },
   {
    "name": "awards",
    "videos": 5,
    "median_views_per_day": 18.4,
-   "vs_channel": 1.88,
+   "vs_channel": 1.81,
    "engagement": 0.0036
   },
   {
    "name": "music",
    "videos": 11,
    "median_views_per_day": 16.9,
-   "vs_channel": 1.72,
+   "vs_channel": 1.67,
    "engagement": 0.0041
   },
   {
    "name": "reviews",
    "videos": 8,
    "median_views_per_day": 14.8,
-   "vs_channel": 1.52,
+   "vs_channel": 1.46,
    "engagement": 0.0207
   },
   {
    "name": "records",
    "videos": 8,
-   "median_views_per_day": 10.3,
-   "vs_channel": 1.06,
+   "median_views_per_day": 10.8,
+   "vs_channel": 1.07,
    "engagement": 0.0108
+  },
+  {
+   "name": "release",
+   "videos": 22,
+   "median_views_per_day": 10.1,
+   "vs_channel": 1.0,
+   "engagement": 0.0105
   },
   {
    "name": "tech",
    "videos": 6,
    "median_views_per_day": 10.0,
-   "vs_channel": 1.02,
+   "vs_channel": 0.99,
    "engagement": 0.0155
-  },
-  {
-   "name": "release",
-   "videos": 22,
-   "median_views_per_day": 9.8,
-   "vs_channel": 1.0,
-   "engagement": 0.0105
   },
   {
    "name": "characters",
    "videos": 19,
    "median_views_per_day": 9.4,
-   "vs_channel": 0.96,
+   "vs_channel": 0.93,
    "engagement": 0.0201
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 9.4,
-   "vs_channel": 0.96,
+   "vs_channel": 0.93,
    "engagement": 0.0101
   },
   {
    "name": "culture",
    "videos": 6,
-   "median_views_per_day": 8.7,
-   "vs_channel": 0.88,
+   "median_views_per_day": 9.2,
+   "vs_channel": 0.9,
    "engagement": 0.0
   },
   {
    "name": "world",
    "videos": 14,
    "median_views_per_day": 7.3,
-   "vs_channel": 0.75,
+   "vs_channel": 0.72,
    "engagement": 0.0083
   },
   {
    "name": "updates",
    "videos": 4,
    "median_views_per_day": 5.4,
-   "vs_channel": 0.55,
+   "vs_channel": 0.53,
    "engagement": 0.0178
   },
   {
    "name": "sales",
    "videos": 11,
    "median_views_per_day": 4.1,
-   "vs_channel": 0.42,
+   "vs_channel": 0.4,
    "engagement": 0.0173
   }
  ],
@@ -230,42 +230,42 @@
    "name": "list",
    "videos": 17,
    "median_views_per_day": 14.3,
-   "vs_channel": 1.46,
+   "vs_channel": 1.41,
    "engagement": 0.0174
   },
   {
    "name": "spotlight",
    "videos": 15,
    "median_views_per_day": 13.6,
-   "vs_channel": 1.39,
+   "vs_channel": 1.34,
    "engagement": 0.0057
   },
   {
    "name": "timeline",
    "videos": 6,
    "median_views_per_day": 11.2,
-   "vs_channel": 1.14,
+   "vs_channel": 1.1,
    "engagement": 0.005
   },
   {
    "name": "versus",
    "videos": 10,
    "median_views_per_day": 10.4,
-   "vs_channel": 1.06,
+   "vs_channel": 1.02,
    "engagement": 0.0158
   },
   {
    "name": "explainer",
    "videos": 10,
    "median_views_per_day": 10.0,
-   "vs_channel": 1.02,
+   "vs_channel": 0.99,
    "engagement": 0.0073
   },
   {
    "name": "qna",
    "videos": 9,
    "median_views_per_day": 2.5,
-   "vs_channel": 0.26,
+   "vs_channel": 0.25,
    "engagement": 0.0138
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "sunset_drive",
    "videos": 20,
-   "median_views_per_day": 14.6,
+   "median_views_per_day": 15.1,
    "vs_channel": 1.48,
    "engagement": 0.0152
   },
@@ -288,28 +288,28 @@
    "name": "wanted_level",
    "videos": 19,
    "median_views_per_day": 11.3,
-   "vs_channel": 1.15,
+   "vs_channel": 1.11,
    "engagement": 0.0036
   },
   {
    "name": "neon_night",
    "videos": 15,
-   "median_views_per_day": 10.0,
-   "vs_channel": 1.02,
+   "median_views_per_day": 11.0,
+   "vs_channel": 1.08,
    "engagement": 0.0189
   },
   {
    "name": "ocean_breeze",
    "videos": 6,
    "median_views_per_day": 6.8,
-   "vs_channel": 0.69,
+   "vs_channel": 0.67,
    "engagement": 0.006
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 5.1,
-   "vs_channel": 0.52,
+   "vs_channel": 0.5,
    "engagement": 0.0126
   }
  ],
@@ -318,21 +318,21 @@
    "name": "short (<35 s)",
    "videos": 17,
    "median_views_per_day": 18.4,
-   "vs_channel": 1.88,
+   "vs_channel": 1.81,
    "engagement": 0.0057
   },
   {
    "name": "medium (35-45 s)",
    "videos": 50,
    "median_views_per_day": 9.5,
-   "vs_channel": 0.97,
+   "vs_channel": 0.94,
    "engagement": 0.014
   },
   {
    "name": "long (>45 s)",
    "videos": 5,
    "median_views_per_day": 6.7,
-   "vs_channel": 0.68,
+   "vs_channel": 0.66,
    "engagement": 0.0
   }
  ],
