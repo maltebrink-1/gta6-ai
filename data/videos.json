@@ -2879,6 +2879,170 @@
       "theme": "wanted_level",
       "title": "How GTA 6 Emptied PS5 Shelves Before Black Friday",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-05-gta6-made-carly-rae-jepsen-a-gamer": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-08T11:01:10+00:00",
+      "duration": 40.01,
+      "engine": "kokoro",
+      "fact_ids": [
+        "jepsen_late_in_life_gamer",
+        "gta6_run_away_with_me",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "list",
+      "id": "2026-12-05-gta6-made-carly-rae-jepsen-a-gamer",
+      "platforms": {
+        "youtube": {
+          "id": "_SF4kNi_nQI",
+          "privacy": "public",
+          "published_at": "2026-12-08T11:07:13+00:00",
+          "url": "https://youtube.com/shorts/_SF4kNi_nQI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 119.4,
+      "rendered_at": "2026-12-08T11:01:10+00:00",
+      "review": {
+        "decision": null,
+        "issue": 69,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-gta6-made-carly-rae-jepsen-a-gamer-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-gta6-made-carly-rae-jepsen-a-gamer.mp4"
+      },
+      "script": "content/scripts/2026-12-05-gta6-made-carly-rae-jepsen-a-gamer.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6 Might Turn Carly Rae Jepsen Into a Gamer",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-05-king-of-the-hill-voice-in-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-08T11:03:03+00:00",
+      "duration": 40.64,
+      "engine": "kokoro",
+      "fact_ids": [
+        "stephen_root_brian_heder",
+        "jason_backstory",
+        "gta6_lead_actors"
+      ],
+      "format": "list",
+      "id": "2026-12-05-king-of-the-hill-voice-in-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "pJWEYtJupQ0",
+          "privacy": "scheduled",
+          "published_at": "2026-12-08T11:07:15+00:00",
+          "scheduled_for": "2026-12-08T11:37:13Z",
+          "url": "https://youtube.com/shorts/pJWEYtJupQ0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 104.9,
+      "rendered_at": "2026-12-08T11:03:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 70,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-king-of-the-hill-voice-in-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-king-of-the-hill-voice-in-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-05-king-of-the-hill-voice-in-gta6.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Fans Heard Stephen Root in GTA 6 Before He Said a Word",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-05-rockstar-wants-you-to-ditch-guides": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-08T11:05:10+00:00",
+      "duration": 35.7,
+      "engine": "kokoro",
+      "fact_ids": [
+        "donkin_stop_thinking_in_tasks",
+        "gta6_wildlife_count",
+        "gta6_map_long_term"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-05-rockstar-wants-you-to-ditch-guides",
+      "platforms": {
+        "youtube": {
+          "id": "RqCPUAdTQIo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-08T11:07:17+00:00",
+          "scheduled_for": "2026-12-08T12:07:13Z",
+          "url": "https://youtube.com/shorts/RqCPUAdTQIo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 118.8,
+      "rendered_at": "2026-12-08T11:05:10+00:00",
+      "review": {
+        "decision": null,
+        "issue": 71,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-rockstar-wants-you-to-ditch-guides-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-05-rockstar-wants-you-to-ditch-guides.mp4"
+      },
+      "script": "content/scripts/2026-12-05-rockstar-wants-you-to-ditch-guides.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Rockstar Hopes You'll Stop Using GTA 6 Guides",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-06-gta6-best-selling-box-without-a-disc": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-08T11:07:06+00:00",
+      "duration": 42.47,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_physical_no_disc",
+        "gta_past_paper_maps",
+        "gta6_map_poster",
+        "gta6_physical_best_seller_2026"
+      ],
+      "format": "list",
+      "id": "2026-12-06-gta6-best-selling-box-without-a-disc",
+      "platforms": {
+        "youtube": {
+          "id": "FF6QkaMx8cs",
+          "privacy": "scheduled",
+          "published_at": "2026-12-08T11:07:20+00:00",
+          "scheduled_for": "2026-12-08T12:37:13Z",
+          "url": "https://youtube.com/shorts/FF6QkaMx8cs"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 107.6,
+      "rendered_at": "2026-12-08T11:07:06+00:00",
+      "review": {
+        "decision": null,
+        "issue": 72,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-best-selling-box-without-a-disc-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-best-selling-box-without-a-disc.mp4"
+      },
+      "script": "content/scripts/2026-12-06-gta6-best-selling-box-without-a-disc.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "3 Things in GTA 6's Box, and the One Thing That Isn't",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
