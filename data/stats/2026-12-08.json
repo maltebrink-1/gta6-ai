@@ -1,12 +1,12 @@
 {
  "date": "2026-12-08",
- "collected_at": "2026-12-08T07:19:21+00:00",
+ "collected_at": "2026-12-08T09:07:40+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 16411,
+   "views": 16490,
    "videos": 68
   },
   "videos": {
@@ -418,50 +418,10 @@
     "comments": 0,
     "title": "How GTA 6 Emptied PS5 Shelves Before Black Friday"
    }
-  },
-  "daily": [
-   {
-    "day": "2026-12-01",
-    "views": 326,
-    "likes": 2,
-    "comments": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
-   {
-    "day": "2026-12-02",
-    "views": 1129,
-    "likes": 8,
-    "comments": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
-   {
-    "day": "2026-12-03",
-    "views": 214,
-    "likes": 5,
-    "comments": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
-   {
-    "day": "2026-12-04",
-    "views": 146,
-    "likes": 1,
-    "comments": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   },
-   {
-    "day": "2026-12-05",
-    "views": 472,
-    "likes": 6,
-    "comments": 0,
-    "subscribersGained": 0,
-    "subscribersLost": 0
-   }
-  ]
+  }
  },
  "tiktok": null,
- "errors": []
+ "errors": [
+  "youtube analytics: analytics failed (HTTP 500)"
+ ]
 }
