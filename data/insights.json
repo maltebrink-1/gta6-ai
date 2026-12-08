@@ -22,11 +22,11 @@
   {
    "id": "2026-12-04-gta5-map-vs-gta6-poster",
    "title": "GTA 5 Had a Map in the Box. GTA 6 Has a 99-Cent Poster",
-   "views": 205,
+   "views": 206,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 82.0,
-   "engagement": 0.0098,
+   "views_per_day": 82.4,
+   "engagement": 0.0097,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -54,11 +54,11 @@
   {
    "id": "2026-12-03-gta6-almost-had-four-leads",
    "title": "GTA 6 Almost Had Four Playable Characters",
-   "views": 198,
+   "views": 199,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 79.2,
-   "engagement": 0.0051,
+   "views_per_day": 79.6,
+   "engagement": 0.005,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -136,9 +136,9 @@
   {
    "name": "history",
    "videos": 23,
-   "median_views_per_day": 26.8,
-   "vs_channel": 2.82,
-   "engagement": 0.0149
+   "median_views_per_day": 27.2,
+   "vs_channel": 2.86,
+   "engagement": 0.0147
   },
   {
    "name": "awards",
@@ -259,7 +259,7 @@
    "videos": 10,
    "median_views_per_day": 8.4,
    "vs_channel": 0.88,
-   "engagement": 0.0075
+   "engagement": 0.0073
   },
   {
    "name": "qna",
@@ -285,18 +285,18 @@
    "engagement": 0.0203
   },
   {
+   "name": "sunset_drive",
+   "videos": 19,
+   "median_views_per_day": 12.0,
+   "vs_channel": 1.26,
+   "engagement": 0.0165
+  },
+  {
    "name": "wanted_level",
    "videos": 19,
    "median_views_per_day": 11.3,
    "vs_channel": 1.19,
    "engagement": 0.0036
-  },
-  {
-   "name": "sunset_drive",
-   "videos": 19,
-   "median_views_per_day": 10.7,
-   "vs_channel": 1.13,
-   "engagement": 0.0165
   },
   {
    "name": "ocean_breeze",
@@ -326,13 +326,13 @@
    "videos": 46,
    "median_views_per_day": 9.5,
    "vs_channel": 1.0,
-   "engagement": 0.0146
+   "engagement": 0.0145
   },
   {
    "name": "long (>45 s)",
    "videos": 5,
-   "median_views_per_day": 4.0,
-   "vs_channel": 0.42,
+   "median_views_per_day": 5.3,
+   "vs_channel": 0.56,
    "engagement": 0.0
   }
  ],
