@@ -1,12 +1,12 @@
 {
  "date": "2026-12-08",
- "collected_at": "2026-12-08T19:00:18+00:00",
+ "collected_at": "2026-12-08T20:07:21+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 16490,
+   "views": 16509,
    "videos": 72
   },
   "videos": {
@@ -479,6 +479,14 @@
    {
     "day": "2026-12-05",
     "views": 472,
+    "likes": 6,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-06",
+    "views": 519,
     "likes": 6,
     "comments": 0,
     "subscribersGained": 0,
