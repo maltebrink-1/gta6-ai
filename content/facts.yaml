@@ -1752,3 +1752,83 @@ facts:
         publisher: Yahoo News (Forbes syndication)
       - url: https://www.newsy-today.com/most-tracked-gta-6-players-have-not-finished-chapter-4-trophy-data-shows/
         publisher: Newsy Today
+
+  - id: root_15000_lines
+    claim: "In a December 4, 2026 appearance on NBC's TODAY, actor Stephen Root said he recorded about 15,000 lines of dialogue (ADR) for Brian Heder in GTA VI, to cover lots of different in-game scenarios. He also said he had not played the game yet. The number is Root's own account; Rockstar has not published a line count."
+    say:
+      - "Stephen Root says he recorded about 15,000 lines for Brian."
+      - "He told NBC's TODAY it was for lots and lots of different scenarios."
+      - "Root says he hasn't even played the game yet."
+    status: confirmed
+    attribution: Stephen Root
+    category: characters
+    as_of: 2026-12-08
+    recheck_days: 365
+    sources:
+      - url: https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/
+        publisher: PC Gamer
+      - url: https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/
+        publisher: GamesRadar+
+      - url: https://www.vice.com/en/article/this-gta-6-voice-actor-recorded-over-15000-lines-of-dialogue-and-he-hasnt-even-played-the-game-yet/
+        publisher: VICE
+      - url: https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/
+        publisher: Insider Gaming
+
+  - id: nelson_quiet_missions
+    claim: "In a Washington Post interview published December 3, 2026, Rockstar North co-studio head Rob Nelson said GTA VI's quiet, nonviolent missions, where you aren't fighting waves of enemies, were among the hardest to get right, and called them his favorite type of mission. Coverage points to Chapter One's welcome-home party for Lucia at the Rusty Anchor bar as an example."
+    say:
+      - "Rockstar's Rob Nelson says GTA 6's quiet, nonviolent missions were among the hardest to make."
+      - "He also calls them his favorite type of mission."
+      - "One example is Lucia's welcome-home party at the Rusty Anchor bar."
+    status: confirmed
+    attribution: Rob Nelson
+    category: world
+    as_of: 2026-12-08
+    recheck_days: 365
+    sources:
+      - url: https://www.notebookcheck.net/Rockstar-says-GTA-6-s-quiet-nonviolent-moments-were-the-hardest-to-make-They-re-my-favorite-types-of-missions.1470994.0.html
+        publisher: Notebookcheck
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/
+        publisher: GamesRadar+
+      - url: https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/
+        publisher: Insider Gaming
+
+  - id: barclays_uk_digital_spending
+    claim: "Barclays reported (December 8, 2026) that UK card spending on digital content and subscriptions rose 14.3% year on year in November 2026, a five-year high, amid the release of Grand Theft Auto VI. Overall UK card spending rose 2.6%. Barclays' November data covers October 23 to November 19, 2026."
+    say:
+      - "Barclays says UK spending on digital content and subscriptions jumped 14.3 percent in November."
+      - "Barclays linked it to the release of GTA 6."
+      - "That's a five-year high, according to Barclays."
+    status: confirmed
+    attribution: Barclays
+    category: culture
+    as_of: 2026-12-08
+    recheck_days: 90
+    sources:
+      - url: https://home.barclays/news/press-releases/20260/120/card-spending-grows-2-6-per-cent-in-november---a-19-month-high--/
+        publisher: Barclays
+        date: 2026-12-08
+      - url: https://finwire.io/news/economy-news/grand-theft-auto-vi-helps-drive-uk-card-spending-to-next-level
+        publisher: The Guardian (via Finwire)
+        date: 2026-12-08
+      - url: https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/
+        publisher: investingLive
+      - url: https://finimize.com/content/gta-6-fueled-a-digital-splurge-while-uk-retail-stayed-cautious
+        publisher: Finimize
+
+  - id: gta6_dec8_patch
+    claim: "A GTA VI update released on December 8, 2026 on PS5 and Xbox Series X|S mainly fixes mission bugs, including issues that could stop players completing the missions Fully Catered, Power Play and The Cartel Heist, plus autosave, graphics and Wanted level issues."
+    say:
+      - "GTA 6 got a new update on December 8th."
+      - "It fixes bugs that could block missions like Fully Catered, Power Play and The Cartel Heist."
+    status: confirmed
+    category: updates
+    as_of: 2026-12-08
+    recheck_days: 30
+    sources:
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/
+        publisher: GamesRadar+
+      - url: https://gamerant.com/gta-6-update-patch-notes-december-8-2026/
+        publisher: Game Rant
+      - url: https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes
+        publisher: PlayStation LifeStyle

@@ -1,0 +1,38 @@
+id: 2026-12-08-gta6-rewrote-gta-history
+status: ready
+created: '2026-12-08'
+author: claude
+format: list
+title: "4 Ways GTA 6 Already Rewrote GTA History"
+hook_text: GTA HISTORY, REWRITTEN
+theme: sunset_drive
+lines:
+- text: GTA 6 is barely out, and it already rewrote GTA history.
+  kind: hook
+  facts: [gta6_release_date]
+- text: One. It launched with a 99 on Metacritic, beating GTA 4's 98.
+  kind: claim
+  facts: [gta6_beats_gta4]
+  card: {type: stat, big: "99", small: METASCORE AT LAUNCH}
+- text: That made it Rockstar's highest-rated game ever on Metacritic at launch.
+  kind: claim
+  facts: [gta6_beats_gta4]
+- text: Two. Lucia is the first female lead in a mainline GTA since the series went 3D.
+  kind: claim
+  facts: [lucia_first_female_lead]
+- text: Three. Its album became the first video game soundtrack ever to top the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: Four. Rockstar handed a copy of GTA 6 to France's national library, along with unpublished development material.
+  kind: claim
+  facts: [gta6_bnf_archive]
+- text: And it's not done. GTA 6 got eight Game Awards nominations, more than any other game.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: Winners are revealed on December 10th.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: Which record matters most to you? Comment and follow for more.
+  kind: cta
+description: "GTA 6 beat GTA IV's 98 with a 99 Metascore, gave mainline 3D GTA its first female lead, became the first game soundtrack to top the Billboard 200, and was deposited at France's national library. It leads The Game Awards 2026 with eight nominations; winners are revealed December 10."
+tags: [GTA 6, GTA history, GTA 6 Metacritic, Lucia Caminos, GTA 6 soundtrack, The Game Awards 2026, GTA VI, Rockstar Games]

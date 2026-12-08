@@ -1,0 +1,37 @@
+id: 2026-12-08-stephen-root-15000-lines
+status: ready
+created: '2026-12-08'
+author: claude
+format: spotlight
+title: "One GTA 6 Actor Recorded About 15,000 Lines for One Character"
+hook_text: 15,000 LINES. ONE CHARACTER.
+theme: sunset_drive
+lines:
+- text: Stephen Root says he recorded 15,000 lines for one GTA 6 character.
+  kind: hook
+  facts: [root_15000_lines]
+- text: That's what Stephen Root says he recorded for Brian Heder.
+  kind: claim
+  facts: [root_15000_lines]
+  card: {type: stat, big: "15,000", small: LINES FOR BRIAN, PER STEPHEN ROOT}
+- text: Brian is a drug runner in the Leonida Keys and a mentor figure to Jason.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: And Rockstar describes Jason as an Army veteran who ended up working for drug runners in the Keys.
+  kind: claim
+  facts: [jason_backstory]
+- text: Stephen Root told NBC's TODAY the lines cover lots and lots of different scenarios.
+  kind: claim
+  facts: [root_15000_lines]
+- text: That's Stephen Root's own count. Rockstar hasn't published one.
+  kind: claim
+  facts: [root_15000_lines]
+- text: The funny part? Stephen Root says he hasn't even played the game yet.
+  kind: claim
+  facts: [root_15000_lines]
+- text: Every chat with Brian you've had was probably one of thousands of options.
+  kind: opinion
+- text: Have you met Brian yet? Comment below and follow for more.
+  kind: cta
+description: "Stephen Root told NBC's TODAY he recorded about 15,000 lines of dialogue for Brian Heder in GTA 6 to cover many different scenarios, and that he hasn't played the game yet. The number is Root's own account; Rockstar hasn't published a line count."
+tags: [GTA 6, Stephen Root, Brian Heder, GTA 6 voice actors, GTA 6 cast, Jason Duval, GTA VI, Rockstar Games]
