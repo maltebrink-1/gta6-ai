@@ -101,21 +101,6 @@
    ]
   },
   {
-   "id": "2026-12-05-gta6-made-carly-rae-jepsen-a-gamer",
-   "title": "GTA 6 Might Turn Carly Rae Jepsen Into a Gamer",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 0.0,
-   "engagement": 0.0,
-   "format": "list",
-   "theme": "neon_night",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "music"
-   ]
-  },
-  {
    "id": "2026-12-05-king-of-the-hill-voice-in-gta6",
    "title": "Fans Heard Stephen Root in GTA 6 Before He Said a Word",
    "views": 0,
@@ -129,6 +114,22 @@
    "topics": [
     "characters"
    ]
+  },
+  {
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 0.1,
+   "engagement": 0.0,
+   "format": "qna",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
+   "topics": [
+    "history",
+    "sales"
+   ]
   }
  ],
  "topics": [
@@ -136,63 +137,63 @@
    "name": "history",
    "videos": 24,
    "median_views_per_day": 20.2,
-   "vs_channel": 2.17,
+   "vs_channel": 2.15,
    "engagement": 0.0128
   },
   {
    "name": "awards",
    "videos": 5,
    "median_views_per_day": 18.4,
-   "vs_channel": 1.97,
+   "vs_channel": 1.96,
    "engagement": 0.0036
   },
   {
    "name": "music",
    "videos": 11,
    "median_views_per_day": 16.9,
-   "vs_channel": 1.81,
+   "vs_channel": 1.8,
    "engagement": 0.0041
   },
   {
    "name": "reviews",
    "videos": 8,
    "median_views_per_day": 14.8,
-   "vs_channel": 1.59,
+   "vs_channel": 1.58,
    "engagement": 0.0207
+  },
+  {
+   "name": "records",
+   "videos": 8,
+   "median_views_per_day": 10.1,
+   "vs_channel": 1.08,
+   "engagement": 0.0055
+  },
+  {
+   "name": "tech",
+   "videos": 6,
+   "median_views_per_day": 9.7,
+   "vs_channel": 1.03,
+   "engagement": 0.0155
   },
   {
    "name": "characters",
    "videos": 19,
    "median_views_per_day": 9.4,
-   "vs_channel": 1.01,
+   "vs_channel": 1.0,
    "engagement": 0.0201
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 9.4,
-   "vs_channel": 1.01,
+   "vs_channel": 1.0,
    "engagement": 0.0101
-  },
-  {
-   "name": "records",
-   "videos": 8,
-   "median_views_per_day": 8.8,
-   "vs_channel": 0.94,
-   "engagement": 0.0055
-  },
-  {
-   "name": "tech",
-   "videos": 6,
-   "median_views_per_day": 8.2,
-   "vs_channel": 0.88,
-   "engagement": 0.0155
   },
   {
    "name": "release",
    "videos": 22,
-   "median_views_per_day": 7.7,
-   "vs_channel": 0.82,
+   "median_views_per_day": 9.1,
+   "vs_channel": 0.97,
    "engagement": 0.0099
   },
   {
@@ -206,7 +207,7 @@
    "name": "updates",
    "videos": 4,
    "median_views_per_day": 5.4,
-   "vs_channel": 0.58,
+   "vs_channel": 0.57,
    "engagement": 0.0178
   },
   {
@@ -219,8 +220,8 @@
   {
    "name": "culture",
    "videos": 6,
-   "median_views_per_day": 2.1,
-   "vs_channel": 0.22,
+   "median_views_per_day": 3.1,
+   "vs_channel": 0.34,
    "engagement": 0.0
   }
  ],
@@ -229,35 +230,35 @@
    "name": "list",
    "videos": 17,
    "median_views_per_day": 14.3,
-   "vs_channel": 1.53,
+   "vs_channel": 1.52,
    "engagement": 0.0066
   },
   {
    "name": "spotlight",
    "videos": 15,
    "median_views_per_day": 11.6,
-   "vs_channel": 1.24,
+   "vs_channel": 1.23,
    "engagement": 0.0057
   },
   {
    "name": "timeline",
    "videos": 6,
    "median_views_per_day": 11.2,
-   "vs_channel": 1.2,
+   "vs_channel": 1.19,
    "engagement": 0.005
   },
   {
    "name": "versus",
    "videos": 10,
    "median_views_per_day": 10.4,
-   "vs_channel": 1.11,
+   "vs_channel": 1.1,
    "engagement": 0.0158
   },
   {
    "name": "explainer",
    "videos": 10,
-   "median_views_per_day": 8.4,
-   "vs_channel": 0.9,
+   "median_views_per_day": 9.7,
+   "vs_channel": 1.03,
    "engagement": 0.0073
   },
   {
@@ -287,14 +288,14 @@
    "name": "wanted_level",
    "videos": 19,
    "median_views_per_day": 11.3,
-   "vs_channel": 1.21,
+   "vs_channel": 1.2,
    "engagement": 0.0036
   },
   {
    "name": "neon_night",
    "videos": 15,
    "median_views_per_day": 9.6,
-   "vs_channel": 1.03,
+   "vs_channel": 1.02,
    "engagement": 0.0173
   },
   {
@@ -308,7 +309,7 @@
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 5.1,
-   "vs_channel": 0.55,
+   "vs_channel": 0.54,
    "engagement": 0.0126
   }
  ],
@@ -317,21 +318,21 @@
    "name": "short (<35 s)",
    "videos": 17,
    "median_views_per_day": 18.4,
-   "vs_channel": 1.97,
+   "vs_channel": 1.96,
    "engagement": 0.0057
   },
   {
    "name": "medium (35-45 s)",
    "videos": 50,
    "median_views_per_day": 8.9,
-   "vs_channel": 0.95,
+   "vs_channel": 0.94,
    "engagement": 0.0129
   },
   {
    "name": "long (>45 s)",
    "videos": 5,
-   "median_views_per_day": 5.3,
-   "vs_channel": 0.57,
+   "median_views_per_day": 6.0,
+   "vs_channel": 0.64,
    "engagement": 0.0
   }
  ],
