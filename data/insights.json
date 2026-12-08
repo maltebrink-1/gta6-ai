@@ -171,22 +171,22 @@
   {
    "name": "release",
    "videos": 22,
-   "median_views_per_day": 10.1,
-   "vs_channel": 0.92,
+   "median_views_per_day": 10.3,
+   "vs_channel": 0.94,
    "engagement": 0.0105
   },
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 10.0,
-   "vs_channel": 0.91,
+   "median_views_per_day": 10.3,
+   "vs_channel": 0.94,
    "engagement": 0.0155
   },
   {
    "name": "characters",
    "videos": 19,
-   "median_views_per_day": 9.4,
-   "vs_channel": 0.85,
+   "median_views_per_day": 9.6,
+   "vs_channel": 0.87,
    "engagement": 0.0201
   },
   {
@@ -257,8 +257,8 @@
   {
    "name": "explainer",
    "videos": 10,
-   "median_views_per_day": 10.0,
-   "vs_channel": 0.91,
+   "median_views_per_day": 10.3,
+   "vs_channel": 0.94,
    "engagement": 0.0073
   },
   {
@@ -324,8 +324,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 50,
-   "median_views_per_day": 10.4,
-   "vs_channel": 0.95,
+   "median_views_per_day": 11.0,
+   "vs_channel": 1.0,
    "engagement": 0.014
   },
   {
