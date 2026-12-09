@@ -1,0 +1,37 @@
+id: 2026-12-09-lucia-jason-actors-bafta-list
+status: ready
+created: '2026-12-09'
+author: claude
+format: spotlight
+title: "Lucia and Jason's Actors Both Made BAFTA's List"
+hook_text: LUCIA & JASON AT BAFTA
+theme: sunset_drive
+lines:
+- text: Lucia and Jason's actors are both in the BAFTA race.
+  kind: hook
+  facts: [bafta_2027_longlist]
+- text: The credits list Manni L. Perez as Lucia and Dylan Rourke as Jason.
+  kind: claim
+  facts: [gta6_lead_actors]
+- text: And now both of them made BAFTA's 2027 performer longlists.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: That's on top of GTA 6's 12 spots overall, the most of any game.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: stat, big: "12", small: GTA 6 BAFTA LONGLIST SPOTS}
+- text: Manni L. Perez is also up for Best Performance at The Game Awards.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: Those winners are revealed on December 10th.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: Just remember, a BAFTA longlist spot isn't a nomination yet.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Two leads, two shots at a trophy. That's a strong duo.
+  kind: opinion
+- text: Who was better, Lucia or Jason? Comment below and follow for more.
+  kind: cta
+description: "Manni L. Perez (Lucia Caminos) and Dylan Rourke (Jason Duval) are both on BAFTA's 2027 Games Awards performer longlists, while GTA VI leads the overall longlist with 12 places. Perez is also nominated for Best Performance at The Game Awards 2026, revealed December 10."
+tags: [GTA 6, Lucia, Jason Duval, Manni L. Perez, Dylan Rourke, BAFTA, GTA 6 actors, GTA VI, Rockstar Games]

@@ -1,0 +1,36 @@
+id: 2026-12-09-gta6-tops-bafta-2027-longlist
+status: ready
+created: '2026-12-09'
+author: claude
+format: list
+title: "GTA 6 Just Topped BAFTA's 2027 Longlist With 12 Spots"
+hook_text: 12 BAFTA SPOTS
+theme: wanted_level
+lines:
+- text: GTA 6 just grabbed more BAFTA spots than any other game.
+  kind: hook
+  facts: [bafta_2027_longlist]
+- text: Here's the list in four numbers.
+  kind: transition
+- text: Number one. 12. That's how many spots GTA 6 has on BAFTA's 2027 longlist.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: stat, big: "12", small: BAFTA LONGLIST SPOTS}
+- text: Number two. 11. That's 007 First Light, right behind it.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Number three. 10. GTA 6 is one of just 10 games on the Best Game longlist.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Number four. 252. That's how many eligible games BAFTA members picked from.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Quick reality check. A longlist isn't a nomination, and winners come on April 14th, 2027.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Still, that's a big head start.
+  kind: opinion
+- text: Will GTA 6 win Best Game? Comment below and follow for more.
+  kind: cta
+description: "BAFTA's 2027 Games Awards longlist gives GTA VI 12 places, the most of any game, ahead of 007 First Light with 11. GTA VI is one of 10 Best Game contenders picked from 252 eligible games. The longlist isn't the nominations; the ceremony is April 14, 2027."
+tags: [GTA 6, BAFTA, BAFTA Games Awards, GTA 6 awards, 007 First Light, Best Game, GTA VI, Rockstar Games]

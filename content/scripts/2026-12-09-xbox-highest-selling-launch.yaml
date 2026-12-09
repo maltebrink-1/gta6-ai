@@ -1,0 +1,36 @@
+id: 2026-12-09-xbox-highest-selling-launch
+status: ready
+created: '2026-12-09'
+author: claude
+format: spotlight
+title: "Xbox Says GTA 6 Is Its Highest-Selling Launch Ever"
+hook_text: XBOX'S BIGGEST SELLER
+theme: neon_night
+lines:
+- text: Xbox just called GTA 6 its highest-selling launch ever.
+  kind: hook
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: Xbox says GTA 6 is the highest-selling game at launch in Xbox history.
+  kind: claim
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: But Xbox didn't give a sales number, so we can't say by how much.
+  kind: claim
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: Xbox dropped that line while announcing GTA 6 on Samsung Smart TVs.
+  kind: claim
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: According to Xbox, select Samsung TVs can now stream it through Xbox Cloud Gaming, no console needed.
+  kind: claim
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: And Xbox says if you already own it on Xbox, you don't buy it again.
+  kind: claim
+  facts: [gta6_xbox_cloud_samsung_tv]
+- text: Sony made its own claim, calling GTA 6 the biggest launch in PlayStation history.
+  kind: claim
+  facts: [gta6_ps5_players]
+- text: Both consoles claiming a record? That's GTA 6 energy.
+  kind: opinion
+- text: Would you play it on a TV with no console? Comment below and follow for more.
+  kind: cta
+description: "Xbox says GTA VI is the highest-selling game at launch in Xbox history, though it didn't share a sales figure. It made the claim while announcing GTA VI streaming via Xbox Cloud Gaming on select Samsung Smart TVs, no console needed. Sony separately calls it the biggest launch in PlayStation history."
+tags: [GTA 6, Xbox, Xbox Cloud Gaming, Samsung TV, GTA 6 sales, GTA 6 record, GTA VI, Rockstar Games]

@@ -1,0 +1,34 @@
+id: 2026-12-09-why-iraq-banned-gta6
+status: ready
+created: '2026-12-09'
+author: claude
+format: explainer
+title: "Why Iraq Just Banned GTA 6"
+hook_text: GTA 6 BANNED IN IRAQ
+theme: ocean_breeze
+lines:
+- text: A whole country just banned GTA 6.
+  kind: hook
+  facts: [gta6_iraq_ban]
+- text: Iraq's media regulator, the Communications and Media Commission, has banned GTA 6 nationwide.
+  kind: claim
+  facts: [gta6_iraq_ban]
+- text: The ban came on December 9th, less than a month after GTA 6 launched on November 19th.
+  kind: claim
+  facts: [gta6_iraq_ban, gta6_release_date]
+- text: The regulator cited violence, sexual content and drug use, and said it wants to protect minors.
+  kind: claim
+  facts: [gta6_iraq_ban]
+- text: Sellers face fines of 30 million Iraqi dinars, about 20,000 dollars, per violation.
+  kind: claim
+  facts: [gta6_iraq_ban]
+  card: {type: stat, big: "30M DINARS", small: FINE PER VIOLATION}
+- text: The regulator also says it will contact the game's developer, publisher and digital stores.
+  kind: claim
+  facts: [gta6_iraq_ban]
+- text: So the target here is sellers and stores, at least for now.
+  kind: opinion
+- text: Should games get banned like this? Comment below and follow for more.
+  kind: cta
+description: "Iraq's Communications and Media Commission announced a nationwide ban on GTA VI on December 9, 2026, citing violence, sexual content, drug use and the protection of minors. Retailers and distributors face fines of 30 million Iraqi dinars (about $20,000) per violation."
+tags: [GTA 6, GTA 6 Iraq, GTA 6 banned, Iraq, game ban, GTA VI, Rockstar Games]

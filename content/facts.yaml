@@ -1832,3 +1832,81 @@ facts:
         publisher: Game Rant
       - url: https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes
         publisher: PlayStation LifeStyle
+
+  # ── Added 2026-12-09 ──────────────────────────────────────────────────────
+  - id: bafta_2027_longlist
+    claim: "BAFTA's 2027 Games Awards longlist, announced December 8-9, 2026, names 60 games across 17 categories, picked by more than 1,700 BAFTA members from 252 eligible games. GTA VI has 12 longlist places, the most of any game, ahead of 007 First Light with 11. GTA VI is one of 10 games on the Best Game longlist, and Dylan Rourke (Jason Duval) and Manni L. Perez (Lucia Caminos) are on the performer longlists. A longlist is not a nomination; the ceremony is on April 14, 2027."
+    say:
+      - "GTA 6 has 12 spots on BAFTA's 2027 longlist, more than any other game."
+      - "007 First Light is right behind with 11."
+      - "BAFTA's longlist has 60 games across 17 categories."
+      - "GTA 6 is one of 10 games on the Best Game longlist."
+      - "Dylan Rourke and Manni L. Perez both made the performer longlists."
+      - "The BAFTA Games Awards ceremony is on April 14th, 2027."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-09
+    recheck_days: 90         # nominations due March 2027 — update then
+    sources:
+      - url: https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/
+        publisher: BAFTA
+        official: true
+      - url: https://www.gamespress.com/en-US/BAFTA-announces-2027-BAFTA-Games-Awards-Longlist
+        publisher: Games Press (BAFTA press release)
+      - url: https://insider-gaming.com/2027-bafta-games-awards-full-longlist/
+        publisher: Insider Gaming
+      - url: https://mcvuk.com/business-news/industry-news-bafta-announces-2027-bafta-games-awards-longlist/
+        publisher: MCV/DEVELOP
+      - url: https://gagadget.com/en/737577-gta-vi-tops-bafta-games-awards-longlist-with-12-entries/
+        publisher: gagadget
+
+  - id: gta6_xbox_cloud_samsung_tv
+    claim: "On December 8, 2026, Xbox announced that GTA VI can be streamed through Xbox Cloud Gaming on select Samsung Smart TVs (2021 models and newer) without a console, and called it 'the highest-selling game at launch in Xbox history' without giving a sales figure. Owners of the Xbox version don't need to buy it again. Xbox said GTA V and Red Dead Redemption 2 are also available for cloud streaming."
+    say:
+      - "Xbox says GTA 6 is the highest-selling game at launch in Xbox history."
+      - "Xbox didn't give a sales number."
+      - "You can now stream GTA 6 on select Samsung Smart TVs through Xbox Cloud Gaming, no console needed."
+      - "If you already own it on Xbox, you don't have to buy it again."
+    status: confirmed
+    attribution: Xbox
+    category: tech
+    as_of: 2026-12-09
+    recheck_days: 60
+    sources:
+      - url: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/
+        publisher: Xbox Wire
+        date: 2026-12-08
+        official: true
+      - url: https://x.com/XBOXWire/status/2130362019505205552
+        publisher: Xbox Wire on X
+        official: true
+      - url: https://www.trueachievements.com/news/gta-6-xbox-cloud-gaming
+        publisher: TrueAchievements
+      - url: https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming
+        publisher: Pure Xbox
+      - url: https://www.thurrott.com/games/xbox/344679/xbox-brings-gta-vi-to-samsung-smart-tvs
+        publisher: Thurrott
+
+  - id: gta6_iraq_ban
+    claim: "On December 9, 2026, Iraq's Communications and Media Commission (CMC) announced a nationwide ban on GTA VI, citing harmful content including violence, gore, sexual content, nudity and drug use, and the protection of minors. It warned retailers and distributors of fines of 30 million Iraqi dinars (about $20,000) per documented violation and said it would contact the game's developer, publisher and digital platforms."
+    say:
+      - "Iraq's media regulator has banned GTA 6 nationwide."
+      - "The regulator cited violence, sexual content and drug use, and said it wants to protect minors."
+      - "Sellers face fines of 30 million Iraqi dinars, about 20,000 dollars, per violation."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-09
+    recheck_days: 30
+    sources:
+      - url: https://www.rudaw.net/english/categories/iraq/1080529
+        publisher: Rudaw
+        date: 2026-12-09
+      - url: https://www.dawn.com/news/2050111/iraq-bans-smash-hit-grand-theft-auto-vi-over-harmful-content
+        publisher: Dawn
+        date: 2026-12-09
+      - url: https://gulfnews.com/world/americas/iraq-bans-grand-theft-auto-vi-over-harmful-content-1.500777174
+        publisher: Gulf News (citing Reuters)
+      - url: https://www.jpost.com/business-and-innovation/article-917622
+        publisher: The Jerusalem Post
+      - url: https://www.intellinews.com/iraq-bans-gta-vi-less-than-a-month-after-global-launch/
+        publisher: IntelliNews
