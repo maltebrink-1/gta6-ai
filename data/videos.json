@@ -3043,6 +3043,167 @@
       "theme": "neon_night",
       "title": "3 Things in GTA 6's Box, and the One Thing That Isn't",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-06-gta6-is-in-frances-national-library": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-09T11:43:03+00:00",
+      "duration": 35.9,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_bnf_archive"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-06-gta6-is-in-frances-national-library",
+      "platforms": {
+        "youtube": {
+          "id": "tUdGJZ4D7gc",
+          "privacy": "public",
+          "published_at": "2026-12-09T11:49:38+00:00",
+          "url": "https://youtube.com/shorts/tUdGJZ4D7gc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 100.7,
+      "rendered_at": "2026-12-09T11:43:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 73,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-is-in-frances-national-library-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-is-in-frances-national-library.mp4"
+      },
+      "script": "content/scripts/2026-12-06-gta6-is-in-frances-national-library.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6 Just Got Archived in France's National Library",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-06-gta6-music-big-week": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-09T11:44:49+00:00",
+      "duration": 37.35,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_music_performance",
+        "gta6_album_billboard_no1",
+        "gta6_game_awards_2026",
+        "gta6_justice_score"
+      ],
+      "format": "list",
+      "id": "2026-12-06-gta6-music-big-week",
+      "platforms": {
+        "youtube": {
+          "id": "uMn-W7guDPQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-09T11:49:41+00:00",
+          "scheduled_for": "2026-12-09T12:19:38Z",
+          "url": "https://youtube.com/shorts/uMn-W7guDPQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 99.2,
+      "rendered_at": "2026-12-09T11:44:49+00:00",
+      "review": {
+        "decision": null,
+        "issue": 74,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-music-big-week-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-gta6-music-big-week.mp4"
+      },
+      "script": "content/scripts/2026-12-06-gta6-music-big-week.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Music Is About to Have a Huge Week",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-06-take-two-hinted-gta6-pc": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-09T11:47:15+00:00",
+      "duration": 40.8,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_dmca_commercial_release",
+        "gta6_no_pc_date",
+        "gta5_pc_gap"
+      ],
+      "format": "news",
+      "id": "2026-12-06-take-two-hinted-gta6-pc",
+      "platforms": {
+        "youtube": {
+          "id": "zKEnpQroTY0",
+          "privacy": "scheduled",
+          "published_at": "2026-12-09T11:49:43+00:00",
+          "scheduled_for": "2026-12-09T12:49:38Z",
+          "url": "https://youtube.com/shorts/zKEnpQroTY0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 138.3,
+      "rendered_at": "2026-12-09T11:47:15+00:00",
+      "review": {
+        "decision": null,
+        "issue": 75,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-take-two-hinted-gta6-pc-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-06-take-two-hinted-gta6-pc.mp4"
+      },
+      "script": "content/scripts/2026-12-06-take-two-hinted-gta6-pc.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Did Take-Two Just Hint at GTA 6 on PC?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-07-1998-game-beat-gta6-metacritic": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-09T11:49:32+00:00",
+      "duration": 37.8,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_metacritic_ocarina_retakes_top",
+        "gta6_metacritic_99"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-07-1998-game-beat-gta6-metacritic",
+      "platforms": {
+        "youtube": {
+          "id": "BaZi-5G-XeQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-09T11:49:46+00:00",
+          "scheduled_for": "2026-12-09T13:19:38Z",
+          "url": "https://youtube.com/shorts/BaZi-5G-XeQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 128.4,
+      "rendered_at": "2026-12-09T11:49:32+00:00",
+      "review": {
+        "decision": null,
+        "issue": 76,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-1998-game-beat-gta6-metacritic-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-1998-game-beat-gta6-metacritic.mp4"
+      },
+      "script": "content/scripts/2026-12-07-1998-game-beat-gta6-metacritic.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "A 1998 Game Just Took Back Metacritic's Top Spot From GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
