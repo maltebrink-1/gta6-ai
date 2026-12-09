@@ -184,16 +184,23 @@
   {
    "name": "release",
    "videos": 22,
-   "median_views_per_day": 7.2,
-   "vs_channel": 0.86,
+   "median_views_per_day": 7.6,
+   "vs_channel": 0.9,
    "engagement": 0.0105
   },
   {
    "name": "tech",
    "videos": 6,
-   "median_views_per_day": 6.8,
-   "vs_channel": 0.8,
+   "median_views_per_day": 7.2,
+   "vs_channel": 0.85,
    "engagement": 0.0155
+  },
+  {
+   "name": "culture",
+   "videos": 6,
+   "median_views_per_day": 6.8,
+   "vs_channel": 0.81,
+   "engagement": 0.0
   },
   {
    "name": "world",
@@ -201,13 +208,6 @@
    "median_views_per_day": 6.6,
    "vs_channel": 0.78,
    "engagement": 0.0083
-  },
-  {
-   "name": "culture",
-   "videos": 6,
-   "median_views_per_day": 6.5,
-   "vs_channel": 0.77,
-   "engagement": 0.0
   },
   {
    "name": "updates",
@@ -256,8 +256,8 @@
   {
    "name": "explainer",
    "videos": 10,
-   "median_views_per_day": 7.0,
-   "vs_channel": 0.83,
+   "median_views_per_day": 7.2,
+   "vs_channel": 0.85,
    "engagement": 0.0073
   },
   {
@@ -286,8 +286,8 @@
   {
    "name": "sunset_drive",
    "videos": 20,
-   "median_views_per_day": 9.8,
-   "vs_channel": 1.17,
+   "median_views_per_day": 10.1,
+   "vs_channel": 1.21,
    "engagement": 0.0152
   },
   {
