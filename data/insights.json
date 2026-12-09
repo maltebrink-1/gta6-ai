@@ -116,20 +116,19 @@
    ]
   },
   {
-   "id": "2026-12-06-take-two-hinted-gta6-pc",
-   "title": "Did Take-Two Just Hint at GTA 6 on PC?",
-   "views": 0,
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 0.1,
    "engagement": 0.0,
-   "format": "news",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
+   "format": "qna",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
    "topics": [
     "history",
-    "release",
-    "tech"
+    "sales"
    ]
   }
  ],
@@ -263,18 +262,18 @@
    "engagement": 0.0073
   },
   {
+   "name": "news",
+   "videos": 6,
+   "median_views_per_day": 2.4,
+   "vs_channel": 0.3,
+   "engagement": 0.0109
+  },
+  {
    "name": "qna",
    "videos": 9,
    "median_views_per_day": 2.2,
    "vs_channel": 0.27,
    "engagement": 0.0138
-  },
-  {
-   "name": "news",
-   "videos": 6,
-   "median_views_per_day": 1.5,
-   "vs_channel": 0.18,
-   "engagement": 0.0109
   }
  ],
  "themes": [
