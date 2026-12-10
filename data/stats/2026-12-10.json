@@ -1,12 +1,12 @@
 {
  "date": "2026-12-10",
- "collected_at": "2026-12-10T19:24:42+00:00",
+ "collected_at": "2026-12-10T21:16:15+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 16615,
+   "views": 16624,
    "videos": 80
   },
   "videos": {
@@ -425,7 +425,7 @@
     "title": "GTA 6 Might Turn Carly Rae Jepsen Into a Gamer"
    },
    "pJWEYtJupQ0": {
-    "views": 18,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "title": "Fans Heard Stephen Root in GTA 6 Before He Said a Word"
@@ -485,7 +485,7 @@
     "title": "The Walking Dead's Beth Is Secretly in GTA 6"
    },
    "7jZ3kU6tSLs": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "title": "Rockstar Says GTA 6's Quietest Missions Were the Hardest to Make"
@@ -528,6 +528,14 @@
     "day": "2026-12-07",
     "views": 105,
     "likes": 0,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-08",
+    "views": 84,
+    "likes": 1,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
