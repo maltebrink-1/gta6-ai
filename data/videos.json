@@ -3204,6 +3204,165 @@
       "theme": "sunset_drive",
       "title": "A 1998 Game Just Took Back Metacritic's Top Spot From GTA 6",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-07-gta6-album-number-one-again": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-10T11:43:41+00:00",
+      "duration": 33.13,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_week2",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "list",
+      "id": "2026-12-07-gta6-album-number-one-again",
+      "platforms": {
+        "youtube": {
+          "id": "x4nx5Tzx9VU",
+          "privacy": "public",
+          "published_at": "2026-12-10T11:49:54+00:00",
+          "url": "https://youtube.com/shorts/x4nx5Tzx9VU"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 101.5,
+      "rendered_at": "2026-12-10T11:43:41+00:00",
+      "review": {
+        "decision": null,
+        "issue": 77,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-gta6-album-number-one-again-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-gta6-album-number-one-again.mp4"
+      },
+      "script": "content/scripts/2026-12-07-gta6-album-number-one-again.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6's Album Just Went No. 1 Again",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-07-most-players-stuck-chapter-4": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-10T11:45:57+00:00",
+      "duration": 35.38,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_chapter4_trophy_data",
+        "gta6_release_date"
+      ],
+      "format": "news",
+      "id": "2026-12-07-most-players-stuck-chapter-4",
+      "platforms": {
+        "youtube": {
+          "id": "vtNoFtRJUU4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-10T11:49:56+00:00",
+          "scheduled_for": "2026-12-10T12:19:54Z",
+          "url": "https://youtube.com/shorts/vtNoFtRJUU4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 129.0,
+      "rendered_at": "2026-12-10T11:45:57+00:00",
+      "review": {
+        "decision": null,
+        "issue": 78,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-most-players-stuck-chapter-4-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-most-players-stuck-chapter-4.mp4"
+      },
+      "script": "content/scripts/2026-12-07-most-players-stuck-chapter-4.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Almost 90% of Tracked GTA 6 Players Haven't Beaten Chapter 4",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-07-walking-dead-star-in-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-10T11:47:48+00:00",
+      "duration": 36.13,
+      "engine": "kokoro",
+      "fact_ids": [
+        "emily_kinney_gta6_role",
+        "stephen_root_brian_heder"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-07-walking-dead-star-in-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "6AINHC29S68",
+          "privacy": "scheduled",
+          "published_at": "2026-12-10T11:49:59+00:00",
+          "scheduled_for": "2026-12-10T12:49:54Z",
+          "url": "https://youtube.com/shorts/6AINHC29S68"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 103.1,
+      "rendered_at": "2026-12-10T11:47:48+00:00",
+      "review": {
+        "decision": null,
+        "issue": 79,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-walking-dead-star-in-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-07-walking-dead-star-in-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-07-walking-dead-star-in-gta6.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "The Walking Dead's Beth Is Secretly in GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-08-gta6-quiet-missions-hardest": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-10T11:49:48+00:00",
+      "duration": 40.36,
+      "engine": "kokoro",
+      "fact_ids": [
+        "nelson_quiet_missions",
+        "gta6_devs_doubted_launch"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-08-gta6-quiet-missions-hardest",
+      "platforms": {
+        "youtube": {
+          "id": "7jZ3kU6tSLs",
+          "privacy": "scheduled",
+          "published_at": "2026-12-10T11:50:02+00:00",
+          "scheduled_for": "2026-12-10T13:19:54Z",
+          "url": "https://youtube.com/shorts/7jZ3kU6tSLs"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 112.6,
+      "rendered_at": "2026-12-10T11:49:48+00:00",
+      "review": {
+        "decision": null,
+        "issue": 80,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-quiet-missions-hardest-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-quiet-missions-hardest.mp4"
+      },
+      "script": "content/scripts/2026-12-08-gta6-quiet-missions-hardest.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Rockstar Says GTA 6's Quietest Missions Were the Hardest to Make",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
