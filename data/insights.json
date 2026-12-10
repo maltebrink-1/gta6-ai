@@ -7,11 +7,11 @@
   {
    "id": "2026-12-07-gta6-album-number-one-again",
    "title": "GTA 6's Album Just Went No. 1 Again",
-   "views": 154,
+   "views": 190,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 154.0,
-   "engagement": 0.013,
+   "views_per_day": 190.0,
+   "engagement": 0.0105,
    "format": "list",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -139,18 +139,18 @@
    "engagement": 0.0018
   },
   {
+   "name": "reviews",
+   "videos": 9,
+   "median_views_per_day": 11.3,
+   "vs_channel": 1.49,
+   "engagement": 0.0201
+  },
+  {
    "name": "music",
    "videos": 13,
    "median_views_per_day": 10.7,
    "vs_channel": 1.41,
    "engagement": 0.0041
-  },
-  {
-   "name": "reviews",
-   "videos": 9,
-   "median_views_per_day": 10.0,
-   "vs_channel": 1.32,
-   "engagement": 0.0201
   },
   {
    "name": "history",
@@ -225,18 +225,18 @@
  ],
  "formats": [
   {
+   "name": "spotlight",
+   "videos": 19,
+   "median_views_per_day": 10.0,
+   "vs_channel": 1.32,
+   "engagement": 0.0036
+  },
+  {
    "name": "timeline",
    "videos": 6,
    "median_views_per_day": 9.8,
    "vs_channel": 1.28,
    "engagement": 0.005
-  },
-  {
-   "name": "spotlight",
-   "videos": 19,
-   "median_views_per_day": 9.5,
-   "vs_channel": 1.25,
-   "engagement": 0.0036
   },
   {
    "name": "versus",
@@ -250,7 +250,7 @@
    "videos": 19,
    "median_views_per_day": 8.7,
    "vs_channel": 1.14,
-   "engagement": 0.013
+   "engagement": 0.0105
   },
   {
    "name": "explainer",
@@ -292,9 +292,9 @@
   {
    "name": "neon_night",
    "videos": 19,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.05,
-   "engagement": 0.013
+   "median_views_per_day": 8.7,
+   "vs_channel": 1.14,
+   "engagement": 0.0105
   },
   {
    "name": "ocean_breeze",
@@ -334,5 +334,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats timeline, spotlight for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, reviews and formats spotlight, timeline for 3 of 4 scripts; use the 4th for something new."
 }
