@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-04        # re-verified 2026-12-04: still no official PC date; coverage of the Leonida takedown (Decrypt, TweakTown, HotHardware) says Rockstar has not announced one
+    as_of: 2026-12-10        # re-verified 2026-12-10: still no official PC date (PC Gamer PC-date tracker, IBTimes UK); only outlet projections (late 2027/2028), nothing from Rockstar
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -81,6 +81,8 @@ facts:
         date: 2026-12-01
       - url: https://tech.yahoo.com/gaming/breaking-news/article/gta-6-is-out-now-and-officially-ready-to-play-everything-you-need-to-know-about-the-rockstar-game-launch-including-reviews-pricing-story-mode-and-more-050048410.html
         publisher: Yahoo Tech
+      - url: https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680
+        publisher: IBTimes UK
 
   - id: gta6_price_standard
     claim: "In the US, the GTA VI Standard Edition costs $79.99."
@@ -685,8 +687,8 @@ facts:
       - "Winners are revealed on December 10th."
     status: confirmed
     category: awards
-    as_of: 2026-11-22
-    recheck_days: 18         # winners announced 2026-12-10 — update after the show
+    as_of: 2026-12-10        # re-verified 2026-12-10 (Gematsu, VGC, Dot Esports): still 8 nominations, show Dec 10 at 7:30 pm ET (01:30 Dec 11 Danish time); no winners yet
+    recheck_days: 1          # winners announced tonight — MUST be updated with results on 2026-12-11
     sources:
       - url: https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/
         publisher: Video Games Chronicle
@@ -1817,15 +1819,23 @@ facts:
         publisher: Finimize
 
   - id: gta6_dec8_patch
-    claim: "A GTA VI update released on December 8, 2026 on PS5 and Xbox Series X|S mainly fixes mission bugs, including issues that could stop players completing the missions Fully Catered, Power Play and The Cartel Heist, plus autosave, graphics and Wanted level issues."
+    claim: "A GTA VI update released on December 8, 2026 on PS5 and Xbox Series X|S mainly fixes mission bugs, including issues that could stop players completing the missions Fully Catered, Power Play and The Cartel Heist, plus autosave, graphics and Wanted level issues. It is the third post-launch update, after the November 23 and November 30 patches."
     say:
       - "GTA 6 got a new update on December 8th."
+      - "It's GTA 6's third patch since launch."
       - "It fixes bugs that could block missions like Fully Catered, Power Play and The Cartel Heist."
     status: confirmed
     category: updates
-    as_of: 2026-12-08
+    as_of: 2026-12-10        # re-verified 2026-12-10; patch-note details beyond this (per-mission bugs, download sizes, version labels) differ between outlets — do not add them
     recheck_days: 30
     sources:
+      - url: https://digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs
+        publisher: Digital Trends ("third GTA 6 update")
+      - url: https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model
+        publisher: Game Informer
+        date: 2026-12-08
+      - url: https://www.tweaktown.com/news/115164/new-gta-6-update-fixes-3-more-broken-missions-graphical-defects-and-displayed-languages/index.html
+        publisher: TweakTown
       - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/
         publisher: GamesRadar+
       - url: https://gamerant.com/gta-6-update-patch-notes-december-8-2026/
@@ -1910,3 +1920,84 @@ facts:
         publisher: The Jerusalem Post
       - url: https://www.intellinews.com/iraq-bans-gta-vi-less-than-a-month-after-global-launch/
         publisher: IntelliNews
+
+  # ── Added 2026-12-10 ──────────────────────────────────────────────────────
+  - id: tga_2026_goty_rivals
+    claim: "At The Game Awards 2026, GTA VI's eight nominations lead the field; Control Resonant and Resident Evil Requiem follow with six nominations each. Game of the Year nominees alongside GTA VI include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem. The ceremony is held on December 10, 2026 at the Peacock Theater in Los Angeles."
+    say:
+      - "Control Resonant and Resident Evil Requiem are next, with six nominations each."
+      - "Its Game of the Year rivals include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-10       # one outlet lists Resident Evil Requiem with 7 — majority (Gematsu, VGC, GamesBeat) say 6; GOTY list size differs by outlet (5 vs 6), so never state how many GOTY nominees there are
+    recheck_days: 1          # winners announced 2026-12-10 — update after the show
+    sources:
+      - url: https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced
+        publisher: Gematsu
+      - url: https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/
+        publisher: Video Games Chronicle
+      - url: https://gamesbeat.com/the-game-awards-lists-all-of-its-2026-nominees-yes-gta-vi-made-the-cut/
+        publisher: GamesBeat
+      - url: https://dotesports.com/general/news/tga-game-awards-2026-nominees-categories-goty-game-awards
+        publisher: Dot Esports
+
+  - id: gta6_online_kotaku_report
+    claim: "On December 9, 2026, Kotaku reported, citing several unnamed sources, that GTA VI's online mode is still in development and unlikely to launch before summer 2027, with some sources suggesting it could come later. Kotaku said the internal plan had been to release it roughly six months after the base game, possibly as a beta like Red Dead Online. Rockstar has not announced an online mode or a release window and did not comment on the report."
+    say:
+      - "According to Kotaku, GTA 6's online mode is still in development."
+      - "Kotaku's sources say summer 2027 is the earliest likely window, and it could slip further."
+      - "Rockstar hasn't announced an online mode or a date."
+    status: reported
+    attribution: Kotaku
+    category: release
+    as_of: 2026-12-10
+    recheck_days: 14
+    sources:
+      - url: https://tech.yahoo.com/gaming/articles/gta-6-online-still-development-233902712.html
+        publisher: Kotaku (via Yahoo Tech)
+        date: 2026-12-09
+      - url: https://www.archyde.com/kotaku-reports-gta-6-online-mode-unlikely-before-summer-2027/
+        publisher: Archyde (relaying Kotaku)
+      - url: https://www.talkesport.com/gta-6/gta-6-online-release-summer-2027-report/
+        publisher: TalkEsport (relaying Kotaku)
+
+  - id: rockstar_online_launch_history
+    claim: "GTA V launched on September 17, 2013 and GTA Online followed about two weeks later, on October 1, 2013. Red Dead Redemption 2 launched on October 26, 2018, and Red Dead Online's public beta began on November 27, 2018, about a month later."
+    say:
+      - "GTA Online arrived on October 1st, 2013, about two weeks after GTA 5."
+      - "Red Dead Online's beta started on November 27th, 2018, about a month after Red Dead 2."
+    status: confirmed
+    category: history
+    as_of: 2026-12-10
+    recheck_days: 365
+    sources:
+      - url: https://gamespot.com/articles/when-does-red-dead-online-launch-take-two-exec-nar/1100-6463108/
+        publisher: GameSpot
+      - url: https://shacknews.com/article/107378/red-dead-online-announced-by-rockstar-games-will-launch-as-public-beta-in-november
+        publisher: Shacknews
+      - url: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online
+        publisher: Wikipedia (GTA Online release dates)
+
+  - id: gta6_serris_retirement_home
+    claim: "Residents of a Domitys senior residence in Serris, east of Paris, have been playing GTA VI since an organised gaming session on November 20, 2026, the day after launch. Coverage describes players aged 75 to 86. Activities coordinator Karine Gomes said the game encourages interaction between residents and helps with dexterity. Jacqueline Bogais, 82, told Reuters the game helps her forget painful moments after losing her husband. Reuters and The Washington Post (December 9, 2026) covered the story; it was first reported locally by ICI Paris Île-de-France and Le Parisien."
+    say:
+      - "At a retirement home in Serris, near Paris, residents have been playing GTA 6 since the day after launch."
+      - "The players are aged 75 to 86."
+      - "Their activities coordinator says it gets residents talking and helps with dexterity."
+      - "One 82-year-old player, Jacqueline, told Reuters it helps her forget sad moments."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-10
+    recheck_days: 60
+    sources:
+      - url: https://www.washingtonpost.com/video/world/at-this-french-retirement-home-seniors-find-escape-in-gta-vi/2026/12/09/32eaf5f9-dfb9-4dbd-bf13-94ae33138704_video.html
+        publisher: The Washington Post
+        date: 2026-12-09
+      - url: https://www.news24.com.au/lifestyle/trending/forget-moments-of-sadness-grandmother-82-fighting-loneliness-with-gta-6-as-french-retirement-home-hosts-video-gaming-sessions/news-story/14ed26be61ae5a41f049557c413be14b
+        publisher: news24 (citing Reuters)
+      - url: https://www.dexerto.com/gta/retirement-home-residents-as-old-as-86-have-been-loving-gta-6-3430310/
+        publisher: Dexerto
+      - url: https://www.levelup.com/en/news/gta-6-senior-citizens-trade-board-games-for-virtual-crime-thanks-to-rockstar-games-video-game/
+        publisher: LevelUp
+      - url: https://www.dualshockers.com/gta-6-has-taken-over-a-retirement-home-and-grandmas-love-jason/
+        publisher: DualShockers

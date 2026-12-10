@@ -1,0 +1,43 @@
+id: 2026-12-10-gta-online-came-fast-gta6-could-take-months
+status: ready
+created: '2026-12-10'
+author: claude
+format: timeline
+title: "GTA Online Came in Two Weeks. GTA 6's Could Take Months"
+hook_text: WHERE'S GTA 6 ONLINE?
+theme: sunset_drive
+lines:
+- text: GTA 5's online mode took two weeks. GTA 6's could take months, Kotaku says.
+  kind: hook
+  facts: [rockstar_online_launch_history, gta6_online_kotaku_report]
+- text: September 17th, 2013. GTA 5 launches.
+  kind: claim
+  facts: [rockstar_online_launch_history]
+  card: {type: date, big: SEP 17 2013, small: GTA 5 LAUNCHES}
+- text: October 1st, 2013. GTA Online arrives, about two weeks later.
+  kind: claim
+  facts: [rockstar_online_launch_history]
+  card: {type: date, big: OCT 1 2013, small: GTA ONLINE ARRIVES}
+- text: Red Dead Redemption 2 lands October 26th, 2018. Red Dead Online's beta follows November 27th.
+  kind: claim
+  facts: [rockstar_online_launch_history]
+- text: November 19th, 2026. GTA 6 launches.
+  kind: claim
+  facts: [gta6_release_date]
+  card: {type: date, big: NOV 19 2026, small: GTA 6 LAUNCHES}
+- text: According to Kotaku, its online mode is still in development.
+  kind: claim
+  facts: [gta6_online_kotaku_report]
+- text: Kotaku reports summer 2027 is the earliest likely window, and it could slip later, maybe as a beta.
+  kind: claim
+  facts: [gta6_online_kotaku_report]
+  card: {type: text, big: 'SUMMER 2027?', small: PER KOTAKU · NOT ANNOUNCED}
+- text: Rockstar hasn't announced an online mode or a date, and didn't comment on Kotaku's report.
+  kind: claim
+  facts: [gta6_online_kotaku_report]
+- text: Two weeks then. Maybe months now.
+  kind: opinion
+- text: Would you wait longer for a smoother launch? Tell me below and follow for more.
+  kind: cta
+description: "GTA Online launched October 1, 2013, two weeks after GTA V, and Red Dead Online's beta came about a month after Red Dead Redemption 2. Kotaku reported on December 9, 2026, citing unnamed sources, that GTA VI's online mode is still in development and unlikely before summer 2027. Rockstar has not announced an online mode or a date."
+tags: [GTA 6, GTA 6 Online, GTA Online, Red Dead Online, Rockstar Games, GTA VI, GTA history, Kotaku]

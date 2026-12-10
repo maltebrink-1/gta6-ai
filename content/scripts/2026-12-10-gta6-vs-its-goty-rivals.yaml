@@ -1,0 +1,39 @@
+id: 2026-12-10-gta6-vs-its-goty-rivals
+status: ready
+created: '2026-12-10'
+author: claude
+format: versus
+title: "GTA 6 vs Its Game of the Year Rivals"
+hook_text: GTA 6 VS THE FIELD
+theme: wanted_level
+lines:
+- text: Eight nominations. Now GTA 6 actually has to win something.
+  kind: hook
+  facts: [gta6_game_awards_2026]
+- text: GTA 6 got eight nominations at The Game Awards, more than any other game.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+  card: {type: stat, big: EIGHT, small: NOMINATIONS · MOST OF ANY GAME}
+- text: Control Resonant and Resident Evil Requiem are right behind, with six nominations each.
+  kind: claim
+  facts: [tga_2026_goty_rivals]
+  card: {type: text, big: SIX EACH, small: CONTROL RESONANT · RE REQUIEM}
+- text: Its Game of the Year rivals include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem.
+  kind: claim
+  facts: [tga_2026_goty_rivals]
+- text: It's also up for Best Narrative, Art Direction, and Score and Music.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: And Manni L. Perez, who plays Lucia, is nominated for Best Performance.
+  kind: claim
+  facts: [gta6_game_awards_2026, gta6_lead_actors]
+- text: The show is December 10th in Los Angeles, with a live set of GTA 6's music.
+  kind: claim
+  facts: [tga_2026_goty_rivals, tga_2026_gta6_music_performance]
+  card: {type: date, big: DEC 10, small: PEACOCK THEATER · LOS ANGELES}
+- text: Most nominations is a strong start. Now it needs the wins.
+  kind: opinion
+- text: How many does GTA 6 take home? Drop your guess below and follow for the results.
+  kind: cta
+description: "GTA VI leads The Game Awards 2026 with eight nominations; Control Resonant and Resident Evil Requiem follow with six each. Its Game of the Year rivals include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem. The show is December 10 at the Peacock Theater in Los Angeles (Gematsu, VGC, GamesBeat, Dot Esports)."
+tags: [GTA 6, The Game Awards 2026, Game of the Year, GTA 6 GOTY, Control Resonant, Resident Evil Requiem, GTA VI, Rockstar Games]

@@ -1,0 +1,42 @@
+id: 2026-12-10-gta6-three-patches-so-far
+status: ready
+created: '2026-12-10'
+author: claude
+format: timeline
+title: "GTA 6's Three Patches So Far, and What Each One Fixed"
+hook_text: EVERY GTA 6 PATCH
+theme: neon_night
+lines:
+- text: GTA 6 already has three patches. Here's what each one fixed.
+  kind: hook
+  facts: [gta6_dec8_patch]
+- text: Patch one landed on November 23rd.
+  kind: claim
+  facts: [gta6_first_patch]
+  card: {type: date, big: NOV 23, small: PATCH ONE}
+- text: It fixed crashes, weather that stopped changing, broken autosaves, and a Wanted Level you couldn't lose.
+  kind: claim
+  facts: [gta6_first_patch]
+- text: Patch two followed on November 30th.
+  kind: claim
+  facts: [gta6_second_patch]
+  card: {type: date, big: NOV 30, small: PATCH TWO}
+- text: It fixed story missions that blocked progress, more crashes, and stuck weather.
+  kind: claim
+  facts: [gta6_second_patch]
+- text: It also fixed the Xbox frame rate after resuming, which outlets say ends a trick that ran the game above 30 fps.
+  kind: claim
+  facts: [gta6_second_patch]
+- text: Patch three arrived on December 8th.
+  kind: claim
+  facts: [gta6_dec8_patch]
+  card: {type: date, big: DEC 8, small: PATCH THREE}
+- text: It targets missions you couldn't finish, like Fully Catered, Power Play and The Cartel Heist, plus autosave and graphics fixes.
+  kind: claim
+  facts: [gta6_dec8_patch]
+- text: Three patches in about two weeks. That's a busy launch.
+  kind: opinion
+- text: Did a bug ever block your game? Tell me which one below and follow for more.
+  kind: cta
+description: "GTA VI's post-launch updates so far: November 23 (crashes, stuck weather, autosave, Wanted Level), November 30 (story blockers, crashes, Xbox frame rate after resume) and December 8 (missions Fully Catered, Power Play and The Cartel Heist, plus autosave and graphics fixes)."
+tags: [GTA 6, GTA 6 update, GTA 6 patch notes, GTA 6 bugs, GTA 6 December update, GTA VI, Rockstar Games, GTA 6 fixes]

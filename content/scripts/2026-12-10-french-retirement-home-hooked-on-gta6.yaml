@@ -1,0 +1,38 @@
+id: 2026-12-10-french-retirement-home-hooked-on-gta6
+status: ready
+created: '2026-12-10'
+author: claude
+format: spotlight
+title: "A French Retirement Home Is Hooked on GTA 6"
+hook_text: GTA 6'S OLDEST FANS?
+theme: neon_night
+lines:
+- text: Some of GTA 6's newest fans are up to 86 years old.
+  kind: hook
+  facts: [gta6_serris_retirement_home]
+- text: At a retirement home in Serris, east of Paris, residents have been playing GTA 6 since the day after launch.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+- text: It started with an organised gaming session on November 20th.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+  card: {type: date, big: NOV 20, small: FIRST SESSION}
+- text: The players are aged 75 to 86.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+  card: {type: stat, big: 75-86, small: AGES OF THE PLAYERS}
+- text: Their activities coordinator, Karine Gomes, says the game gets residents talking and helps with dexterity.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+- text: And an 82-year-old player, Jacqueline, told Reuters the game helps her forget painful moments after losing her husband.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+- text: Reuters and The Washington Post have both covered the story.
+  kind: claim
+  facts: [gta6_serris_retirement_home]
+- text: Proof that Vice City isn't only for teenagers.
+  kind: opinion
+- text: Would your grandparents play GTA 6? Tell me below and follow for more.
+  kind: cta
+description: "Residents of a Domitys senior residence in Serris, east of Paris, aged 75 to 86, have been playing GTA VI since November 20, 2026. Their activities coordinator says it encourages interaction and dexterity, and an 82-year-old resident told Reuters it helps her forget painful moments (Reuters, The Washington Post, Dexerto, LevelUp)."
+tags: [GTA 6, GTA 6 retirement home, GTA 6 France, Serris, GTA VI, Rockstar Games, gaming seniors, GTA 6 fans]
