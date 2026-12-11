@@ -183,15 +183,15 @@
   {
    "name": "tech",
    "videos": 7,
-   "median_views_per_day": 5.2,
-   "vs_channel": 0.85,
+   "median_views_per_day": 5.4,
+   "vs_channel": 0.89,
    "engagement": 0.0092
   },
   {
    "name": "release",
    "videos": 24,
-   "median_views_per_day": 4.8,
-   "vs_channel": 0.78,
+   "median_views_per_day": 4.9,
+   "vs_channel": 0.81,
    "engagement": 0.0098
   },
   {
@@ -256,7 +256,7 @@
    "name": "explainer",
    "videos": 10,
    "median_views_per_day": 5.2,
-   "vs_channel": 0.85,
+   "vs_channel": 0.86,
    "engagement": 0.0073
   },
   {
