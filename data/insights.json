@@ -7,11 +7,11 @@
   {
    "id": "2026-12-07-gta6-album-number-one-again",
    "title": "GTA 6's Album Just Went No. 1 Again",
-   "views": 192,
+   "views": 198,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 128.0,
-   "engagement": 0.0104,
+   "views_per_day": 132.0,
+   "engagement": 0.0101,
    "format": "list",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -232,6 +232,13 @@
    "engagement": 0.005
   },
   {
+   "name": "spotlight",
+   "videos": 19,
+   "median_views_per_day": 8.3,
+   "vs_channel": 1.36,
+   "engagement": 0.0036
+  },
+  {
    "name": "versus",
    "videos": 10,
    "median_views_per_day": 8.3,
@@ -239,18 +246,11 @@
    "engagement": 0.0158
   },
   {
-   "name": "spotlight",
-   "videos": 19,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.31,
-   "engagement": 0.0036
-  },
-  {
    "name": "list",
    "videos": 19,
    "median_views_per_day": 7.1,
    "vs_channel": 1.16,
-   "engagement": 0.0104
+   "engagement": 0.0101
   },
   {
    "name": "explainer",
@@ -283,17 +283,17 @@
    "engagement": 0.0036
   },
   {
+   "name": "sunset_drive",
+   "videos": 23,
+   "median_views_per_day": 7.4,
+   "vs_channel": 1.21,
+   "engagement": 0.0101
+  },
+  {
    "name": "neon_night",
    "videos": 19,
    "median_views_per_day": 7.1,
    "vs_channel": 1.16,
-   "engagement": 0.0104
-  },
-  {
-   "name": "sunset_drive",
-   "videos": 23,
-   "median_views_per_day": 6.8,
-   "vs_channel": 1.11,
    "engagement": 0.0101
   },
   {
@@ -315,8 +315,8 @@
   {
    "name": "short (<35 s)",
    "videos": 18,
-   "median_views_per_day": 17.8,
-   "vs_channel": 2.92,
+   "median_views_per_day": 17.9,
+   "vs_channel": 2.93,
    "engagement": 0.0062
   },
   {
@@ -334,5 +334,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, reviews and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, reviews and formats timeline, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
