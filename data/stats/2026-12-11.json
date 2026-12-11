@@ -1,12 +1,12 @@
 {
  "date": "2026-12-11",
- "collected_at": "2026-12-11T19:20:31+00:00",
+ "collected_at": "2026-12-11T21:09:01+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 16910,
+   "views": 16952,
    "videos": 84
   },
   "videos": {
@@ -473,7 +473,7 @@
     "title": "GTA 6's Album Just Went No. 1 Again"
    },
    "vtNoFtRJUU4": {
-    "views": 43,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "title": "Almost 90% of Tracked GTA 6 Players Haven't Beaten Chapter 4"
@@ -491,13 +491,13 @@
     "title": "Rockstar Says GTA 6's Quietest Missions Were the Hardest to Make"
    },
    "Fbj3GNtO3Uo": {
-    "views": 64,
+    "views": 65,
     "likes": 2,
     "comments": 0,
     "title": "4 Ways GTA 6 Already Rewrote GTA History"
    },
    "4flBLy3Nipo": {
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Just Showed Up in a Major UK Bank's Spending Data"
@@ -509,7 +509,7 @@
     "title": "One GTA 6 Actor Recorded About 15,000 Lines for One Character"
    },
    "xp4KoCAbyvE": {
-    "views": 18,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Just Topped BAFTA's 2027 Longlist With 12 Spots"
@@ -552,6 +552,14 @@
     "day": "2026-12-08",
     "views": 84,
     "likes": 1,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-09",
+    "views": 36,
+    "likes": 0,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
