@@ -3363,6 +3363,169 @@
       "theme": "neon_night",
       "title": "Rockstar Says GTA 6's Quietest Missions Were the Hardest to Make",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-08-gta6-rewrote-gta-history": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-11T11:33:35+00:00",
+      "duration": 40.51,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_release_date",
+        "gta6_beats_gta4",
+        "lucia_first_female_lead",
+        "gta6_album_billboard_no1",
+        "gta6_bnf_archive",
+        "gta6_game_awards_2026"
+      ],
+      "format": "list",
+      "id": "2026-12-08-gta6-rewrote-gta-history",
+      "platforms": {
+        "youtube": {
+          "id": "Fbj3GNtO3Uo",
+          "privacy": "public",
+          "published_at": "2026-12-11T11:37:09+00:00",
+          "url": "https://youtube.com/shorts/Fbj3GNtO3Uo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 76.0,
+      "rendered_at": "2026-12-11T11:33:35+00:00",
+      "review": {
+        "decision": null,
+        "issue": 81,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-rewrote-gta-history-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-rewrote-gta-history.mp4"
+      },
+      "script": "content/scripts/2026-12-08-gta6-rewrote-gta-history.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "4 Ways GTA 6 Already Rewrote GTA History",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-08-gta6-showed-up-in-uk-bank-data": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-11T11:34:45+00:00",
+      "duration": 36.27,
+      "engine": "kokoro",
+      "fact_ids": [
+        "barclays_uk_digital_spending",
+        "gta6_release_date"
+      ],
+      "format": "explainer",
+      "id": "2026-12-08-gta6-showed-up-in-uk-bank-data",
+      "platforms": {
+        "youtube": {
+          "id": "4flBLy3Nipo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-11T11:37:12+00:00",
+          "scheduled_for": "2026-12-11T12:07:09Z",
+          "url": "https://youtube.com/shorts/4flBLy3Nipo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 62.9,
+      "rendered_at": "2026-12-11T11:34:45+00:00",
+      "review": {
+        "decision": null,
+        "issue": 82,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-showed-up-in-uk-bank-data-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-gta6-showed-up-in-uk-bank-data.mp4"
+      },
+      "script": "content/scripts/2026-12-08-gta6-showed-up-in-uk-bank-data.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "GTA 6 Just Showed Up in a Major UK Bank's Spending Data",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-08-stephen-root-15000-lines": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-11T11:36:01+00:00",
+      "duration": 37.52,
+      "engine": "kokoro",
+      "fact_ids": [
+        "root_15000_lines",
+        "stephen_root_brian_heder",
+        "jason_backstory"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-08-stephen-root-15000-lines",
+      "platforms": {
+        "youtube": {
+          "id": "lsFWAX1BrDQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-11T11:37:15+00:00",
+          "scheduled_for": "2026-12-11T12:37:09Z",
+          "url": "https://youtube.com/shorts/lsFWAX1BrDQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 69.0,
+      "rendered_at": "2026-12-11T11:36:01+00:00",
+      "review": {
+        "decision": null,
+        "issue": 83,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-stephen-root-15000-lines-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-08-stephen-root-15000-lines.mp4"
+      },
+      "script": "content/scripts/2026-12-08-stephen-root-15000-lines.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "One GTA 6 Actor Recorded About 15,000 Lines for One Character",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-09-gta6-tops-bafta-2027-longlist": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-11T11:37:03+00:00",
+      "duration": 37.6,
+      "engine": "kokoro",
+      "fact_ids": [
+        "bafta_2027_longlist"
+      ],
+      "format": "list",
+      "id": "2026-12-09-gta6-tops-bafta-2027-longlist",
+      "platforms": {
+        "youtube": {
+          "id": "xp4KoCAbyvE",
+          "privacy": "scheduled",
+          "published_at": "2026-12-11T11:37:17+00:00",
+          "scheduled_for": "2026-12-11T13:07:09Z",
+          "url": "https://youtube.com/shorts/xp4KoCAbyvE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 54.7,
+      "rendered_at": "2026-12-11T11:37:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 84,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-gta6-tops-bafta-2027-longlist-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-gta6-tops-bafta-2027-longlist.mp4"
+      },
+      "script": "content/scripts/2026-12-09-gta6-tops-bafta-2027-longlist.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 Just Topped BAFTA's 2027 Longlist With 12 Spots",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
