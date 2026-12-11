@@ -134,9 +134,9 @@
   {
    "name": "awards",
    "videos": 8,
-   "median_views_per_day": 13.8,
-   "vs_channel": 2.07,
-   "engagement": 0.0038
+   "median_views_per_day": 15.6,
+   "vs_channel": 2.34,
+   "engagement": 0.0018
   },
   {
    "name": "reviews",
@@ -250,7 +250,7 @@
    "videos": 21,
    "median_views_per_day": 7.8,
    "vs_channel": 1.17,
-   "engagement": 0.0174
+   "engagement": 0.0137
   },
   {
    "name": "explainer",
@@ -324,7 +324,7 @@
    "videos": 61,
    "median_views_per_day": 6.0,
    "vs_channel": 0.9,
-   "engagement": 0.0101
+   "engagement": 0.0096
   },
   {
    "name": "long (>45 s)",
