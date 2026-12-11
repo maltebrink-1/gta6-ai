@@ -1,0 +1,35 @@
+id: 2026-12-11-lucias-actor-won-best-performance
+status: ready
+created: '2026-12-11'
+author: claude
+format: spotlight
+title: "Lucia's Actor Just Won Best Performance"
+hook_text: LUCIA WON
+theme: sunset_drive
+lines:
+- text: The woman behind Lucia just beat everyone at The Game Awards.
+  kind: hook
+  facts: [tga_2026_gta6_wins]
+- text: Manni L. Perez won Best Performance for playing Lucia Caminos.
+  kind: claim
+  facts: [tga_2026_gta6_wins, gta6_lead_actors]
+  card: {type: text, big: BEST PERFORMANCE, small: MANNI L. PEREZ · LUCIA}
+- text: Lucia is widely reported as the first female lead of a mainline GTA since GTA 3 went 3D.
+  kind: claim
+  facts: [lucia_first_female_lead]
+- text: Perez and Dylan Rourke, who plays Jason, confirmed their roles in a joint statement on launch day.
+  kind: claim
+  facts: [gta6_lead_actors]
+- text: And it might not be her last trophy. Both actors are on BAFTA's 2027 performer longlists.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: A longlist isn't a nomination yet. That ceremony is April 14th, 2027.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: date, big: APR 14, small: BAFTA GAMES AWARDS 2027}
+- text: Lucia carried this game, so this one feels earned.
+  kind: opinion
+- text: Should Jason's actor get one next? Tell me below and follow for more.
+  kind: cta
+description: "Manni L. Perez won Best Performance at The Game Awards 2026 for playing Lucia Caminos in GTA VI. She and Dylan Rourke (Jason) are both on BAFTA's 2027 performer longlists; the BAFTA ceremony is April 14, 2027 (VGC, Variety, BAFTA coverage)."
+tags: [GTA 6, Lucia, Manni L. Perez, Best Performance, The Game Awards 2026, Dylan Rourke, GTA VI, Rockstar Games]

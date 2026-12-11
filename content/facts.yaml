@@ -440,7 +440,7 @@ facts:
     status: official
     attribution: Rockstar
     category: music
-    as_of: 2026-11-20
+    as_of: 2026-12-11        # re-verified 2026-12-11: Rockstar VI/music page still lists Dec 11 release, 30 tracks + digital bonus tracks; CD/vinyl editions
     recheck_days: 30
     sources:
       - url: https://www.gosugamers.net/entertainment/news/79441-rockstar-announces-grand-theft-auto-vi-original-score-by-justice-launching-in-december
@@ -681,14 +681,14 @@ facts:
         publisher: Sportskeeda
 
   - id: gta6_game_awards_2026
-    claim: "GTA VI received eight nominations at The Game Awards 2026, the most of any game, including Game of the Year, Best Narrative, Best Art Direction, Best Score and Music, and Best Performance for Manni L. Perez. Nominees were announced on November 17, 2026, and winners will be revealed at the live show on December 10, 2026."
+    claim: "GTA VI received eight nominations at The Game Awards 2026, the most of any game, including Game of the Year, Best Narrative, Best Art Direction, Best Score and Music, and Best Performance for Manni L. Perez. Nominees were announced on November 17, 2026, and winners were revealed at the live show on December 10, 2026."
     say:
       - "GTA 6 got eight nominations at The Game Awards, more than any other game."
-      - "Winners are revealed on December 10th."
+      - "The winners were revealed at the show on December 10th."
     status: confirmed
     category: awards
-    as_of: 2026-12-10        # re-verified 2026-12-10 (Gematsu, VGC, Dot Esports): still 8 nominations, show Dec 10 at 7:30 pm ET (01:30 Dec 11 Danish time); no winners yet
-    recheck_days: 1          # winners announced tonight — MUST be updated with results on 2026-12-11
+    as_of: 2026-12-11        # re-verified 2026-12-11 after the show (VGC winners list, Variety: "eight of its nine nominations" counts the fan-voted Players' Voice as the ninth). Results are in fact tga_2026_gta6_wins
+    recheck_days: 90         # historical nomination count
     sources:
       - url: https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/
         publisher: Video Games Chronicle
@@ -1923,14 +1923,14 @@ facts:
 
   # ── Added 2026-12-10 ──────────────────────────────────────────────────────
   - id: tga_2026_goty_rivals
-    claim: "At The Game Awards 2026, GTA VI's eight nominations lead the field; Control Resonant and Resident Evil Requiem follow with six nominations each. Game of the Year nominees alongside GTA VI include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem. The ceremony is held on December 10, 2026 at the Peacock Theater in Los Angeles."
+    claim: "At The Game Awards 2026, GTA VI's eight nominations lead the field; Control Resonant and Resident Evil Requiem follow with six nominations each. Game of the Year nominees alongside GTA VI include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem. The ceremony was held on December 10, 2026 at the Peacock Theater in Los Angeles."
     say:
       - "Control Resonant and Resident Evil Requiem are next, with six nominations each."
       - "Its Game of the Year rivals include 007 First Light, Control Resonant, Phantom Blade Zero and Resident Evil Requiem."
     status: confirmed
     category: awards
-    as_of: 2026-12-10       # one outlet lists Resident Evil Requiem with 7 — majority (Gematsu, VGC, GamesBeat) say 6; GOTY list size differs by outlet (5 vs 6), so never state how many GOTY nominees there are
-    recheck_days: 1          # winners announced 2026-12-10 — update after the show
+    as_of: 2026-12-11       # re-verified 2026-12-11 (VGC winners list, GameSpot): nominee lists unchanged, show took place Dec 10. One outlet lists Resident Evil Requiem with 7 — majority (Gematsu, VGC, GamesBeat) say 6; GOTY list size differs by outlet (5 vs 6), so never state how many GOTY nominees there are
+    recheck_days: 90         # historical nominations
     sources:
       - url: https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced
         publisher: Gematsu
@@ -2001,3 +2001,69 @@ facts:
         publisher: LevelUp
       - url: https://www.dualshockers.com/gta-6-has-taken-over-a-retirement-home-and-grandmas-love-jason/
         publisher: DualShockers
+
+  # ── Added 2026-12-11 ──────────────────────────────────────────────────────
+  - id: tga_2026_gta6_wins
+    claim: "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on December 10, 2026 in Los Angeles. It won eight awards that night: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance (Manni L. Perez as Lucia), Best Action/Adventure Game and the fan-voted Players' Voice. The only category it was nominated in and lost was Best Art Direction, which went to The Legend of Zelda: Ocarina of Time for Nintendo Switch 2."
+    say:
+      - "GTA 6 just won Game of the Year at The Game Awards."
+      - "It took home eight awards in one night."
+      - "Manni L. Perez won Best Performance for playing Lucia."
+      - "The one category it lost was Best Art Direction, to The Legend of Zelda: Ocarina of Time on Switch 2."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-11        # Variety's headline says "10 wins" — that counts GTA VI's two earlier Most Anticipated Game awards (see gta6_tga_most_anticipated); its body and every other outlet say 8 on the night. PC Guide's "7" is an outlier. Never say "10 wins at this year's show".
+    recheck_days: 90
+    sources:
+      - url: https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/
+        publisher: Video Games Chronicle
+        date: 2026-12-11
+      - url: https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/
+        publisher: Variety
+        date: 2026-12-11
+      - url: https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/
+        publisher: GameSpot
+      - url: https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/
+        publisher: Deadline
+      - url: https://www.thegamer.com/every-winner-at-the-game-awards-2026/
+        publisher: TheGamer
+
+  - id: tga_single_show_record
+    claim: "The record for most wins by one game at a single Game Awards show is nine, set by Clair Obscur: Expedition 33 at The Game Awards 2025 (December 11, 2025), which Guinness World Records lists. GTA VI's eight wins in 2026 are one short of that record."
+    say:
+      - "The record is still nine, set by Clair Obscur: Expedition 33 last year."
+      - "GTA 6 finished just one award short of that record."
+    status: confirmed
+    category: records
+    as_of: 2026-12-11
+    recheck_days: 90
+    sources:
+      - url: https://www.guinnessworldrecords.com/world-records/781348-most-game-awards-won-by-a-videogame-in-a-single-year
+        publisher: Guinness World Records
+      - url: https://www.videogameschronicle.com/news/the-game-awards-2025-complete-list-of-winners-as-clair-obscur-wins-game-of-the-year-and-sets-a-new-record-for-awards-won/
+        publisher: Video Games Chronicle
+      - url: https://www.pushsquare.com/news/2025/12/expedition-33-breaks-the-game-awards-record-for-most-gongs-in-a-single-show
+        publisher: Push Square
+      - url: https://www.thegamer.com/every-winner-at-the-game-awards-2026/
+        publisher: TheGamer (GTA VI's eight = second-most in a single night)
+
+  - id: gta6_tga_most_anticipated
+    claim: "Before release, GTA VI won Most Anticipated Game at The Game Awards in both 2024 and 2025. Counting those two awards and its eight wins in 2026, it has won 10 Game Awards in total."
+    say:
+      - "Before it even came out, it won Most Anticipated Game two years in a row."
+      - "Add those up and GTA 6 now has 10 Game Awards trophies."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-11
+    recheck_days: 90
+    sources:
+      - url: https://sportskeeda.com/gta/news-gta-6-wins-most-anticipated-game-the-game-awards-2024
+        publisher: Sportskeeda
+        date: 2024-12-13
+      - url: https://gameranx.com/updates/id/559475/article/grand-theft-auto-6-is-the-game-awards-most-anticipated-game-two-years-in-a-row/
+        publisher: Gameranx
+      - url: https://www.gamingbible.com/news/gta-6-the-game-awards-win-698354-20251212
+        publisher: GAMINGbible
+        date: 2025-12-12
+      - url: https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/
+        publisher: Variety (10 wins in total, counting the two Most Anticipated awards)

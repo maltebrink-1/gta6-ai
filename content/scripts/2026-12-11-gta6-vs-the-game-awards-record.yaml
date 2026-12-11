@@ -1,0 +1,37 @@
+id: 2026-12-11-gta6-vs-the-game-awards-record
+status: ready
+created: '2026-12-11'
+author: claude
+format: versus
+title: "GTA 6 vs The Game Awards Record: One Short"
+hook_text: ONE SHORT
+theme: wanted_level
+lines:
+- text: GTA 6 swept The Game Awards. It still didn't break the record.
+  kind: hook
+  facts: [tga_2026_gta6_wins, tga_single_show_record]
+- text: On December 10th, GTA 6 won eight awards, including Game of the Year.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: stat, big: EIGHT, small: GTA 6 · 2026}
+- text: But the single-night record is nine, set by Clair Obscur Expedition 33 last year.
+  kind: claim
+  facts: [tga_single_show_record]
+  card: {type: stat, big: NINE, small: CLAIR OBSCUR · 2025}
+- text: Guinness World Records lists that nine as the record.
+  kind: claim
+  facts: [tga_single_show_record]
+- text: The ninth trophy GTA 6 missed was Best Art Direction, which went to Zelda Ocarina of Time.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: But GTA 6 already won Most Anticipated Game in 2024 and 2025.
+  kind: claim
+  facts: [gta6_tga_most_anticipated]
+- text: Add those up, and it now has 10 Game Awards trophies.
+  kind: claim
+  facts: [gta6_tga_most_anticipated]
+  card: {type: stat, big: '10', small: GAME AWARDS TROPHIES TOTAL}
+- text: Who really owns The Game Awards? Pick a side below and follow for more.
+  kind: cta
+description: "GTA VI won eight awards at The Game Awards 2026, one short of Clair Obscur: Expedition 33's single-show record of nine (2025, listed by Guinness World Records). With its 2024 and 2025 Most Anticipated Game wins, GTA VI has 10 Game Awards in total (VGC, Variety, Guinness World Records)."
+tags: [GTA 6, The Game Awards 2026, Clair Obscur Expedition 33, Game Awards record, Game of the Year, GTA VI, Rockstar Games]

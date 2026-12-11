@@ -1,0 +1,35 @@
+id: 2026-12-11-gta6-score-won-now-streaming
+status: ready
+created: '2026-12-11'
+author: claude
+format: qna
+title: "GTA 6's Music Just Won. Can You Stream the Score Yet?"
+hook_text: SCORE OUT TODAY?
+theme: neon_night
+lines:
+- text: GTA 6's music just won big. So can you hear the score yet?
+  kind: hook
+  facts: [tga_2026_gta6_wins]
+- text: First, what did it win? Best Score and Music at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: BEST SCORE AND MUSIC, small: THE GAME AWARDS 2026}
+- text: It also won Best Audio Design the same night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Who made the score? Rockstar says it's the French duo Justice.
+  kind: claim
+  facts: [gta6_justice_score]
+- text: When can you stream it? Rockstar set the release for December 11th, with 30 tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+  card: {type: date, big: DEC 11, small: 30 TRACKS · JUSTICE}
+- text: Heard any of it already? Justice dropped a preview track called Pusher, featuring Gesaffelstein.
+  kind: claim
+  facts: [gta6_justice_pusher]
+- text: The score winning on release week is perfect timing.
+  kind: opinion
+- text: Score or the radio album, which is better? Comment and follow for more.
+  kind: cta
+description: "GTA VI won Best Score and Music and Best Audio Design at The Game Awards 2026. Rockstar says Grand Theft Auto VI: Original Score by Justice releases December 11, 2026 with 30 tracks; the preview single was Pusher featuring Gesaffelstein (VGC, Variety, Rockstar Games)."
+tags: [GTA 6, GTA 6 score, Justice, Best Score and Music, The Game Awards 2026, GTA 6 music, GTA VI, Rockstar Games]

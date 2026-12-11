@@ -1,0 +1,36 @@
+id: 2026-12-11-gta6-won-game-of-the-year-every-award
+status: ready
+created: '2026-12-11'
+author: claude
+format: list
+title: "GTA 6 Just Won Game of the Year. Here's Every Award"
+hook_text: GAME OF THE YEAR
+theme: wanted_level
+lines:
+- text: GTA 6 just won Game of the Year. And it didn't stop there.
+  kind: hook
+  facts: [tga_2026_gta6_wins]
+- text: At The Game Awards on December 10th, it took home eight awards in one night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: stat, big: EIGHT, small: AWARDS IN ONE NIGHT}
+- text: One. Game of the Year. Two. Best Game Direction. Three. Best Narrative.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Four. Best Score and Music. Five. Best Audio Design.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Six. Best Performance, for Manni L. Perez as Lucia. Seven. Best Action Adventure Game.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: And eight. Players' Voice, the award fans vote for.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: PLAYERS' VOICE, small: VOTED BY FANS}
+- text: The one it lost? Best Art Direction, to Zelda Ocarina of Time on Switch 2.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Which win mattered most to you? Comment below and follow for more.
+  kind: cta
+description: "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 (December 10) and eight awards in total, including Best Performance for Manni L. Perez and the fan-voted Players' Voice. Its only loss was Best Art Direction (Video Games Chronicle, Variety, GameSpot)."
+tags: [GTA 6, Game of the Year, The Game Awards 2026, GTA 6 GOTY, Manni L. Perez, GTA VI, Rockstar Games]
