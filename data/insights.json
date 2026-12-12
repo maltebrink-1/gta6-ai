@@ -7,11 +7,11 @@
   {
    "id": "2026-12-07-gta6-album-number-one-again",
    "title": "GTA 6's Album Just Went No. 1 Again",
-   "views": 221,
-   "likes": 3,
+   "views": 224,
+   "likes": 4,
    "comments": 0,
-   "views_per_day": 88.4,
-   "engagement": 0.0136,
+   "views_per_day": 89.6,
+   "engagement": 0.0179,
    "format": "list",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -181,18 +181,18 @@
    "engagement": 0.0069
   },
   {
+   "name": "culture",
+   "videos": 8,
+   "median_views_per_day": 5.2,
+   "vs_channel": 0.87,
+   "engagement": 0.0
+  },
+  {
    "name": "release",
    "videos": 26,
    "median_views_per_day": 4.8,
    "vs_channel": 0.8,
    "engagement": 0.0098
-  },
-  {
-   "name": "culture",
-   "videos": 8,
-   "median_views_per_day": 4.8,
-   "vs_channel": 0.8,
-   "engagement": 0.0
   },
   {
    "name": "world",
@@ -239,18 +239,18 @@
    "engagement": 0.0158
   },
   {
+   "name": "spotlight",
+   "videos": 20,
+   "median_views_per_day": 7.0,
+   "vs_channel": 1.18,
+   "engagement": 0.0018
+  },
+  {
    "name": "list",
    "videos": 21,
    "median_views_per_day": 6.8,
    "vs_channel": 1.13,
-   "engagement": 0.0136
-  },
-  {
-   "name": "spotlight",
-   "videos": 20,
-   "median_views_per_day": 6.7,
-   "vs_channel": 1.11,
-   "engagement": 0.0018
+   "engagement": 0.0174
   },
   {
    "name": "explainer",
@@ -294,7 +294,7 @@
    "videos": 19,
    "median_views_per_day": 6.0,
    "vs_channel": 1.0,
-   "engagement": 0.0136
+   "engagement": 0.0173
   },
   {
    "name": "ocean_breeze",
