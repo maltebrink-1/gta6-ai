@@ -7,11 +7,11 @@
   {
    "id": "2026-12-09-lucia-jason-actors-bafta-list",
    "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 286,
+   "views": 299,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 286.0,
-   "engagement": 0.0035,
+   "views_per_day": 299.0,
+   "engagement": 0.0033,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -23,11 +23,11 @@
   {
    "id": "2026-12-07-gta6-album-number-one-again",
    "title": "GTA 6's Album Just Went No. 1 Again",
-   "views": 256,
+   "views": 255,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 102.4,
-   "engagement": 0.0195,
+   "views_per_day": 102.0,
+   "engagement": 0.0196,
    "format": "list",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -53,11 +53,11 @@
   {
    "id": "2026-12-08-gta6-rewrote-gta-history",
    "title": "4 Ways GTA 6 Already Rewrote GTA History",
-   "views": 93,
+   "views": 96,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 62.0,
-   "engagement": 0.0323,
+   "views_per_day": 64.0,
+   "engagement": 0.0312,
    "format": "list",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -142,7 +142,7 @@
    "videos": 9,
    "median_views_per_day": 19.5,
    "vs_channel": 2.93,
-   "engagement": 0.0035
+   "engagement": 0.0033
   },
   {
    "name": "reviews",
@@ -161,8 +161,8 @@
   {
    "name": "culture",
    "videos": 10,
-   "median_views_per_day": 8.8,
-   "vs_channel": 1.32,
+   "median_views_per_day": 9.1,
+   "vs_channel": 1.38,
    "engagement": 0.0
   },
   {
@@ -249,7 +249,7 @@
    "videos": 23,
    "median_views_per_day": 7.6,
    "vs_channel": 1.14,
-   "engagement": 0.0035
+   "engagement": 0.0033
   },
   {
    "name": "list",
@@ -298,8 +298,8 @@
   {
    "name": "ocean_breeze",
    "videos": 8,
-   "median_views_per_day": 7.2,
-   "vs_channel": 1.09,
+   "median_views_per_day": 7.5,
+   "vs_channel": 1.13,
    "engagement": 0.006
   },
   {
