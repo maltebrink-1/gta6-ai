@@ -3526,6 +3526,165 @@
       "theme": "wanted_level",
       "title": "GTA 6 Just Topped BAFTA's 2027 Longlist With 12 Spots",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-09-lucia-jason-actors-bafta-list": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-12T11:02:59+00:00",
+      "duration": 32.18,
+      "engine": "kokoro",
+      "fact_ids": [
+        "bafta_2027_longlist",
+        "gta6_lead_actors",
+        "gta6_game_awards_2026"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-09-lucia-jason-actors-bafta-list",
+      "platforms": {
+        "youtube": {
+          "id": "f9WY4gso6JY",
+          "privacy": "public",
+          "published_at": "2026-12-12T11:08:01+00:00",
+          "url": "https://youtube.com/shorts/f9WY4gso6JY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 95.8,
+      "rendered_at": "2026-12-12T11:02:59+00:00",
+      "review": {
+        "decision": null,
+        "issue": 85,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-lucia-jason-actors-bafta-list-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-lucia-jason-actors-bafta-list.mp4"
+      },
+      "script": "content/scripts/2026-12-09-lucia-jason-actors-bafta-list.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Lucia and Jason's Actors Both Made BAFTA's List",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-09-why-iraq-banned-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-12T11:04:41+00:00",
+      "duration": 36.85,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_iraq_ban",
+        "gta6_release_date"
+      ],
+      "format": "explainer",
+      "id": "2026-12-09-why-iraq-banned-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "CkMZOwxvomE",
+          "privacy": "scheduled",
+          "published_at": "2026-12-12T11:08:04+00:00",
+          "scheduled_for": "2026-12-12T11:38:01Z",
+          "url": "https://youtube.com/shorts/CkMZOwxvomE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 96.3,
+      "rendered_at": "2026-12-12T11:04:41+00:00",
+      "review": {
+        "decision": null,
+        "issue": 86,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-why-iraq-banned-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-why-iraq-banned-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-09-why-iraq-banned-gta6.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Why Iraq Just Banned GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-09-xbox-highest-selling-launch": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-12T11:06:21+00:00",
+      "duration": 41.3,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_xbox_cloud_samsung_tv",
+        "gta6_ps5_players"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-09-xbox-highest-selling-launch",
+      "platforms": {
+        "youtube": {
+          "id": "jTRFBfctC5k",
+          "privacy": "scheduled",
+          "published_at": "2026-12-12T11:08:06+00:00",
+          "scheduled_for": "2026-12-12T12:08:01Z",
+          "url": "https://youtube.com/shorts/jTRFBfctC5k"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 92.9,
+      "rendered_at": "2026-12-12T11:06:21+00:00",
+      "review": {
+        "decision": null,
+        "issue": 87,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-xbox-highest-selling-launch-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-09-xbox-highest-selling-launch.mp4"
+      },
+      "script": "content/scripts/2026-12-09-xbox-highest-selling-launch.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Xbox Says GTA 6 Is Its Highest-Selling Launch Ever",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-10-french-retirement-home-hooked-on-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-12T11:07:55+00:00",
+      "duration": 39.53,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_serris_retirement_home"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-10-french-retirement-home-hooked-on-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "SgGRyAd1N3A",
+          "privacy": "scheduled",
+          "published_at": "2026-12-12T11:08:08+00:00",
+          "scheduled_for": "2026-12-12T12:38:01Z",
+          "url": "https://youtube.com/shorts/SgGRyAd1N3A"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 88.7,
+      "rendered_at": "2026-12-12T11:07:55+00:00",
+      "review": {
+        "decision": null,
+        "issue": 88,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-french-retirement-home-hooked-on-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-french-retirement-home-hooked-on-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-10-french-retirement-home-hooked-on-gta6.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "A French Retirement Home Is Hooked on GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
