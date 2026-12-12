@@ -1,0 +1,39 @@
+id: 2026-12-12-myth-gta6-is-on-pc
+status: ready
+created: '2026-12-12'
+author: claude
+format: myth
+title: "Myth: You Can Already Play GTA 6 on PC"
+hook_text: GTA 6 ON PC?
+theme: ocean_breeze
+lines:
+- text: Seen GTA 6 running on PC? Here's the truth.
+  kind: hook
+  facts: [gta6_no_pc_date]
+- text: Myth number one. GTA 6 came out on PC.
+  kind: question
+- text: False. It's on PlayStation 5 and Xbox Series X and S.
+  kind: claim
+  facts: [gta6_platforms]
+- text: And Rockstar still hasn't announced a PC release date.
+  kind: claim
+  facts: [gta6_no_pc_date]
+  card: {type: text, big: NO PC DATE, small: NOT ANNOUNCED}
+- text: Myth number two. Fan ports are a safe workaround.
+  kind: question
+- text: Take-Two filed a takedown against Leonida, an unofficial project trying to run GTA 6 on PC.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+- text: GitHub removed the whole network, 3,007 repositories.
+  kind: claim
+  facts: [gta6_pc_port_takedown]
+  card: {type: stat, big: '3,007', small: REPOSITORIES REMOVED}
+- text: Myth number three. Rockstar always waits forever.
+  kind: question
+- text: GTA 5 hit consoles in September 2013, and PC players waited until April 2015.
+  kind: claim
+  facts: [gta5_pc_gap]
+- text: Waiting for PC, or already playing? Comment below and follow.
+  kind: cta
+description: "Myth-busting GTA VI on PC: the game launched on PS5 and Xbox Series X|S, and Rockstar has not announced a PC release date. Take-Two's DMCA takedown removed the unofficial Leonida PC project's network of 3,007 GitHub repositories. For context, GTA V reached PC in April 2015 after a September 2013 console launch (Rockstar, PC Gamer, VICE)."
+tags: [GTA 6, GTA 6 PC, GTA 6 PC release date, Rockstar Games, Take-Two, GTA VI, PS5, Xbox Series X]

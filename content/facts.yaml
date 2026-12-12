@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-10        # re-verified 2026-12-10: still no official PC date (PC Gamer PC-date tracker, IBTimes UK); only outlet projections (late 2027/2028), nothing from Rockstar
+    as_of: 2026-12-12        # re-verified 2026-12-12: still no official PC date (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -76,6 +76,10 @@ facts:
         publisher: PC Gamer
       - url: https://allthings.how/gta-6-release-date/
         publisher: AllThings.How
+      - url: https://www.vice.com/en/article/gta-6-pc-online-release-date/
+        publisher: VICE
+      - url: https://comicbook.com/gaming/feature/gta-6-pc-release-steam-grand-theft-auto-vi-explained/
+        publisher: ComicBook.com
       - url: https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/
         publisher: Dexerto
         date: 2026-12-01
@@ -1631,22 +1635,23 @@ facts:
         publisher: LevelUp
 
   - id: tga_2026_gta6_music_performance
-    claim: "On December 4, 2026, Geoff Keighley announced that The Game Awards 2026 (December 10, 2026) will include a live performance titled 'The Music of Grand Theft Auto VI'."
+    claim: "On December 4, 2026, Geoff Keighley announced a live segment titled 'The Music of Grand Theft Auto VI' for The Game Awards 2026. It took place on December 10, 2026 and opened the main show (performers: see tga_2026_gta6_opening_performance)."
     say:
-      - "The Game Awards just announced a live performance called The Music of Grand Theft Auto 6."
+      - "The Game Awards announced a live performance called The Music of Grand Theft Auto 6."
+      - "On December 10th, that GTA 6 segment opened the show."
     status: confirmed
     category: awards
-    as_of: 2026-12-06       # performer(s) not consistently reported — do not name them
-    recheck_days: 7
+    as_of: 2026-12-12       # re-verified 2026-12-12: segment happened Dec 10 and opened the show (Billboard, Beebom); pre-show reports named Justice, post-show coverage names The Weeknd and Michael McDonald as performers
+    recheck_days: 90
     sources:
       - url: https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/
         publisher: Final Weapon
         date: 2026-12-04
       - url: https://insider-gaming.com/music-of-gta-6-live-game-awards/
         publisher: Insider Gaming
-      - url: https://news.instant-gaming.com/en/articles/23359-gta-vi-will-have-a-live-musical-performance-at-the-game-awards-2026
-        publisher: Instant Gaming News
-      - url: https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/
+      - url: https://www.billboard.com/music/rb-hip-hop/watch-weeknd-michael-mcdonald-gta-vi-duet-2026-game-awards-1236403612/
+        publisher: Billboard
+      - url: https://beebom.com/gta-6-performance-kicks-off-tga-2026-with-the-weeknd-and-michael-mcdonald/
         publisher: Beebom
 
   - id: gta6_dmca_commercial_release
@@ -1694,12 +1699,12 @@ facts:
     claim: "Around December 4-6, 2026, The Legend of Zelda: Ocarina of Time (1998) moved back above GTA VI to No. 1 on Metacritic's all-time ranking, with GTA VI reported at No. 2. Both still display a 99 Metascore; the order depends on unrounded averages, and outlets attribute the change to late critic reviews, including an 80/100 from Cubed3. GTA VI has roughly 150+ critic reviews on the site versus 22 for Ocarina of Time."
     say:
       - "Ocarina of Time, from 1998, just took back Metacritic's top spot from GTA 6."
-      - "Both games still show a 99. The tiebreak comes down to decimals."
+      - "At the time, both games showed a 99. The tiebreak came down to decimals."
       - "Outlets point to late reviews, including an 80 out of 100 from Cubed3."
       - "GTA 6 has more than 150 critic reviews there. Ocarina has 22."
     status: confirmed
     category: reviews
-    as_of: 2026-12-07
+    as_of: 2026-12-07       # 2026-12-12: GTA VI's PS5 Metascore has since dropped to 98 — see gta6_metacritic_ps5_98; this fact describes the early-December snapshot only
     recheck_days: 30
     sources:
       - url: https://comicbook.com/gaming/news/gta-6-the-legend-of-zelda-ocarina-of-time-highest-rated-game/
@@ -2067,3 +2072,87 @@ facts:
         date: 2025-12-12
       - url: https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/
         publisher: Variety (10 wins in total, counting the two Most Anticipated awards)
+
+  # ── Added 2026-12-12 ───────────────────────────────────────────────────────
+  - id: tga_2026_gta6_opening_performance
+    claim: "The Weeknd and Michael McDonald opened The Game Awards 2026 main show on December 10, 2026 with a live performance of music from GTA VI. The Weeknd performed 'My Only Vice', his song with Justice from the GTA VI score, and McDonald performed 'Starting From Zero', the game's opening credits song, at the piano before the two joined together."
+    say:
+      - "The Weeknd and Michael McDonald opened The Game Awards with a live GTA 6 set."
+      - "The Weeknd sang My Only Vice, his new song with Justice."
+      - "Michael McDonald played Starting From Zero, the opening credits song, at the piano."
+    status: confirmed
+    category: music
+    as_of: 2026-12-12
+    recheck_days: 90
+    sources:
+      - url: https://www.billboard.com/music/rb-hip-hop/watch-weeknd-michael-mcdonald-gta-vi-duet-2026-game-awards-1236403612/
+        publisher: Billboard
+      - url: https://stereogum.com/2535117/the-weeknd-michael-mcdonald-perform-their-gta-6-songs-at-the-game-awards-justice-drop-score-feat-djo-boys-noize-more/news
+        publisher: Stereogum
+      - url: https://consequence.net/2026/12/gta-6-performance-the-game-awards-the-weeknd-michael-mcdonald/
+        publisher: Consequence
+      - url: https://www.vice.com/en/article/yacht-rock-legend-teams-with-the-weeknd-for-performance-of-gta-6-opening-song/
+        publisher: VICE
+      - url: https://beebom.com/gta-6-performance-kicks-off-tga-2026-with-the-weeknd-and-michael-mcdonald/
+        publisher: Beebom
+
+  - id: gta6_score_released
+    claim: "Justice's Grand Theft Auto VI: Original Score was released on December 11, 2026 through Ed Banger Records and Because Music. It includes two new collaborations: 'My Only Vice' with The Weeknd and 'The Night's Coming' with Djo."
+    say:
+      - "Justice's GTA 6 score came out on December 11th."
+      - "It has two new collabs: My Only Vice with The Weeknd, and The Night's Coming with Djo."
+    status: confirmed
+    category: music
+    as_of: 2026-12-12
+    recheck_days: 90
+    sources:
+      - url: https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/
+        publisher: Consequence
+      - url: https://hypebeast.com/2026/12/justice-grand-theft-auto-vi-original-score-album-stream-djo-the-weekend-new-collaboration
+        publisher: Hypebeast
+      - url: https://readdork.com/news/justices-grand-theft-auto-vi-score-weeknd
+        publisher: Dork
+      - url: https://weraveyou.com/2026/12/justice-grand-theft-auto-vi-original-score-album-the-weeknd-djo/
+        publisher: We Rave You
+
+  - id: justice_more_music_than_career
+    claim: "In interviews in December 2026, Justice's Gaspard Augé said the duo made more music for GTA VI than in 25 years of their career. Xavier de Rosnay said they don't know exactly how much music they made because the score is modular, and the duo said it is probably the first and last video game score they will ever do."
+    say:
+      - "Justice says they made more music for GTA 6 than in their whole 25-year career."
+      - "They say they don't even know exactly how much, because the music is modular."
+      - "And Justice says this is probably the first and last game score they'll ever do."
+    status: confirmed
+    attribution: Justice
+    category: music
+    as_of: 2026-12-12
+    recheck_days: 180
+    sources:
+      - url: https://ca.rollingstone.com/music/justice-gta-6-more-music-than-albums/
+        publisher: Rolling Stone Canada
+      - url: https://www.yahoo.com/entertainment/music/new-albums/articles/justice-no-idea-many-hours-143048837.html
+        publisher: Yahoo Entertainment
+      - url: https://faroutmagazine.co.uk/justice-gta-vi-soundtrack-last-score-video-game-we-will-ever-do/
+        publisher: Far Out Magazine
+      - url: https://www.clashmusic.com/reviews/justice-grand-theft-auto-vi-original-score/
+        publisher: Clash
+
+  - id: gta6_metacritic_ps5_98
+    claim: "In December 2026, a 7/10 review from Jimquisition (critic James Stephanie Sterling) became the first mixed critic review on GTA VI's PS5 Metacritic page and lowered its PS5 Metascore from 99 to 98. Ocarina of Time keeps its 99 and the top spot on Metacritic's all-time list. The live score can change."
+    say:
+      - "One 7 out of 10 from Jimquisition dropped GTA 6's PS5 Metascore from 99 to 98."
+      - "It was the first mixed critic review on that page."
+      - "Ocarina of Time still sits at 99, at the top."
+    status: confirmed
+    category: reviews
+    as_of: 2026-12-12       # outlets differ on the exact day of the drop (Dec 5 vs Dec 10) — do not state a day
+    recheck_days: 21
+    sources:
+      - url: https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html
+        publisher: Notebookcheck
+        date: 2026-12-12
+      - url: https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/
+        publisher: TheGamer
+      - url: https://opencritic.com/news/41344/gta-6-metacritic-score-drops-following-new-review-as-game-loses-top-spot
+        publisher: OpenCritic news
+      - url: https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/
+        publisher: LevelUp

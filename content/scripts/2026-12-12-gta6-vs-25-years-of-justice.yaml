@@ -1,0 +1,39 @@
+id: 2026-12-12-gta6-vs-25-years-of-justice
+status: ready
+created: '2026-12-12'
+author: claude
+format: versus
+title: "GTA 6 vs 25 Years of Justice"
+hook_text: ONE GAME VS 25 YEARS
+theme: sunset_drive
+lines:
+- text: Justice says they made more music for one game than in 25 years.
+  kind: hook
+  facts: [justice_more_music_than_career]
+- text: On one side, Justice's whole 25-year career.
+  kind: claim
+  facts: [justice_more_music_than_career]
+  card: {type: versus, big: GTA 6 VS 25 YEARS, small: JUSTICE}
+- text: On the other, GTA 6. Justice's Gaspard Augé says the game got more music than that entire career.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: How much exactly? Justice says they don't even know.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: Justice's Xavier de Rosnay says that's because the score is modular.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: The score came out on December 11th, with new songs featuring The Weeknd and Djo.
+  kind: claim
+  facts: [gta6_score_released]
+  card: {type: date, big: DEC 11, small: SCORE RELEASED}
+- text: It had already won Best Score and Music at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: And Justice says this is probably the first and last game score they'll ever do.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: One game or a whole career? Pick a side below and follow.
+  kind: cta
+description: "Justice's Gaspard Augé said the duo made more music for GTA VI than in 25 years of their career; Xavier de Rosnay said they don't know exactly how much because the score is modular, and they called it probably their first and last game score (Rolling Stone Canada, Far Out, Clash). The score released December 11, 2026 and won Best Score and Music at The Game Awards 2026."
+tags: [GTA 6, Justice, GTA 6 score, GTA 6 soundtrack, Gaspard Augé, Xavier de Rosnay, The Game Awards 2026, GTA VI]

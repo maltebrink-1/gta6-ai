@@ -1,0 +1,36 @@
+id: 2026-12-12-gta6-perfect-99-now-98
+status: ready
+created: '2026-12-12'
+author: claude
+format: timeline
+title: "GTA 6's Perfect 99 Just Became a 98"
+hook_text: 99 TO 98
+theme: sunset_drive
+lines:
+- text: GTA 6 launched with a 99 on Metacritic. On PS5, it's now a 98.
+  kind: hook
+  facts: [gta6_metacritic_99, gta6_metacritic_ps5_98]
+- text: November 2026. GTA 6 launches with a 99, tying the highest score Metacritic has ever shown.
+  kind: claim
+  facts: [gta6_metacritic_99]
+  card: {type: date, big: NOV 2026, small: LAUNCHES AT 99}
+- text: The game it tied was The Legend of Zelda Ocarina of Time, from 1998.
+  kind: claim
+  facts: [gta6_metacritic_99, gta6_metacritic_ocarina_retakes_top]
+- text: Early December. Late reviews tip the decimals, and Ocarina takes back the top spot.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: Then a 7 out of 10 from Jimquisition lands, the first mixed critic review on GTA 6's PS5 page.
+  kind: claim
+  facts: [gta6_metacritic_ps5_98]
+- text: The PS5 score drops from 99 to 98, while Ocarina stays at 99.
+  kind: claim
+  facts: [gta6_metacritic_ps5_98]
+  card: {type: stat, big: '98', small: GTA 6 · PS5 METASCORE}
+- text: Still, on December 10th, GTA 6 won Game of the Year at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Does one review change anything for you? Tell me below and follow for more.
+  kind: cta
+description: "GTA VI launched with a 99 on Metacritic, tying The Legend of Zelda: Ocarina of Time (1998). In early December Ocarina retook the top spot, and a 7/10 from Jimquisition, the first mixed critic review on the PS5 page, lowered GTA VI's PS5 Metascore to 98. GTA VI still won Game of the Year at The Game Awards 2026 (Notebookcheck, TheGamer, OpenCritic, VGC). Live scores can change."
+tags: [GTA 6, Metacritic, GTA 6 Metacritic score, Ocarina of Time, Jimquisition, GTA 6 review, GTA VI, Rockstar Games]

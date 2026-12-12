@@ -1,0 +1,37 @@
+id: 2026-12-12-the-weeknd-opened-the-game-awards-gta6
+status: ready
+created: '2026-12-12'
+author: claude
+format: spotlight
+title: "The Weeknd Opened The Game Awards With a GTA 6 Song"
+hook_text: THE WEEKND x GTA 6
+theme: wanted_level
+lines:
+- text: The Game Awards opened with The Weeknd singing a GTA 6 song.
+  kind: hook
+  facts: [tga_2026_gta6_opening_performance]
+- text: On December 10th, the show kicked off with a live segment called The Music of Grand Theft Auto 6.
+  kind: claim
+  facts: [tga_2026_gta6_music_performance]
+  card: {type: date, big: DEC 10, small: THE GAME AWARDS}
+- text: The Weeknd sang My Only Vice, his new song with Justice.
+  kind: claim
+  facts: [tga_2026_gta6_opening_performance]
+- text: Then Michael McDonald sat at the piano for Starting From Zero, the song from the game's opening credits.
+  kind: claim
+  facts: [tga_2026_gta6_opening_performance]
+  card: {type: text, big: STARTING FROM ZERO, small: MICHAEL MCDONALD}
+- text: And then the two of them joined together on stage.
+  kind: claim
+  facts: [tga_2026_gta6_opening_performance]
+- text: Later that night, GTA 6 won eight awards, including Game of the Year and Best Score and Music.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: stat, big: EIGHT, small: AWARDS IN ONE NIGHT}
+- text: The very next day, Justice's full score came out, with My Only Vice on it.
+  kind: claim
+  facts: [gta6_score_released]
+- text: The Weeknd or Michael McDonald, whose GTA 6 song wins? Comment and follow.
+  kind: cta
+description: "The Weeknd and Michael McDonald opened The Game Awards 2026 on December 10 with 'The Music of Grand Theft Auto VI': The Weeknd sang 'My Only Vice' (with Justice) and McDonald performed the opening credits song 'Starting From Zero' at the piano before they joined together. GTA VI then won eight awards, and Justice's score released December 11 (Billboard, Stereogum, Consequence, VGC)."
+tags: [GTA 6, The Weeknd, Michael McDonald, My Only Vice, Starting From Zero, The Game Awards 2026, Justice, GTA VI]
