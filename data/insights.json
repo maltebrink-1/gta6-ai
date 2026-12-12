@@ -7,11 +7,11 @@
   {
    "id": "2026-12-07-gta6-album-number-one-again",
    "title": "GTA 6's Album Just Went No. 1 Again",
-   "views": 224,
+   "views": 235,
    "likes": 4,
    "comments": 0,
-   "views_per_day": 89.6,
-   "engagement": 0.0179,
+   "views_per_day": 94.0,
+   "engagement": 0.017,
    "format": "list",
    "theme": "neon_night",
    "length": "short (<35 s)",
@@ -183,8 +183,8 @@
   {
    "name": "culture",
    "videos": 8,
-   "median_views_per_day": 5.2,
-   "vs_channel": 0.87,
+   "median_views_per_day": 5.0,
+   "vs_channel": 0.83,
    "engagement": 0.0
   },
   {
@@ -239,18 +239,18 @@
    "engagement": 0.0158
   },
   {
-   "name": "spotlight",
-   "videos": 20,
-   "median_views_per_day": 7.0,
-   "vs_channel": 1.18,
-   "engagement": 0.0018
-  },
-  {
    "name": "list",
    "videos": 21,
    "median_views_per_day": 6.8,
    "vs_channel": 1.13,
-   "engagement": 0.0174
+   "engagement": 0.017
+  },
+  {
+   "name": "spotlight",
+   "videos": 20,
+   "median_views_per_day": 6.8,
+   "vs_channel": 1.14,
+   "engagement": 0.0018
   },
   {
    "name": "explainer",
@@ -294,7 +294,7 @@
    "videos": 19,
    "median_views_per_day": 6.0,
    "vs_channel": 1.0,
-   "engagement": 0.0173
+   "engagement": 0.017
   },
   {
    "name": "ocean_breeze",
