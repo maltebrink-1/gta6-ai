@@ -2,15 +2,15 @@
  "generated": "2026-12-13",
  "published_videos": 92,
  "enough_data": true,
- "channel_median_views_per_day": 5.8,
+ "channel_median_views_per_day": 6.3,
  "top_videos": [
   {
    "id": "2026-12-09-lucia-jason-actors-bafta-list",
    "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 412,
+   "views": 419,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 274.7,
+   "views_per_day": 279.3,
    "engagement": 0.0024,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -136,91 +136,91 @@
    "name": "awards",
    "videos": 11,
    "median_views_per_day": 18.5,
-   "vs_channel": 3.16,
+   "vs_channel": 2.94,
    "engagement": 0.0
   },
   {
    "name": "music",
    "videos": 15,
    "median_views_per_day": 12.2,
-   "vs_channel": 2.09,
+   "vs_channel": 1.94,
    "engagement": 0.0041
   },
   {
    "name": "reviews",
    "videos": 10,
    "median_views_per_day": 10.8,
-   "vs_channel": 1.85,
+   "vs_channel": 1.71,
    "engagement": 0.0207
+  },
+  {
+   "name": "characters",
+   "videos": 24,
+   "median_views_per_day": 9.4,
+   "vs_channel": 1.49,
+   "engagement": 0.0186
   },
   {
    "name": "history",
    "videos": 28,
    "median_views_per_day": 8.6,
-   "vs_channel": 1.47,
+   "vs_channel": 1.37,
    "engagement": 0.016
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 6.7,
-   "vs_channel": 1.15,
+   "vs_channel": 1.06,
    "engagement": 0.0101
   },
   {
    "name": "culture",
    "videos": 10,
    "median_views_per_day": 6.7,
-   "vs_channel": 1.15,
+   "vs_channel": 1.06,
    "engagement": 0.0
   },
   {
    "name": "release",
    "videos": 28,
    "median_views_per_day": 6.5,
-   "vs_channel": 1.11,
+   "vs_channel": 1.03,
    "engagement": 0.0105
-  },
-  {
-   "name": "characters",
-   "videos": 24,
-   "median_views_per_day": 6.3,
-   "vs_channel": 1.08,
-   "engagement": 0.0186
   },
   {
    "name": "updates",
    "videos": 5,
    "median_views_per_day": 4.4,
-   "vs_channel": 0.75,
+   "vs_channel": 0.7,
    "engagement": 0.0138
   },
   {
    "name": "world",
    "videos": 15,
    "median_views_per_day": 3.8,
-   "vs_channel": 0.65,
+   "vs_channel": 0.6,
    "engagement": 0.0
   },
   {
    "name": "records",
    "videos": 10,
    "median_views_per_day": 3.6,
-   "vs_channel": 0.62,
+   "vs_channel": 0.58,
    "engagement": 0.0055
   },
   {
    "name": "tech",
    "videos": 8,
    "median_views_per_day": 3.0,
-   "vs_channel": 0.51,
+   "vs_channel": 0.48,
    "engagement": 0.0046
   },
   {
    "name": "sales",
    "videos": 11,
    "median_views_per_day": 2.3,
-   "vs_channel": 0.39,
+   "vs_channel": 0.37,
    "engagement": 0.0173
   }
  ],
@@ -228,50 +228,50 @@
   {
    "name": "timeline",
    "videos": 8,
-   "median_views_per_day": 10.8,
-   "vs_channel": 1.84,
+   "median_views_per_day": 13.2,
+   "vs_channel": 2.1,
    "engagement": 0.005
   },
   {
    "name": "versus",
    "videos": 11,
-   "median_views_per_day": 6.7,
-   "vs_channel": 1.15,
+   "median_views_per_day": 8.1,
+   "vs_channel": 1.29,
    "engagement": 0.0143
   },
   {
    "name": "spotlight",
    "videos": 23,
    "median_views_per_day": 6.5,
-   "vs_channel": 1.11,
+   "vs_channel": 1.03,
    "engagement": 0.0024
   },
   {
    "name": "list",
    "videos": 21,
    "median_views_per_day": 6.1,
-   "vs_channel": 1.04,
+   "vs_channel": 0.97,
    "engagement": 0.0174
   },
   {
    "name": "explainer",
    "videos": 12,
    "median_views_per_day": 4.2,
-   "vs_channel": 0.73,
+   "vs_channel": 0.67,
    "engagement": 0.0073
   },
   {
    "name": "qna",
    "videos": 10,
    "median_views_per_day": 2.7,
-   "vs_channel": 0.45,
+   "vs_channel": 0.42,
    "engagement": 0.0115
   },
   {
    "name": "news",
    "videos": 7,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.36,
+   "vs_channel": 0.33,
    "engagement": 0.0
   }
  ],
@@ -280,35 +280,35 @@
    "name": "sunset_drive",
    "videos": 27,
    "median_views_per_day": 11.0,
-   "vs_channel": 1.88,
+   "vs_channel": 1.75,
    "engagement": 0.0101
   },
   {
    "name": "wanted_level",
    "videos": 22,
-   "median_views_per_day": 6.8,
-   "vs_channel": 1.16,
+   "median_views_per_day": 7.5,
+   "vs_channel": 1.19,
    "engagement": 0.0018
   },
   {
    "name": "ocean_breeze",
    "videos": 8,
    "median_views_per_day": 6.0,
-   "vs_channel": 1.03,
+   "vs_channel": 0.96,
    "engagement": 0.006
   },
   {
    "name": "neon_night",
    "videos": 23,
    "median_views_per_day": 5.6,
-   "vs_channel": 0.96,
+   "vs_channel": 0.89,
    "engagement": 0.0066
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 3.7,
-   "vs_channel": 0.63,
+   "vs_channel": 0.59,
    "engagement": 0.0126
   }
  ],
@@ -317,21 +317,21 @@
    "name": "short (<35 s)",
    "videos": 20,
    "median_views_per_day": 18.9,
-   "vs_channel": 3.22,
+   "vs_channel": 2.99,
    "engagement": 0.0049
   },
   {
    "name": "medium (35-45 s)",
    "videos": 66,
-   "median_views_per_day": 5.2,
-   "vs_channel": 0.88,
+   "median_views_per_day": 5.3,
+   "vs_channel": 0.85,
    "engagement": 0.0093
   },
   {
    "name": "long (>45 s)",
    "videos": 6,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.32,
+   "vs_channel": 0.3,
    "engagement": 0.0
   }
  ],
