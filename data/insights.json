@@ -1,16 +1,16 @@
 {
  "generated": "2026-12-13",
- "published_videos": 88,
+ "published_videos": 92,
  "enough_data": true,
- "channel_median_views_per_day": 5.5,
+ "channel_median_views_per_day": 5.3,
  "top_videos": [
   {
    "id": "2026-12-09-lucia-jason-actors-bafta-list",
    "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 399,
+   "views": 406,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 266.0,
+   "views_per_day": 270.7,
    "engagement": 0.0025,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -115,225 +115,225 @@
    ]
   },
   {
-   "id": "2026-11-29-did-gta6-sell-53-million-qna",
-   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
-   "views": 1,
+   "id": "2026-12-10-gta-online-came-fast-gta6-could-take-months",
+   "title": "GTA Online Came in Two Weeks. GTA 6's Could Take Months",
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.1,
+   "views_per_day": 0.0,
    "engagement": 0.0,
-   "format": "qna",
-   "theme": "neon_night",
+   "format": "timeline",
+   "theme": "sunset_drive",
    "length": "long (>45 s)",
    "topics": [
     "history",
-    "sales"
+    "release"
    ]
   }
  ],
  "topics": [
   {
    "name": "awards",
-   "videos": 9,
-   "median_views_per_day": 18.5,
-   "vs_channel": 3.36,
-   "engagement": 0.0025
+   "videos": 11,
+   "median_views_per_day": 13.5,
+   "vs_channel": 2.52,
+   "engagement": 0.0
   },
   {
    "name": "reviews",
    "videos": 10,
    "median_views_per_day": 10.8,
-   "vs_channel": 1.96,
+   "vs_channel": 2.02,
    "engagement": 0.0207
   },
   {
-   "name": "music",
-   "videos": 14,
-   "median_views_per_day": 9.6,
-   "vs_channel": 1.74,
-   "engagement": 0.0054
+   "name": "history",
+   "videos": 28,
+   "median_views_per_day": 7.3,
+   "vs_channel": 1.36,
+   "engagement": 0.0128
   },
   {
-   "name": "history",
-   "videos": 27,
-   "median_views_per_day": 8.1,
-   "vs_channel": 1.47,
-   "engagement": 0.0147
+   "name": "music",
+   "videos": 15,
+   "median_views_per_day": 6.9,
+   "vs_channel": 1.29,
+   "engagement": 0.0041
   },
   {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 6.7,
-   "vs_channel": 1.22,
+   "vs_channel": 1.25,
    "engagement": 0.0101
-  },
-  {
-   "name": "characters",
-   "videos": 23,
-   "median_views_per_day": 6.5,
-   "vs_channel": 1.18,
-   "engagement": 0.0189
   },
   {
    "name": "culture",
    "videos": 10,
-   "median_views_per_day": 6.5,
-   "vs_channel": 1.18,
+   "median_views_per_day": 6.7,
+   "vs_channel": 1.25,
    "engagement": 0.0
   },
   {
+   "name": "characters",
+   "videos": 24,
+   "median_views_per_day": 6.3,
+   "vs_channel": 1.18,
+   "engagement": 0.0186
+  },
+  {
    "name": "release",
-   "videos": 27,
-   "median_views_per_day": 5.0,
-   "vs_channel": 0.91,
-   "engagement": 0.0101
+   "videos": 28,
+   "median_views_per_day": 4.5,
+   "vs_channel": 0.83,
+   "engagement": 0.0097
   },
   {
    "name": "world",
    "videos": 15,
    "median_views_per_day": 3.8,
-   "vs_channel": 0.69,
+   "vs_channel": 0.71,
    "engagement": 0.0
   },
   {
    "name": "records",
    "videos": 10,
    "median_views_per_day": 3.6,
-   "vs_channel": 0.66,
+   "vs_channel": 0.68,
    "engagement": 0.0055
-  },
-  {
-   "name": "updates",
-   "videos": 4,
-   "median_views_per_day": 3.0,
-   "vs_channel": 0.55,
-   "engagement": 0.0178
   },
   {
    "name": "tech",
    "videos": 8,
    "median_views_per_day": 3.0,
-   "vs_channel": 0.55,
+   "vs_channel": 0.56,
    "engagement": 0.0046
   },
   {
    "name": "sales",
    "videos": 11,
    "median_views_per_day": 2.3,
-   "vs_channel": 0.42,
+   "vs_channel": 0.43,
    "engagement": 0.0173
+  },
+  {
+   "name": "updates",
+   "videos": 5,
+   "median_views_per_day": 1.6,
+   "vs_channel": 0.3,
+   "engagement": 0.0138
   }
  ],
  "formats": [
   {
-   "name": "timeline",
-   "videos": 6,
-   "median_views_per_day": 8.1,
-   "vs_channel": 1.47,
-   "engagement": 0.005
-  },
-  {
    "name": "versus",
-   "videos": 10,
-   "median_views_per_day": 7.4,
-   "vs_channel": 1.35,
-   "engagement": 0.0158
+   "videos": 11,
+   "median_views_per_day": 6.7,
+   "vs_channel": 1.25,
+   "engagement": 0.0143
   },
   {
    "name": "spotlight",
    "videos": 23,
    "median_views_per_day": 6.5,
-   "vs_channel": 1.18,
+   "vs_channel": 1.21,
    "engagement": 0.0025
   },
   {
    "name": "list",
    "videos": 21,
    "median_views_per_day": 6.1,
-   "vs_channel": 1.11,
+   "vs_channel": 1.14,
    "engagement": 0.0174
   },
   {
    "name": "explainer",
    "videos": 12,
    "median_views_per_day": 4.2,
-   "vs_channel": 0.77,
+   "vs_channel": 0.79,
    "engagement": 0.0073
+  },
+  {
+   "name": "qna",
+   "videos": 10,
+   "median_views_per_day": 2.7,
+   "vs_channel": 0.5,
+   "engagement": 0.0115
   },
   {
    "name": "news",
    "videos": 7,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.38,
+   "vs_channel": 0.39,
    "engagement": 0.0
   },
   {
-   "name": "qna",
-   "videos": 9,
-   "median_views_per_day": 1.6,
-   "vs_channel": 0.29,
-   "engagement": 0.0138
+   "name": "timeline",
+   "videos": 8,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.38,
+   "engagement": 0.0
   }
  ],
  "themes": [
   {
-   "name": "sunset_drive",
-   "videos": 26,
-   "median_views_per_day": 8.8,
-   "vs_channel": 1.59,
-   "engagement": 0.0097
+   "name": "wanted_level",
+   "videos": 22,
+   "median_views_per_day": 6.8,
+   "vs_channel": 1.27,
+   "engagement": 0.0018
   },
   {
-   "name": "wanted_level",
-   "videos": 21,
-   "median_views_per_day": 6.9,
-   "vs_channel": 1.25,
-   "engagement": 0.0035
+   "name": "sunset_drive",
+   "videos": 27,
+   "median_views_per_day": 6.5,
+   "vs_channel": 1.21,
+   "engagement": 0.0094
   },
   {
    "name": "ocean_breeze",
    "videos": 8,
-   "median_views_per_day": 5.8,
-   "vs_channel": 1.06,
+   "median_views_per_day": 6.0,
+   "vs_channel": 1.13,
    "engagement": 0.006
   },
   {
    "name": "neon_night",
-   "videos": 21,
+   "videos": 23,
    "median_views_per_day": 5.4,
-   "vs_channel": 0.98,
-   "engagement": 0.0173
+   "vs_channel": 1.01,
+   "engagement": 0.0066
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 3.7,
-   "vs_channel": 0.67,
+   "vs_channel": 0.69,
    "engagement": 0.0126
   }
  ],
  "lengths": [
   {
    "name": "short (<35 s)",
-   "videos": 19,
-   "median_views_per_day": 18.5,
-   "vs_channel": 3.36,
-   "engagement": 0.0057
+   "videos": 20,
+   "median_views_per_day": 16.0,
+   "vs_channel": 2.99,
+   "engagement": 0.0049
   },
   {
    "name": "medium (35-45 s)",
-   "videos": 64,
-   "median_views_per_day": 5.2,
-   "vs_channel": 0.94,
-   "engagement": 0.0097
+   "videos": 66,
+   "median_views_per_day": 5.0,
+   "vs_channel": 0.93,
+   "engagement": 0.0093
   },
   {
    "name": "long (>45 s)",
-   "videos": 5,
-   "median_views_per_day": 1.5,
-   "vs_channel": 0.27,
+   "videos": 6,
+   "median_views_per_day": 1.1,
+   "vs_channel": 0.2,
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, reviews and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, reviews and formats versus, spotlight for 3 of 4 scripts; use the 4th for something new."
 }
