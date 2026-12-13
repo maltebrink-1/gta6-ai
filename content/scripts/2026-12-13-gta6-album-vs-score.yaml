@@ -1,0 +1,36 @@
+id: 2026-12-13-gta6-album-vs-score
+status: ready
+created: '2026-12-13'
+author: claude
+format: versus
+title: "GTA 6's Album vs Its Score: Which Soundtrack Wins?"
+hook_text: ALBUM VS SCORE
+theme: sunset_drive
+lines:
+- text: GTA 6 has two soundtracks now. Which one wins?
+  kind: hook
+  facts: [gta6_the_album, gta6_score_released]
+- text: In one corner, The Album. 34 original tracks, made with Atlantic Records.
+  kind: claim
+  facts: [gta6_the_album]
+  card: {type: versus, big: ALBUM VS SCORE, small: GTA 6 MUSIC}
+- text: The lineup includes Travis Scott, Morgan Wallen, PinkPantheress and even Keith Richards.
+  kind: claim
+  facts: [gta6_album_artists]
+- text: It's the first video game soundtrack ever to top the Billboard 200, and it stayed there a second week.
+  kind: claim
+  facts: [gta6_album_billboard_no1, gta6_album_billboard_week2]
+  card: {type: stat, big: NO. 1, small: TWO WEEKS ON BILLBOARD 200}
+- text: In the other corner, Justice's score, out December 11th.
+  kind: claim
+  facts: [gta6_score_released]
+- text: It has new songs with The Weeknd and Djo.
+  kind: claim
+  facts: [gta6_score_released]
+- text: And it won Best Score and Music at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Chart history or a trophy? Pick your side below and follow.
+  kind: cta
+description: "GTA VI's two soundtracks compared: Grand Theft Auto VI: The Album (34 original tracks with Atlantic Records) became the first game soundtrack to top the Billboard 200 and held No. 1 a second week, while Justice's Original Score, released December 11, 2026 with The Weeknd and Djo, won Best Score and Music at The Game Awards 2026 (Billboard, Luminate, Rockstar)."
+tags: [GTA 6, GTA 6 soundtrack, GTA 6 album, Justice, The Weeknd, Billboard 200, GTA 6 music, GTA VI]

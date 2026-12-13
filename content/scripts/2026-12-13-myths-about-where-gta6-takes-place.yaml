@@ -1,0 +1,39 @@
+id: 2026-12-13-myths-about-where-gta6-takes-place
+status: ready
+created: '2026-12-13'
+author: claude
+format: myth
+title: "Myths About Where GTA 6 Really Takes Place"
+hook_text: GTA 6 IS IN FLORIDA?
+theme: ocean_breeze
+lines:
+- text: You probably believe at least one of these GTA 6 map myths.
+  kind: hook
+  facts: [gta6_setting]
+- text: Myth one. GTA 6 takes place in Florida.
+  kind: question
+- text: Not officially. It's set in Leonida, a fictional state that's home to Vice City.
+  kind: claim
+  facts: [gta6_setting]
+  card: {type: text, big: LEONIDA, small: NOT FLORIDA}
+- text: Though Leonida is widely described as Rockstar's version of Florida.
+  kind: claim
+  facts: [leonida_is_florida]
+- text: Myth two. Vice City is brand new.
+  kind: question
+- text: It first showed up in GTA Vice City back in 2002, a game set in the 1980s.
+  kind: claim
+  facts: [vice_city_2002]
+- text: Myth three. It's just a city.
+  kind: question
+- text: Rockstar says Leonida has more than 170 animal species.
+  kind: claim
+  facts: [gta6_wildlife_count]
+  card: {type: stat, big: 170+, small: ANIMAL SPECIES}
+- text: And Rockstar's VP of design told Kotaku the map was built for the long term.
+  kind: claim
+  facts: [gta6_map_long_term]
+- text: Which myth did you believe? Comment below and follow.
+  kind: cta
+description: "Busting myths about GTA VI's setting: it takes place in the fictional state of Leonida, home to Vice City (widely described as Rockstar's Florida and Miami); Vice City first appeared in 2002's GTA Vice City; and Rockstar says Leonida has more than 170 animal species, while VP of design Stephen Donkin told Kotaku the map was built for the long term."
+tags: [GTA 6, Leonida, Vice City, GTA 6 map, GTA 6 Florida, Rockstar Games, GTA VI]

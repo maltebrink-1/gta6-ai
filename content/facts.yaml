@@ -1123,9 +1123,14 @@ facts:
       - "It also fixes the frame rate on Xbox after resuming the game."
     status: confirmed
     category: updates
-    as_of: 2026-11-30
-    recheck_days: 14
+    as_of: 2026-12-13       # re-verified 2026-12-13 (Shacknews TU 930.087.001 notes, Destructoid)
+    recheck_days: 60
     sources:
+      - url: https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26
+        publisher: Shacknews
+        date: 2026-11-30
+      - url: https://www.destructoid.com/massive-gta-6-patch-bugs-big-glitch-remains/
+        publisher: Destructoid
       - url: https://www.sportskeeda.com/gta/did-gta-6-latest-update-today-fix-graphical-downgrade
         publisher: Sportskeeda
         date: 2026-11-30
@@ -2156,3 +2161,23 @@ facts:
         publisher: OpenCritic news
       - url: https://www.levelup.com/en/news/gta-6-is-no-longer-the-highest-rated-game-of-all-time-despite-winning-goty-and-beating-zelda-ocarina-of-time-at-the-game-awards-2026/
         publisher: LevelUp
+
+  - id: eddie_martinez_andres_de_leon
+    claim: "Actor J. Eddie Martinez plays Andrés de León, the CEO of Megamundo, in GTA VI, and Rockstar's launch credits list him in the role. After launch he posted a video on X of himself telling his son, a GTA VI fan, that he is in the game, saying he had kept the role secret under a Rockstar NDA for about five years ('I've been waiting 5 years to tell him')."
+    say:
+      - "Actor J. Eddie Martinez plays Andrés de León, the CEO of Megamundo."
+      - "He filmed the moment he told his son, a GTA 6 fan, that he's in the game."
+      - "He says he'd been waiting five years to tell him."
+    status: confirmed
+    category: characters
+    as_of: 2026-12-13
+    recheck_days: 365
+    sources:
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him/
+        publisher: GamesRadar+
+      - url: https://www.gtaboom.com/gta-6-actor-finally-tells-his-son-he-plays-andrs-de-len-after-being-under-nda-for-five-years-6e8f
+        publisher: GTA BOOM
+      - url: https://www.yahoo.com/entertainment/celebrity/articles/gta-6-actor-under-rockstar-222134644.html
+        publisher: Yahoo Entertainment
+      - url: https://vgtimes.com/gaming-news/176593-gta-6-actor-films-the-moment-he-tells-his-son-about-his-role.html
+        publisher: VGTimes
