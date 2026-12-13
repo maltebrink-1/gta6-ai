@@ -7,11 +7,11 @@
   {
    "id": "2026-12-09-lucia-jason-actors-bafta-list",
    "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 419,
+   "views": 429,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 279.3,
-   "engagement": 0.0024,
+   "views_per_day": 286.0,
+   "engagement": 0.0023,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -51,6 +51,22 @@
    ]
   },
   {
+   "id": "2026-12-10-gta-online-came-fast-gta6-could-take-months",
+   "title": "GTA Online Came in Two Weeks. GTA 6's Could Take Months",
+   "views": 66,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 66.0,
+   "engagement": 0.0152,
+   "format": "timeline",
+   "theme": "sunset_drive",
+   "length": "long (>45 s)",
+   "topics": [
+    "history",
+    "release"
+   ]
+  },
+  {
    "id": "2026-11-22-lucia-a-first-for-gta",
    "title": "Why Lucia Is a First for GTA",
    "views": 1044,
@@ -64,22 +80,6 @@
    "topics": [
     "characters",
     "history"
-   ]
-  },
-  {
-   "id": "2026-12-10-gta-online-came-fast-gta6-could-take-months",
-   "title": "GTA Online Came in Two Weeks. GTA 6's Could Take Months",
-   "views": 56,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 56.0,
-   "engagement": 0.0179,
-   "format": "timeline",
-   "theme": "sunset_drive",
-   "length": "long (>45 s)",
-   "topics": [
-    "history",
-    "release"
    ]
   }
  ],
@@ -166,7 +166,7 @@
    "videos": 28,
    "median_views_per_day": 8.6,
    "vs_channel": 1.37,
-   "engagement": 0.016
+   "engagement": 0.0149
   },
   {
    "name": "trailers",
@@ -245,7 +245,7 @@
    "videos": 23,
    "median_views_per_day": 6.5,
    "vs_channel": 1.03,
-   "engagement": 0.0024
+   "engagement": 0.0023
   },
   {
    "name": "list",
