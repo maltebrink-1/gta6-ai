@@ -3685,6 +3685,170 @@
       "theme": "neon_night",
       "title": "A French Retirement Home Is Hooked on GTA 6",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-10-gta-online-came-fast-gta6-could-take-months": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-13T11:19:56+00:00",
+      "duration": 47.25,
+      "engine": "kokoro",
+      "fact_ids": [
+        "rockstar_online_launch_history",
+        "gta6_online_kotaku_report",
+        "gta6_release_date"
+      ],
+      "format": "timeline",
+      "id": "2026-12-10-gta-online-came-fast-gta6-could-take-months",
+      "platforms": {
+        "youtube": {
+          "id": "wVzsfTqTw2M",
+          "privacy": "public",
+          "published_at": "2026-12-13T11:23:34+00:00",
+          "url": "https://youtube.com/shorts/wVzsfTqTw2M"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 105.5,
+      "rendered_at": "2026-12-13T11:19:56+00:00",
+      "review": {
+        "decision": null,
+        "issue": 89,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta-online-came-fast-gta6-could-take-months-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta-online-came-fast-gta6-could-take-months.mp4"
+      },
+      "script": "content/scripts/2026-12-10-gta-online-came-fast-gta6-could-take-months.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA Online Came in Two Weeks. GTA 6's Could Take Months",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-10-gta6-three-patches-so-far": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-13T11:21:10+00:00",
+      "duration": 41.34,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_dec8_patch",
+        "gta6_first_patch",
+        "gta6_second_patch"
+      ],
+      "format": "timeline",
+      "id": "2026-12-10-gta6-three-patches-so-far",
+      "platforms": {
+        "youtube": {
+          "id": "fen-YqxNNjE",
+          "privacy": "scheduled",
+          "published_at": "2026-12-13T11:23:36+00:00",
+          "scheduled_for": "2026-12-13T11:53:34Z",
+          "url": "https://youtube.com/shorts/fen-YqxNNjE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 67.0,
+      "rendered_at": "2026-12-13T11:21:10+00:00",
+      "review": {
+        "decision": null,
+        "issue": 90,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta6-three-patches-so-far-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta6-three-patches-so-far.mp4"
+      },
+      "script": "content/scripts/2026-12-10-gta6-three-patches-so-far.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6's Three Patches So Far, and What Each One Fixed",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-10-gta6-vs-its-goty-rivals": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-13T11:22:29+00:00",
+      "duration": 42.85,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_game_awards_2026",
+        "tga_2026_goty_rivals",
+        "gta6_lead_actors",
+        "tga_2026_gta6_music_performance"
+      ],
+      "format": "versus",
+      "id": "2026-12-10-gta6-vs-its-goty-rivals",
+      "platforms": {
+        "youtube": {
+          "id": "MIkuuWaA-h0",
+          "privacy": "scheduled",
+          "published_at": "2026-12-13T11:23:39+00:00",
+          "scheduled_for": "2026-12-13T12:23:34Z",
+          "url": "https://youtube.com/shorts/MIkuuWaA-h0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 72.1,
+      "rendered_at": "2026-12-13T11:22:29+00:00",
+      "review": {
+        "decision": null,
+        "issue": 91,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta6-vs-its-goty-rivals-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-10-gta6-vs-its-goty-rivals.mp4"
+      },
+      "script": "content/scripts/2026-12-10-gta6-vs-its-goty-rivals.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 vs Its Game of the Year Rivals",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-11-gta6-score-won-now-streaming": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-13T11:23:27+00:00",
+      "duration": 29.52,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_wins",
+        "gta6_justice_score",
+        "gta6_justice_pusher"
+      ],
+      "format": "qna",
+      "id": "2026-12-11-gta6-score-won-now-streaming",
+      "platforms": {
+        "youtube": {
+          "id": "aOx6aqfoU_s",
+          "privacy": "scheduled",
+          "published_at": "2026-12-13T11:23:41+00:00",
+          "scheduled_for": "2026-12-13T12:53:34Z",
+          "url": "https://youtube.com/shorts/aOx6aqfoU_s"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 51.8,
+      "rendered_at": "2026-12-13T11:23:27+00:00",
+      "review": {
+        "decision": null,
+        "issue": 92,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-score-won-now-streaming-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-score-won-now-streaming.mp4"
+      },
+      "script": "content/scripts/2026-12-11-gta6-score-won-now-streaming.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6's Music Just Won. Can You Stream the Score Yet?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
