@@ -7,10 +7,10 @@
   {
    "id": "2026-12-09-lucia-jason-actors-bafta-list",
    "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 431,
+   "views": 442,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 172.4,
+   "views_per_day": 176.8,
    "engagement": 0.0023,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -154,18 +154,18 @@
    "engagement": 0.0207
   },
   {
+   "name": "characters",
+   "videos": 24,
+   "median_views_per_day": 8.1,
+   "vs_channel": 1.45,
+   "engagement": 0.0186
+  },
+  {
    "name": "history",
    "videos": 28,
    "median_views_per_day": 7.8,
    "vs_channel": 1.39,
-   "engagement": 0.0152
-  },
-  {
-   "name": "characters",
-   "videos": 24,
-   "median_views_per_day": 7.8,
-   "vs_channel": 1.38,
-   "engagement": 0.0186
+   "engagement": 0.0142
   },
   {
    "name": "trailers",
@@ -228,8 +228,8 @@
   {
    "name": "timeline",
    "videos": 8,
-   "median_views_per_day": 12.1,
-   "vs_channel": 2.15,
+   "median_views_per_day": 12.8,
+   "vs_channel": 2.28,
    "engagement": 0.005
   },
   {
@@ -258,7 +258,7 @@
    "videos": 12,
    "median_views_per_day": 3.9,
    "vs_channel": 0.69,
-   "engagement": 0.0072
+   "engagement": 0.007
   },
   {
    "name": "qna",
