@@ -1,13 +1,13 @@
 {
  "date": "2026-12-14",
- "collected_at": "2026-12-14T18:20:04+00:00",
+ "collected_at": "2026-12-14T20:22:59+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 17958,
-   "videos": 94
+   "views": 17983,
+   "videos": 95
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -539,7 +539,7 @@
     "title": "A French Retirement Home Is Hooked on GTA 6"
    },
    "wVzsfTqTw2M": {
-    "views": 77,
+    "views": 76,
     "likes": 1,
     "comments": 0,
     "title": "GTA Online Came in Two Weeks. GTA 6's Could Take Months"
@@ -563,7 +563,7 @@
     "title": "GTA 6's Music Just Won. Can You Stream the Score Yet?"
    },
    "YaA-yuFw1VA": {
-    "views": 64,
+    "views": 47,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 vs The Game Awards Record: One Short"
@@ -575,7 +575,7 @@
     "title": "GTA 6 Just Won Game of the Year. Here's Every Award"
    },
    "YwBGCEurThQ": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Perfect 99 Just Became a 98"
@@ -608,7 +608,7 @@
    },
    {
     "day": "2026-12-10",
-    "views": 323,
+    "views": 319,
     "likes": 2,
     "comments": 0,
     "subscribersGained": 0,
@@ -619,6 +619,14 @@
     "views": 226,
     "likes": 5,
     "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-12",
+    "views": 589,
+    "likes": 3,
+    "comments": 1,
     "subscribersGained": 0,
     "subscribersLost": 0
    }
