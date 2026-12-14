@@ -1,0 +1,40 @@
+id: 2026-12-14-that-gta6-pc-version-is-a-trap
+status: ready
+created: '2026-12-14'
+author: claude
+format: qna
+title: "Found GTA 6 for PC? Security Experts Say It's a Trap"
+hook_text: GTA 6 ON PC?
+theme: ocean_breeze
+lines:
+- text: Found GTA 6 for PC online? Read this first.
+  kind: hook
+  facts: [gta6_platforms]
+- text: "Question one: is there a real PC version?"
+  kind: question
+- text: No. GTA 6 is on PlayStation 5 and Xbox Series X and S.
+  kind: claim
+  facts: [gta6_platforms]
+- text: And Rockstar still hasn't announced a PC release date.
+  kind: claim
+  facts: [gta6_no_pc_date]
+- text: "Question two: so what are those PC versions online?"
+  kind: question
+- text: Security firm Huntress found fake GTA 6 PC installers on GitHub spreading malware.
+  kind: claim
+  facts: [gta6_fake_pc_installers_huntress]
+  card: {type: text, big: FAKE PC INSTALLERS, small: MALWARE WARNING}
+- text: Huntress tracked three separate campaigns, with infostealers and a backdoor.
+  kind: claim
+  facts: [gta6_fake_pc_installers_huntress]
+- text: GitHub removed the four repositories Huntress looked at.
+  kind: claim
+  facts: [gta6_fake_pc_installers_huntress]
+- text: "Huntress's advice: until Rockstar announces a PC version, treat every one you see as a trap."
+  kind: claim
+  facts: [gta6_fake_pc_installers_huntress]
+  card: {type: text, big: IT'S A TRAP, small: NO PC VERSION YET}
+- text: Send this to a friend who's looking for one, and follow.
+  kind: cta
+description: "Is there a GTA VI PC version? No: GTA VI is on PS5 and Xbox Series X|S, and Rockstar has not announced a PC release date. Security firm Huntress reported in December 2026 that fake GTA VI PC installers on GitHub were used in three separate malware campaigns delivering infostealers and a backdoor; GitHub removed the four repositories it investigated (Huntress, TechRadar, SecurityBrief)."
+tags: [GTA 6, GTA 6 PC, GTA 6 malware, GTA 6 scam, Huntress, cybersecurity, GTA VI]

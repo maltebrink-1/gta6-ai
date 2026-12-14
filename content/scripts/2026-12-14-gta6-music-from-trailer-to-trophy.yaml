@@ -1,0 +1,37 @@
+id: 2026-12-14-gta6-music-from-trailer-to-trophy
+status: ready
+created: '2026-12-14'
+author: claude
+format: timeline
+title: "GTA 6's Music, From Trailer to Trophy"
+hook_text: TRAILER TO TROPHY
+theme: sunset_drive
+lines:
+- text: GTA 6's music went from trailer to trophy. Here's how.
+  kind: hook
+  facts: [gta6_flower_hurricane_single, tga_2026_gta6_wins]
+- text: October 15th. Flower in a Hurricane drops with GTA 6's launch trailer.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+  card: {type: date, big: OCT 15, small: FLOWER IN A HURRICANE}
+- text: "Then the album: 34 original tracks, made with Atlantic Records."
+  kind: claim
+  facts: [gta6_the_album]
+- text: On Billboard's chart dated December 5th, it debuts at number one on the Billboard 200, a first for a video game soundtrack.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: stat, big: NO. 1, small: BILLBOARD 200}
+- text: Same week, Flower in a Hurricane hits number one on Billboard's Global chart outside the US.
+  kind: claim
+  facts: [gta6_flower_hurricane_global_no1]
+- text: December 10th. The Weeknd opens The Game Awards with a GTA 6 song, and the game wins Best Score and Music.
+  kind: claim
+  facts: [tga_2026_gta6_opening_performance, tga_2026_gta6_wins]
+  card: {type: date, big: DEC 10, small: BEST SCORE AND MUSIC}
+- text: December 11th, Justice's full score comes out.
+  kind: claim
+  facts: [gta6_score_released]
+- text: Best GTA 6 track so far? Comment below and follow.
+  kind: cta
+description: "GTA VI's music timeline: 'Flower in a Hurricane' (Justice ft. Tame Impala, SZA and King Gizzard & the Lizard Wizard) arrived with the launch trailer on October 15, 2026; Grand Theft Auto VI: The Album (34 tracks, Atlantic Records) debuted at No. 1 on the Billboard 200 chart dated December 5; the single topped Billboard's Global Excl. U.S. chart; The Weeknd opened The Game Awards on December 10, where GTA VI won Best Score and Music; and Justice's Original Score followed on December 11 (Billboard, Luminate, The Game Awards)."
+tags: [GTA 6, GTA 6 music, GTA 6 album, Flower in a Hurricane, Justice, The Weeknd, Billboard 200, GTA VI]

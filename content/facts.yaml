@@ -2181,3 +2181,48 @@ facts:
         publisher: Yahoo Entertainment
       - url: https://vgtimes.com/gaming-news/176593-gta-6-actor-films-the-moment-he-tells-his-son-about-his-role.html
         publisher: VGTimes
+
+  - id: time_best_game_2026
+    claim: "TIME magazine ranked Grand Theft Auto VI No. 1 on its list of 'The 10 Best Video Games of 2026', published December 1, 2026. 007 First Light is No. 2 and Cairn No. 3; the list also includes Control Resonant (No. 5) and Resident Evil Requiem (No. 8). It is TIME's editorial ranking, separate from The Game Awards."
+    say:
+      - "TIME magazine named GTA 6 the best video game of 2026."
+      - "007 First Light came second on TIME's list."
+      - "TIME's list came out on December 1st."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-14
+    recheck_days: 180
+    sources:
+      - url: https://time.com/article/2026/12/01/the-10-best-video-games-of-2026/
+        publisher: TIME
+        date: 2026-12-01
+      - url: https://www.vice.com/en/article/time-just-named-the-10-best-video-games-of-2026-heres-where-your-favorite-games-landed/
+        publisher: VICE
+      - url: https://gagadget.com/en/736738-time-names-gta-vi-the-best-video-game-of-2026/
+        publisher: gagadget
+      - url: https://mynintendonews.com/2026/12/02/time-magazines-top-10-games-of-2026/
+        publisher: My Nintendo News
+
+  - id: gta6_fake_pc_installers_huntress
+    claim: "Security firm Huntress reported in December 2026 that fake GTA VI PC downloads hosted on GitHub were used in three separate malware campaigns, delivering infostealers and a backdoor; lures also appeared on piracy sites, in search results and in YouTube links. GitHub removed the four repositories Huntress investigated. GTA VI has no official PC version, and Huntress warns that until Rockstar announces one, every GTA VI PC download is a trap."
+    say:
+      - "Security firm Huntress found fake GTA 6 PC downloads on GitHub spreading malware."
+      - "Huntress tracked three separate campaigns, with infostealers and a backdoor."
+      - "GitHub removed the four repositories Huntress looked at."
+    status: confirmed
+    attribution: Huntress
+    category: tech
+    as_of: 2026-12-14
+    recheck_days: 60
+    sources:
+      - url: https://www.huntress.com/blog/gta-vi-malware
+        publisher: Huntress
+      - url: https://www.huntress.com/blog/gta-vi-malware-2
+        publisher: Huntress
+      - url: https://tech.yahoo.com/cybersecurity/articles/fake-gta-vi-pc-installers-140000048.html
+        publisher: TechRadar (via Yahoo Tech)
+      - url: https://securitybrief.asia/story/fake-gta-vi-downloads-on-github-spread-three-malware-strains
+        publisher: SecurityBrief Asia
+      - url: https://techbriefly.com/2026/12/14/fake-gta-vi-downloads-on-github-spread-three-malware-strains/
+        publisher: TechBriefly
+        date: 2026-12-14

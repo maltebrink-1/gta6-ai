@@ -1,0 +1,40 @@
+id: 2026-12-14-gta6-awards-season-date-by-date
+status: ready
+created: '2026-12-14'
+author: claude
+format: timeline
+title: "GTA 6's Awards Season So Far, Date by Date"
+hook_text: GTA 6'S AWARDS RUN
+theme: sunset_drive
+lines:
+- text: GTA 6's awards season so far, date by date.
+  kind: hook
+  facts: [time_best_game_2026, tga_2026_gta6_wins]
+- text: December 1st. TIME magazine names GTA 6 the best video game of 2026.
+  kind: claim
+  facts: [time_best_game_2026]
+  card: {type: date, big: DEC 1, small: TIME'S NO. 1 GAME}
+- text: 007 First Light came second on TIME's list.
+  kind: claim
+  facts: [time_best_game_2026]
+- text: December 8th and 9th. BAFTA's 2027 longlist drops, and GTA 6 has 12 spots, more than any other game.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: date, big: DEC 8-9, small: 12 BAFTA SPOTS}
+- text: A longlist isn't a nomination yet, though.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: December 10th. The Game Awards. GTA 6 wins Game of the Year.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: date, big: DEC 10, small: GAME OF THE YEAR}
+- text: It took home eight awards in one night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Next up, the BAFTA Games Awards ceremony on April 14th, 2027.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: Which win mattered most? Comment below and follow.
+  kind: cta
+description: "GTA VI's 2026 awards season in order: TIME named it the best video game of 2026 on December 1 (007 First Light second); BAFTA's 2027 longlist (December 8-9) gave it 12 places, the most of any game; and on December 10 it won Game of the Year and eight awards in total at The Game Awards. The BAFTA Games Awards ceremony is on April 14, 2027 (TIME, BAFTA, The Game Awards)."
+tags: [GTA 6, GTA 6 awards, TIME best games 2026, BAFTA, The Game Awards 2026, Game of the Year, GTA VI]

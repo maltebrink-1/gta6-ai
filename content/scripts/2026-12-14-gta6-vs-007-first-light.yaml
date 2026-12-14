@@ -1,0 +1,39 @@
+id: 2026-12-14-gta6-vs-007-first-light
+status: ready
+created: '2026-12-14'
+author: claude
+format: versus
+title: "GTA 6 vs 007 First Light: Who Owns 2026?"
+hook_text: GTA 6 VS 007
+theme: wanted_level
+lines:
+- text: GTA 6 vs 007 First Light. Who owns 2026?
+  kind: hook
+  facts: [time_best_game_2026, bafta_2027_longlist]
+- text: "Round one: TIME magazine's best video games of 2026."
+  kind: claim
+  facts: [time_best_game_2026]
+  card: {type: versus, big: GTA 6 VS 007, small: TIME'S LIST}
+- text: GTA 6 is number one. 007 First Light came second.
+  kind: claim
+  facts: [time_best_game_2026]
+- text: "Round two: BAFTA's 2027 longlist."
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: GTA 6 has 12 spots, more than any other game. 007 First Light is right behind with 11.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: stat, big: 12 VS 11, small: BAFTA LONGLIST SPOTS}
+- text: "Round three: The Game Awards, where both were up for Game of the Year."
+  kind: claim
+  facts: [tga_2026_goty_rivals]
+- text: GTA 6 won it, taking home eight awards in one night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: So is 007 First Light the real runner-up of 2026?
+  kind: question
+  facts: [time_best_game_2026]
+- text: Which one are you playing? Comment below and follow.
+  kind: cta
+description: "GTA VI vs 007 First Light in 2026: TIME ranked GTA VI first and 007 First Light second on its 10 best video games of 2026; BAFTA's 2027 longlist gives GTA VI 12 places and 007 First Light 11; and both were Game of the Year nominees at The Game Awards 2026, where GTA VI won eight awards (TIME, BAFTA, The Game Awards)."
+tags: [GTA 6, 007 First Light, GTA 6 vs 007, TIME best games 2026, BAFTA, The Game Awards 2026, GTA VI]
