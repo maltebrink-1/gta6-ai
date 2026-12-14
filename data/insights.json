@@ -21,6 +21,22 @@
    ]
   },
   {
+   "id": "2026-12-11-gta6-vs-the-game-awards-record",
+   "title": "GTA 6 vs The Game Awards Record: One Short",
+   "views": 78,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 78.0,
+   "engagement": 0.0,
+   "format": "versus",
+   "theme": "wanted_level",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "awards",
+    "records"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1056,
@@ -64,21 +80,6 @@
    "topics": [
     "characters",
     "history"
-   ]
-  },
-  {
-   "id": "2026-11-23-gta6-first-patch-qna",
-   "title": "GTA 6's First Patch Is Here: What Does It Fix?",
-   "views": 1015,
-   "likes": 14,
-   "comments": 0,
-   "views_per_day": 52.1,
-   "engagement": 0.0138,
-   "format": "qna",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "updates"
    ]
   }
  ],
@@ -154,18 +155,18 @@
    "engagement": 0.0186
   },
   {
+   "name": "reviews",
+   "videos": 11,
+   "median_views_per_day": 8.0,
+   "vs_channel": 1.36,
+   "engagement": 0.0201
+  },
+  {
    "name": "history",
    "videos": 28,
    "median_views_per_day": 7.8,
    "vs_channel": 1.32,
-   "engagement": 0.014
-  },
-  {
-   "name": "reviews",
-   "videos": 11,
-   "median_views_per_day": 7.6,
-   "vs_channel": 1.29,
-   "engagement": 0.0201
+   "engagement": 0.0137
   },
   {
    "name": "trailers",
@@ -279,8 +280,8 @@
   {
    "name": "sunset_drive",
    "videos": 28,
-   "median_views_per_day": 7.8,
-   "vs_channel": 1.31,
+   "median_views_per_day": 8.7,
+   "vs_channel": 1.47,
    "engagement": 0.0097
   },
   {
