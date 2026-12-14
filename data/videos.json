@@ -3849,6 +3849,163 @@
       "theme": "neon_night",
       "title": "GTA 6's Music Just Won. Can You Stream the Score Yet?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-11-gta6-vs-the-game-awards-record": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-14T11:55:35+00:00",
+      "duration": 35.26,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_wins",
+        "tga_single_show_record",
+        "gta6_tga_most_anticipated"
+      ],
+      "format": "versus",
+      "id": "2026-12-11-gta6-vs-the-game-awards-record",
+      "platforms": {
+        "youtube": {
+          "id": "YaA-yuFw1VA",
+          "privacy": "public",
+          "published_at": "2026-12-14T12:00:43+00:00",
+          "url": "https://youtube.com/shorts/YaA-yuFw1VA"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 75.2,
+      "rendered_at": "2026-12-14T11:55:35+00:00",
+      "review": {
+        "decision": null,
+        "issue": 93,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-vs-the-game-awards-record-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-vs-the-game-awards-record.mp4"
+      },
+      "script": "content/scripts/2026-12-11-gta6-vs-the-game-awards-record.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 vs The Game Awards Record: One Short",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-11-gta6-won-game-of-the-year-every-award": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-14T11:56:49+00:00",
+      "duration": 30.86,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_wins"
+      ],
+      "format": "list",
+      "id": "2026-12-11-gta6-won-game-of-the-year-every-award",
+      "platforms": {
+        "youtube": {
+          "id": "BXFgFWIGYBw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-14T12:00:46+00:00",
+          "scheduled_for": "2026-12-14T12:30:43Z",
+          "url": "https://youtube.com/shorts/BXFgFWIGYBw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 66.6,
+      "rendered_at": "2026-12-14T11:56:49+00:00",
+      "review": {
+        "decision": null,
+        "issue": 94,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-won-game-of-the-year-every-award-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-gta6-won-game-of-the-year-every-award.mp4"
+      },
+      "script": "content/scripts/2026-12-11-gta6-won-game-of-the-year-every-award.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 Just Won Game of the Year. Here's Every Award",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-11-lucias-actor-won-best-performance": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-14T11:58:38+00:00",
+      "duration": 36.99,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_wins",
+        "gta6_lead_actors",
+        "lucia_first_female_lead",
+        "bafta_2027_longlist"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-11-lucias-actor-won-best-performance",
+      "platforms": {},
+      "qa": {
+        "failures": [
+          "loudness: -16.8 LUFS (target -14.0±1.5)"
+        ],
+        "passed": false,
+        "warnings": []
+      },
+      "render_seconds": 103.0,
+      "rendered_at": "2026-12-14T11:58:38+00:00",
+      "review": {
+        "decision": null,
+        "issue": null,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-lucias-actor-won-best-performance-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-11-lucias-actor-won-best-performance.mp4"
+      },
+      "script": "content/scripts/2026-12-11-lucias-actor-won-best-performance.yaml",
+      "status": "qa_failed",
+      "theme": "sunset_drive",
+      "title": "Lucia's Actor Just Won Best Performance",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-12-gta6-perfect-99-now-98": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-14T12:00:37+00:00",
+      "duration": 43.19,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_metacritic_99",
+        "gta6_metacritic_ps5_98",
+        "gta6_metacritic_ocarina_retakes_top",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "timeline",
+      "id": "2026-12-12-gta6-perfect-99-now-98",
+      "platforms": {
+        "youtube": {
+          "id": "YwBGCEurThQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-14T12:00:49+00:00",
+          "scheduled_for": "2026-12-14T13:00:43Z",
+          "url": "https://youtube.com/shorts/YwBGCEurThQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 112.5,
+      "rendered_at": "2026-12-14T12:00:37+00:00",
+      "review": {
+        "decision": null,
+        "issue": 95,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-gta6-perfect-99-now-98-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-gta6-perfect-99-now-98.mp4"
+      },
+      "script": "content/scripts/2026-12-12-gta6-perfect-99-now-98.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Perfect 99 Just Became a 98",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
