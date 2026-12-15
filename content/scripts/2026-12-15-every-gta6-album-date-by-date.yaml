@@ -1,0 +1,38 @@
+id: 2026-12-15-every-gta6-album-date-by-date
+status: ready
+created: '2026-12-15'
+author: claude
+format: timeline
+title: "Every GTA 6 Album, Date by Date"
+hook_text: EVERY GTA 6 ALBUM
+theme: wanted_level
+lines:
+- text: GTA 6 now has three albums. Here's every one of them, in order.
+  kind: hook
+  facts: [gta6_the_album, gta6_score_released, vice_city_dreamin_album]
+- text: "First, around launch: Grand Theft Auto VI, The Album. 34 original tracks, made with Atlantic Records."
+  kind: claim
+  facts: [gta6_the_album]
+  card: {type: stat, big: '34', small: ORIGINAL TRACKS}
+- text: It became the first video game soundtrack ever to top the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: December 4th. CircoLoco Records announces Vice City Dreamin', with the single Addicted out the same day.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+  card: {type: date, big: DEC 4, small: VICE CITY DREAMIN'}
+- text: December 11th. Justice's original score comes out.
+  kind: claim
+  facts: [gta6_score_released]
+  card: {type: date, big: DEC 11, small: JUSTICE SCORE}
+- text: It includes My Only Vice with The Weeknd.
+  kind: claim
+  facts: [gta6_score_released]
+- text: Then March 2027, Vice City Dreamin' itself arrives.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+  card: {type: date, big: MARCH 2027, small: ALBUM NUMBER THREE}
+- text: Which one is on your playlist right now? Comment below and follow.
+  kind: cta
+description: "GTA VI's three albums in order: Grand Theft Auto VI: The Album (34 original tracks with Atlantic Records) arrived around launch and became the first video game soundtrack to top the Billboard 200; CircoLoco Records announced Vice City Dreamin' on December 4, 2026 with lead single 'Addicted' by Larry Latenight; Justice's Original Score followed on December 11 with 'My Only Vice' featuring The Weeknd; Vice City Dreamin' is due in March 2027 (Rockstar, Billboard, DJ Mag)."
+tags: [GTA 6, GTA 6 music, GTA 6 album, Justice, Vice City Dreamin, The Weeknd, GTA VI]

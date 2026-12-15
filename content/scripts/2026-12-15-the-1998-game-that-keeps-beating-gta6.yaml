@@ -1,0 +1,37 @@
+id: 2026-12-15-the-1998-game-that-keeps-beating-gta6
+status: ready
+created: '2026-12-15'
+author: claude
+format: versus
+title: "The 1998 Game That Keeps Beating GTA 6"
+hook_text: GTA 6 VS A 1998 GAME
+theme: sunset_drive
+lines:
+- text: A game from 1998 keeps beating GTA 6.
+  kind: hook
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: The Legend of Zelda, Ocarina of Time.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+  card: {type: versus, big: GTA 6 VS OCARINA, small: '1998'}
+- text: Round one, Metacritic. GTA 6 launched with a 99, tying Ocarina for the highest score the site has ever given.
+  kind: claim
+  facts: [gta6_metacritic_99]
+- text: Then Ocarina took back the top spot. The tiebreak came down to decimals.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: And one 7 out of 10 from Jimquisition dropped GTA 6's PS5 Metascore to 98.
+  kind: claim
+  facts: [gta6_metacritic_ps5_98]
+  card: {type: stat, big: '98', small: PS5 METASCORE}
+- text: Round two, The Game Awards. GTA 6 won eight awards, including Game of the Year.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: But the one category it lost was Best Art Direction, to Ocarina of Time on Switch 2.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: BEST ART DIRECTION, small: OCARINA WINS}
+- text: Who really wins this one? Comment below and follow.
+  kind: cta
+description: "GTA VI vs The Legend of Zelda: Ocarina of Time (1998): GTA VI launched with a 99 on Metacritic, tying Ocarina's record, before Ocarina moved back to No. 1 on unrounded averages; a 7/10 from Jimquisition later lowered GTA VI's PS5 Metascore to 98. At The Game Awards 2026, GTA VI won eight awards including Game of the Year, but lost Best Art Direction to Ocarina of Time for Nintendo Switch 2 (Metacritic coverage, The Game Awards)."
+tags: [GTA 6, Ocarina of Time, Metacritic, The Game Awards 2026, GTA 6 reviews, Zelda, GTA VI]

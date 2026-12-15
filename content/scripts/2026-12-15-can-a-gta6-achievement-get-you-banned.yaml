@@ -1,0 +1,33 @@
+id: 2026-12-15-can-a-gta6-achievement-get-you-banned
+status: ready
+created: '2026-12-15'
+author: claude
+format: qna
+title: "Can a GTA 6 Achievement Get You Suspended on Xbox?"
+hook_text: SUSPENDED FOR AN ACHIEVEMENT?
+theme: neon_night
+lines:
+- text: Can you get suspended on Xbox just for playing GTA 6's story?
+  kind: hook
+  facts: [xbox_gta6_achievement_suspensions]
+- text: Some players actually did.
+  kind: claim
+  facts: [xbox_gta6_achievement_suspensions]
+- text: The cause? A story achievement with a swear word in its name. It unlocks automatically after Chapter 2.
+  kind: claim
+  facts: [xbox_gta6_achievement_suspensions]
+  card: {type: text, big: CHAPTER 2, small: AUTO-UNLOCKED ACHIEVEMENT}
+- text: Xbox shared it to players' activity feeds, other players reported it, and Xbox's auto-moderation handed out suspensions.
+  kind: claim
+  facts: [xbox_gta6_achievement_suspensions]
+- text: So is it fixed? On December 14th, Xbox Support said it had deployed a fix and was reversing those suspensions.
+  kind: claim
+  facts: [xbox_gta6_achievement_suspensions]
+  card: {type: date, big: DEC 14, small: SUSPENSIONS REVERSED}
+- text: How many players were hit? Microsoft hasn't said.
+  kind: claim
+  facts: [xbox_gta6_achievement_suspensions]
+- text: Did this happen to you? Comment below and follow for more GTA 6.
+  kind: cta
+description: "In December 2026, some Xbox players received temporary social-feature suspensions after a profanely named GTA VI story achievement, unlocked automatically after Chapter 2, was auto-shared to their activity feeds and reported by other players, triggering automated moderation. On December 14, 2026 Xbox Support said Microsoft had deployed a fix and was reversing the suspensions; Microsoft has not said how many accounts were affected (Forbes, VICE, Notebookcheck)."
+tags: [GTA 6, Xbox, GTA 6 achievement, Xbox suspension, GTA 6 Xbox, GTA VI]

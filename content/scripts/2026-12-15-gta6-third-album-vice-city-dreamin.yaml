@@ -1,0 +1,36 @@
+id: 2026-12-15-gta6-third-album-vice-city-dreamin
+status: ready
+created: '2026-12-15'
+author: claude
+format: spotlight
+title: "GTA 6 Is Getting Another Album: Vice City Dreamin'"
+hook_text: ANOTHER GTA 6 ALBUM
+theme: sunset_drive
+lines:
+- text: GTA 6 already has a number one album. Now a brand new one is on the way.
+  kind: hook
+  facts: [gta6_album_billboard_no1, vice_city_dreamin_album]
+- text: It's called Vice City Dreamin', from CircoLoco Records.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+  card: {type: text, big: VICE CITY DREAMIN', small: CIRCOLOCO RECORDS}
+- text: That's the dance label Rockstar co-founded back in 2021.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+- text: It collects music from the game's CircoLoco Records Radio station.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+- text: It's due in March 2027. No exact day yet.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+  card: {type: date, big: MARCH 2027, small: NO EXACT DAY YET}
+- text: The lead single, Addicted by Larry Latenight, is already out.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+- text: And it's separate from the main album, which debuted at number one on the Billboard 200.
+  kind: claim
+  facts: [vice_city_dreamin_album, gta6_album_billboard_no1]
+- text: Would you stream a full GTA 6 dance album? Comment below and follow.
+  kind: cta
+description: "Rockstar and CircoLoco Records, the dance label Rockstar co-founded in 2021, announced Vice City Dreamin' on December 4, 2026: a compilation of music from GTA VI's in-game CircoLoco Records Radio, due in March 2027 (no exact day yet). Lead single 'Addicted' by Larry Latenight is out now. It is separate from Grand Theft Auto VI: The Album, which debuted at No. 1 on the Billboard 200 (DJ Mag, Billboard)."
+tags: [GTA 6, GTA 6 music, Vice City Dreamin, CircoLoco Records, GTA 6 radio, GTA 6 soundtrack, GTA VI]

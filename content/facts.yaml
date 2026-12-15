@@ -2226,3 +2226,58 @@ facts:
       - url: https://techbriefly.com/2026/12/14/fake-gta-vi-downloads-on-github-spread-three-malware-strains/
         publisher: TechBriefly
         date: 2026-12-14
+
+  - id: vice_city_dreamin_album
+    claim: "Rockstar and CircoLoco Records (the dance label Rockstar co-founded with Ibiza club brand Circoloco in 2021) announced on December 4, 2026 'Vice City Dreamin'', a compilation of music from GTA VI's in-game CircoLoco Records Radio station, due in March 2027 (no exact day announced). The lead single, 'Addicted' by Larry Latenight, was released the same day. It is separate from Grand Theft Auto VI: The Album and from Justice's Original Score. Reported track counts differ (26 vs 27), so do not state one."
+    say:
+      - "Rockstar's label CircoLoco Records is releasing a new GTA 6 album called Vice City Dreamin'."
+      - "It collects music from the game's CircoLoco Records Radio station."
+      - "It's due in March 2027. No exact day yet."
+      - "The lead single, Addicted by Larry Latenight, is already out."
+      - "CircoLoco Records is the dance label Rockstar co-founded back in 2021."
+    status: confirmed
+    category: music
+    as_of: 2026-12-15        # announcement dated Dec 4 by most outlets (Dec 5 in Japanese time zone); Rockstar Newswire post not directly reachable from this session
+    recheck_days: 60         # update with exact release day / tracklist when announced
+    sources:
+      - url: https://djmag.com/news/gta-vis-circoloco-records-radio-soundtrack-be-released-album-vice-city-dreamin
+        publisher: DJ Mag
+      - url: https://fandomwire.com/gta-6-rockstar-confirms-new-soundtrack-album-2027/
+        publisher: FandomWire
+      - url: https://www.techjuice.pk/gta-6-album-vice-city-dreamin-confirmed-by-rockstar-games/
+        publisher: TechJuice
+      - url: https://journalarta.com/en/2026/12/05/gta-6-radio-music-vice-city-dreamin-march-2027/
+        publisher: Journal Arta
+        date: 2026-12-05
+      - url: https://www.theclick.gg/gta-6-vice-city-dreamin-album/
+        publisher: The Click
+      - url: https://www.rollingstone.com/pro/news/rockstar-games-circoloco-announce-record-label-1173793/
+        publisher: Rolling Stone (2021 label launch)
+
+  - id: xbox_gta6_achievement_suspensions
+    claim: "In December 2026, some Xbox players were temporarily suspended from social features (reported as about 48 hours, e.g. Activity Feed, and for some messaging/voice chat) after a GTA VI story achievement with a profane name, unlocked automatically by finishing Chapter 2, was auto-shared to their activity feeds and then reported by other players, triggering Xbox's automated moderation. On December 14, 2026 the Xbox Support account said Microsoft had deployed a fix and was reversing the suspensions tied to this. Microsoft has not said how many accounts were affected. A later single report (December 15) claimed the flagging had returned; unconfirmed."
+    say:
+      - "Some Xbox players got suspended just for unlocking a GTA 6 story achievement."
+      - "The achievement has a swear word in its name, and it unlocks automatically after Chapter 2."
+      - "Xbox shared it to players' activity feeds, other players reported it, and Xbox's auto-moderation handed out suspensions."
+      - "On December 14th, Xbox Support said it had deployed a fix and was reversing those suspensions."
+      - "Microsoft hasn't said how many players were hit."
+    status: confirmed
+    category: updates
+    as_of: 2026-12-15        # don't quote the achievement name (censored differently across outlets); don't claim the issue has returned
+    recheck_days: 14
+    sources:
+      - url: https://www.iphoneincanada.ca/2026/12/14/microsoft-reversing-xbox-suspensions-tied-to-gta-vi-achievement/
+        publisher: iPhone in Canada
+        date: 2026-12-14
+      - url: https://www.forbes.com/sites/paultassi/2026/12/14/xbox-was-banning-gta-6-players-for-a-vulgar-game-achievement/
+        publisher: Forbes
+        date: 2026-12-14
+      - url: https://www.vice.com/en/article/xbox-responds-grand-theft-auto-6-suspensions-achievement/
+        publisher: VICE
+      - url: https://www.notebookcheck.net/This-unavoidable-GTA-6-achievement-was-getting-Xbox-players-suspended.1478775.0.html
+        publisher: Notebookcheck
+      - url: https://www.keengamer.com/articles/news/xbox-finally-addresses-gta-6-achievement-suspension-controversy/
+        publisher: KeenGamer
+      - url: https://www.xda-developers.com/gta-6-achievement-ban/
+        publisher: XDA Developers
