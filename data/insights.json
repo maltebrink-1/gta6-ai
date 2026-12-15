@@ -38,10 +38,10 @@
   {
    "id": "2026-12-11-gta6-vs-the-game-awards-record",
    "title": "GTA 6 vs The Game Awards Record: One Short",
-   "views": 82,
+   "views": 83,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 54.7,
+   "views_per_day": 55.3,
    "engagement": 0.0,
    "format": "versus",
    "theme": "wanted_level",
@@ -141,6 +141,13 @@
    "engagement": 0.0
   },
   {
+   "name": "reviews",
+   "videos": 11,
+   "median_views_per_day": 10.0,
+   "vs_channel": 1.85,
+   "engagement": 0.0201
+  },
+  {
    "name": "music",
    "videos": 15,
    "median_views_per_day": 9.9,
@@ -152,14 +159,7 @@
    "videos": 28,
    "median_views_per_day": 7.2,
    "vs_channel": 1.33,
-   "engagement": 0.0133
-  },
-  {
-   "name": "reviews",
-   "videos": 11,
-   "median_views_per_day": 7.2,
-   "vs_channel": 1.33,
-   "engagement": 0.0201
+   "engagement": 0.013
   },
   {
    "name": "characters",
@@ -229,8 +229,8 @@
   {
    "name": "timeline",
    "videos": 9,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.48,
+   "median_views_per_day": 10.0,
+   "vs_channel": 1.85,
    "engagement": 0.0
   },
   {
@@ -280,8 +280,8 @@
   {
    "name": "sunset_drive",
    "videos": 28,
-   "median_views_per_day": 7.2,
-   "vs_channel": 1.32,
+   "median_views_per_day": 8.8,
+   "vs_channel": 1.63,
    "engagement": 0.0097
   },
   {
@@ -336,5 +336,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, reviews and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
 }
