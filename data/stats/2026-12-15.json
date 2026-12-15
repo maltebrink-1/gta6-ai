@@ -1,12 +1,12 @@
 {
  "date": "2026-12-15",
- "collected_at": "2026-12-15T19:24:19+00:00",
+ "collected_at": "2026-12-15T21:11:11+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 18119,
+   "views": 18140,
    "videos": 99
   },
   "videos": {
@@ -563,13 +563,13 @@
     "title": "GTA 6's Music Just Won. Can You Stream the Score Yet?"
    },
    "YaA-yuFw1VA": {
-    "views": 84,
+    "views": 85,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 vs The Game Awards Record: One Short"
    },
    "BXFgFWIGYBw": {
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 Just Won Game of the Year. Here's Every Award"
@@ -581,13 +581,13 @@
     "title": "GTA 6's Perfect 99 Just Became a 98"
    },
    "vLlDsAQ9WGE": {
-    "views": 25,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6 vs 25 Years of Justice"
    },
    "hJJvLwzEO10": {
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "title": "Myth: You Can Already Play GTA 6 on PC"
@@ -599,7 +599,7 @@
     "title": "The Weeknd Opened The Game Awards With a GTA 6 Song"
    },
    "ePZZ0O8NNuI": {
-    "views": 26,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "title": "This GTA 6 Actor Kept a Secret From His Son for 5 Years"
@@ -643,6 +643,14 @@
     "views": 589,
     "likes": 3,
     "comments": 1,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-13",
+    "views": 235,
+    "likes": 1,
+    "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
    }
