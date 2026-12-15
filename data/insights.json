@@ -116,20 +116,19 @@
    ]
   },
   {
-   "id": "2026-12-12-myth-gta6-is-on-pc",
-   "title": "Myth: You Can Already Play GTA 6 on PC",
-   "views": 0,
+   "id": "2026-11-29-did-gta6-sell-53-million-qna",
+   "title": "Did GTA 6 Really Sell 53 Million Copies in a Week?",
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.0,
+   "views_per_day": 0.1,
    "engagement": 0.0,
-   "format": "myth",
-   "theme": "ocean_breeze",
-   "length": "medium (35-45 s)",
+   "format": "qna",
+   "theme": "neon_night",
+   "length": "long (>45 s)",
    "topics": [
     "history",
-    "release",
-    "tech"
+    "sales"
    ]
   }
  ],
@@ -137,15 +136,15 @@
   {
    "name": "awards",
    "videos": 16,
-   "median_views_per_day": 14.1,
-   "vs_channel": 2.51,
+   "median_views_per_day": 14.5,
+   "vs_channel": 2.6,
    "engagement": 0.0
   },
   {
    "name": "reviews",
    "videos": 11,
-   "median_views_per_day": 12.0,
-   "vs_channel": 2.14,
+   "median_views_per_day": 12.1,
+   "vs_channel": 2.16,
    "engagement": 0.0201
   },
   {
@@ -179,8 +178,8 @@
   {
    "name": "release",
    "videos": 29,
-   "median_views_per_day": 4.2,
-   "vs_channel": 0.75,
+   "median_views_per_day": 4.4,
+   "vs_channel": 0.79,
    "engagement": 0.0101
   },
   {
@@ -230,8 +229,8 @@
   {
    "name": "timeline",
    "videos": 9,
-   "median_views_per_day": 12.0,
-   "vs_channel": 2.14,
+   "median_views_per_day": 12.1,
+   "vs_channel": 2.16,
    "engagement": 0.0
   },
   {
@@ -244,8 +243,8 @@
   {
    "name": "spotlight",
    "videos": 25,
-   "median_views_per_day": 7.0,
-   "vs_channel": 1.25,
+   "median_views_per_day": 5.4,
+   "vs_channel": 0.96,
    "engagement": 0.0
   },
   {
@@ -302,8 +301,8 @@
   {
    "name": "ocean_breeze",
    "videos": 9,
-   "median_views_per_day": 3.6,
-   "vs_channel": 0.64,
+   "median_views_per_day": 4.4,
+   "vs_channel": 0.79,
    "engagement": 0.0
   },
   {
@@ -325,8 +324,8 @@
   {
    "name": "medium (35-45 s)",
    "videos": 71,
-   "median_views_per_day": 4.4,
-   "vs_channel": 0.79,
+   "median_views_per_day": 4.8,
+   "vs_channel": 0.86,
    "engagement": 0.0066
   },
   {
