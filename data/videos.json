@@ -3930,7 +3930,7 @@
       "voice": "af_bella:0.7+af_heart:0.3"
     },
     "2026-12-11-lucias-actor-won-best-performance": {
-      "attempts": 1,
+      "attempts": 2,
       "author": "claude",
       "created_at": "2026-12-14T11:58:38+00:00",
       "duration": 36.99,
@@ -3951,8 +3951,8 @@
         "passed": false,
         "warnings": []
       },
-      "render_seconds": 103.0,
-      "rendered_at": "2026-12-14T11:58:38+00:00",
+      "render_seconds": 134.2,
+      "rendered_at": "2026-12-15T11:40:25+00:00",
       "review": {
         "decision": null,
         "issue": null,
@@ -4005,6 +4005,170 @@
       "status": "published",
       "theme": "sunset_drive",
       "title": "GTA 6's Perfect 99 Just Became a 98",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-12-gta6-vs-25-years-of-justice": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-15T11:42:36+00:00",
+      "duration": 35.05,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_more_music_than_career",
+        "gta6_score_released",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-12-gta6-vs-25-years-of-justice",
+      "platforms": {
+        "youtube": {
+          "id": "vLlDsAQ9WGE",
+          "privacy": "public",
+          "published_at": "2026-12-15T11:48:38+00:00",
+          "url": "https://youtube.com/shorts/vLlDsAQ9WGE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 120.6,
+      "rendered_at": "2026-12-15T11:42:36+00:00",
+      "review": {
+        "decision": null,
+        "issue": 96,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-gta6-vs-25-years-of-justice-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-gta6-vs-25-years-of-justice.mp4"
+      },
+      "script": "content/scripts/2026-12-12-gta6-vs-25-years-of-justice.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6 vs 25 Years of Justice",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-12-myth-gta6-is-on-pc": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-15T11:44:50+00:00",
+      "duration": 39.7,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_no_pc_date",
+        "gta6_platforms",
+        "gta6_pc_port_takedown",
+        "gta5_pc_gap"
+      ],
+      "format": "myth",
+      "id": "2026-12-12-myth-gta6-is-on-pc",
+      "platforms": {
+        "youtube": {
+          "id": "hJJvLwzEO10",
+          "privacy": "scheduled",
+          "published_at": "2026-12-15T11:48:42+00:00",
+          "scheduled_for": "2026-12-15T12:18:38Z",
+          "url": "https://youtube.com/shorts/hJJvLwzEO10"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 126.0,
+      "rendered_at": "2026-12-15T11:44:50+00:00",
+      "review": {
+        "decision": null,
+        "issue": 97,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-myth-gta6-is-on-pc-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-myth-gta6-is-on-pc.mp4"
+      },
+      "script": "content/scripts/2026-12-12-myth-gta6-is-on-pc.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Myth: You Can Already Play GTA 6 on PC",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-12-the-weeknd-opened-the-game-awards-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-15T11:46:35+00:00",
+      "duration": 35.51,
+      "engine": "kokoro",
+      "fact_ids": [
+        "tga_2026_gta6_opening_performance",
+        "tga_2026_gta6_music_performance",
+        "tga_2026_gta6_wins",
+        "gta6_score_released"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-12-the-weeknd-opened-the-game-awards-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "MV8O8UtVCrY",
+          "privacy": "scheduled",
+          "published_at": "2026-12-15T11:48:45+00:00",
+          "scheduled_for": "2026-12-15T12:48:38Z",
+          "url": "https://youtube.com/shorts/MV8O8UtVCrY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 96.5,
+      "rendered_at": "2026-12-15T11:46:35+00:00",
+      "review": {
+        "decision": null,
+        "issue": 98,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-the-weeknd-opened-the-game-awards-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-12-the-weeknd-opened-the-game-awards-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-12-the-weeknd-opened-the-game-awards-gta6.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "The Weeknd Opened The Game Awards With a GTA 6 Song",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-13-gta6-actor-kept-secret-from-son": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-15T11:48:32+00:00",
+      "duration": 31.68,
+      "engine": "kokoro",
+      "fact_ids": [
+        "eddie_martinez_andres_de_leon",
+        "gta6_lead_actors"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-13-gta6-actor-kept-secret-from-son",
+      "platforms": {
+        "youtube": {
+          "id": "ePZZ0O8NNuI",
+          "privacy": "scheduled",
+          "published_at": "2026-12-15T11:48:47+00:00",
+          "scheduled_for": "2026-12-15T13:18:38Z",
+          "url": "https://youtube.com/shorts/ePZZ0O8NNuI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 110.5,
+      "rendered_at": "2026-12-15T11:48:32+00:00",
+      "review": {
+        "decision": null,
+        "issue": 99,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-actor-kept-secret-from-son-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-actor-kept-secret-from-son.mp4"
+      },
+      "script": "content/scripts/2026-12-13-gta6-actor-kept-secret-from-son.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "This GTA 6 Actor Kept a Secret From His Son for 5 Years",
       "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
