@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "collected_at": "2026-12-16T19:40:30+00:00",
+ "collected_at": "2026-12-16T20:41:38+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
@@ -581,7 +581,7 @@
     "title": "GTA 6's Perfect 99 Just Became a 98"
    },
    "vLlDsAQ9WGE": {
-    "views": 41,
+    "views": 42,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6 vs 25 Years of Justice"
@@ -666,6 +666,14 @@
     "day": "2026-12-13",
     "views": 235,
     "likes": 1,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-14",
+    "views": 159,
+    "likes": 0,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
