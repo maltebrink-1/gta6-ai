@@ -4170,6 +4170,176 @@
       "theme": "sunset_drive",
       "title": "This GTA 6 Actor Kept a Secret From His Son for 5 Years",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-13-gta6-album-vs-score": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-16T10:50:40+00:00",
+      "duration": 29.28,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_the_album",
+        "gta6_score_released",
+        "gta6_album_artists",
+        "gta6_album_billboard_no1",
+        "gta6_album_billboard_week2",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-13-gta6-album-vs-score",
+      "platforms": {
+        "youtube": {
+          "id": "ujKoyGVjIvk",
+          "privacy": "public",
+          "published_at": "2026-12-16T10:57:48+00:00",
+          "url": "https://youtube.com/shorts/ujKoyGVjIvk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 114.2,
+      "rendered_at": "2026-12-16T10:50:40+00:00",
+      "review": {
+        "decision": null,
+        "issue": 100,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-album-vs-score-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-album-vs-score.mp4"
+      },
+      "script": "content/scripts/2026-12-13-gta6-album-vs-score.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-13-gta6-secret-cast-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-16T10:52:57+00:00",
+      "duration": 35.16,
+      "engine": "kokoro",
+      "fact_ids": [
+        "stephen_root_brian_heder",
+        "gta6_lead_actors",
+        "emily_kinney_gta6_role",
+        "eddie_martinez_andres_de_leon",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "timeline",
+      "id": "2026-12-13-gta6-secret-cast-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "24BMpnhp9Ts",
+          "privacy": "scheduled",
+          "published_at": "2026-12-16T10:57:50+00:00",
+          "scheduled_for": "2026-12-16T11:27:48Z",
+          "url": "https://youtube.com/shorts/24BMpnhp9Ts"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 129.9,
+      "rendered_at": "2026-12-16T10:52:57+00:00",
+      "review": {
+        "decision": null,
+        "issue": 101,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-secret-cast-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-gta6-secret-cast-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-13-gta6-secret-cast-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Secret Cast, Revealed Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-13-myths-about-where-gta6-takes-place": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-16T10:55:20+00:00",
+      "duration": 36.05,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_setting",
+        "leonida_is_florida",
+        "vice_city_2002",
+        "gta6_wildlife_count",
+        "gta6_map_long_term"
+      ],
+      "format": "myth",
+      "id": "2026-12-13-myths-about-where-gta6-takes-place",
+      "platforms": {
+        "youtube": {
+          "id": "n6PNZs29QfY",
+          "privacy": "scheduled",
+          "published_at": "2026-12-16T10:57:53+00:00",
+          "scheduled_for": "2026-12-16T11:57:48Z",
+          "url": "https://youtube.com/shorts/n6PNZs29QfY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 134.4,
+      "rendered_at": "2026-12-16T10:55:20+00:00",
+      "review": {
+        "decision": null,
+        "issue": 102,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-myths-about-where-gta6-takes-place-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-13-myths-about-where-gta6-takes-place.mp4"
+      },
+      "script": "content/scripts/2026-12-13-myths-about-where-gta6-takes-place.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Myths About Where GTA 6 Really Takes Place",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-14-gta6-awards-season-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-16T10:57:42+00:00",
+      "duration": 36.42,
+      "engine": "kokoro",
+      "fact_ids": [
+        "time_best_game_2026",
+        "tga_2026_gta6_wins",
+        "bafta_2027_longlist"
+      ],
+      "format": "timeline",
+      "id": "2026-12-14-gta6-awards-season-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "Z4afv6DrFrg",
+          "privacy": "scheduled",
+          "published_at": "2026-12-16T10:57:56+00:00",
+          "scheduled_for": "2026-12-16T12:27:48Z",
+          "url": "https://youtube.com/shorts/Z4afv6DrFrg"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 134.6,
+      "rendered_at": "2026-12-16T10:57:42+00:00",
+      "review": {
+        "decision": null,
+        "issue": 103,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-awards-season-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-awards-season-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-14-gta6-awards-season-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Awards Season So Far, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
