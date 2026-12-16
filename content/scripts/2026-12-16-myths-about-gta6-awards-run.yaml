@@ -1,0 +1,34 @@
+id: 2026-12-16-myths-about-gta6-awards-run
+status: ready
+created: '2026-12-16'
+author: claude
+format: myth
+title: "Myths About GTA 6's Awards Run"
+hook_text: GTA 6 WON EVERYTHING?
+theme: sunset_drive
+lines:
+- text: Three myths about GTA 6's awards run that just aren't true.
+  kind: hook
+- text: Myth one. GTA 6 won every award it was up for.
+  kind: question
+- text: Nope. At The Game Awards it lost Best Art Direction to Zelda Ocarina of Time on Switch 2.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Myth two. It broke the record for most wins in one night.
+  kind: question
+- text: It won eight. The record is still nine, set by Clair Obscur Expedition 33.
+  kind: claim
+  facts: [tga_2026_gta6_wins, tga_single_show_record]
+  card: {type: stat, big: EIGHT VS NINE, small: ONE SHORT OF THE RECORD}
+- text: Myth three. It's already a BAFTA nominee.
+  kind: question
+- text: Not yet. It has 12 spots on BAFTA's longlist, and a longlist isn't a nomination.
+  kind: claim
+  facts: [bafta_2027_longlist]
+- text: But it just got eight real nominations at the New York Game Awards.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Which myth did you believe? Comment below and follow.
+  kind: cta
+description: "Three myths about GTA VI's awards season: it didn't win everything (it lost Best Art Direction at The Game Awards 2026 to The Legend of Zelda: Ocarina of Time on Switch 2), its eight wins are one short of Clair Obscur: Expedition 33's single-show record of nine, and its 12 BAFTA 2027 longlist places are not nominations yet. It does have eight nominations at the 16th New York Game Awards."
+tags: [GTA 6, GTA 6 awards, The Game Awards, BAFTA, New York Game Awards, GTA 6 myths, GTA VI]

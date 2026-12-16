@@ -2281,3 +2281,50 @@ facts:
         publisher: KeenGamer
       - url: https://www.xda-developers.com/gta-6-achievement-ban/
         publisher: XDA Developers
+
+  - id: nyga_2027_gta6_nominations
+    claim: "The New York Videogame Critics Circle announced the nominees for the 16th New York Game Awards on December 15, 2026. GTA VI has eight nominations across six categories, the most of any game: the Big Apple Award (Best Game of the Year), the Statue of Liberty Award (Best World), the Herman Melville Award (Best Writing), the Tin Pan Alley Award (Best Music), the Great White Way Award for acting (Dylan Rourke as Jason Duval and Manni L. Perez as Lucia Caminos) and the Lion's Head Award for supporting acting (Bobby Moynihan and Stephen Root). Eight games are up for the Big Apple Award. Winners are revealed on January 19, 2027 at a live show in Manhattan."
+    say:
+      - "GTA 6 just got eight nominations at the New York Game Awards, the most of any game."
+      - "Those eight nominations are spread across six categories."
+      - "It's up for the Big Apple Award, which is New York's Game of the Year."
+      - "It's also up for best world, best writing and best music."
+      - "Dylan Rourke and Manni L. Perez are both nominated for the Great White Way acting award."
+      - "Stephen Root and Bobby Moynihan are up for the Lion's Head supporting acting award."
+      - "The winners are revealed on January 19th, 2027."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-16        # one outlet says "six nominations" (it counts categories); 8 nominations / 6 categories is the organiser's count. Don't name Moynihan's character (not verified).
+    recheck_days: 40         # update with winners after January 19, 2027
+    sources:
+      - url: https://nygamecritics.com/2026/12/15/awards-all-the-nominees-for-the-16th-new-york-game-awards/
+        publisher: New York Videogame Critics Circle (organiser)
+        date: 2026-12-15
+      - url: https://fandomwire.com/gta-6-bags-8-nominations-new-york-game-awards-2027/
+        publisher: FandomWire
+      - url: https://indiantelevision.com/iworld/new-york-game-awards-2027-unveils-nominees-across-14-categories/
+        publisher: Indian Television
+      - url: https://games.gg/news/new-york-game-awards-2027-names-nominees-adds-three-categories/
+        publisher: games.gg
+
+  - id: miami_pig_pardon_jason_lucia
+    claim: "On December 9, 2026, Miami-Dade County Mayor Daniella Levine Cava 'pardoned' two piglets named Jason and Lucia, after GTA VI's two leads, at the county's annual holiday pig pardoning at Latin Cafe 2000 in Brickell, Miami. The restaurant billed it as 'Grand Theft Lechon', a nod to the game's Vice City setting. The mayor said the pair would enjoy retirement with 'zero wanted stars'. Jason went to a ranch and Lucia to an animal sanctuary. The pardon is a ceremonial tradition (Miami's spin on the White House turkey pardon); the mayor has no real pardoning power. Rockstar was not involved."
+    say:
+      - "Miami just pardoned two piglets named Jason and Lucia."
+      - "Miami-Dade's mayor did it on December 9th, at the county's yearly holiday pig pardon."
+      - "The restaurant hosting it called the event Grand Theft Lechon."
+      - "The mayor said the pigs would retire with zero wanted stars."
+      - "Jason went to a ranch, and Lucia to an animal sanctuary."
+      - "It's a ceremonial tradition, Miami's twist on the White House turkey pardon."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-16        # don't say Rockstar took part; don't quote the ceremony's edition number (single source)
+    recheck_days: 365
+    sources:
+      - url: https://www.wlrn.org/light/government-politics/2026-12-09/jason-lucia-pigs-pardon-gta-vi-miami
+        publisher: WLRN
+        date: 2026-12-09
+      - url: https://dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190
+        publisher: Dexerto
+      - url: https://www.news4jax.com/news/weird-news/2024/12/20/baby-pigs-get-christmas-pardon-from-florida-mayor-in-a-cuban-twist-on-white-house-turkey-tradition/
+        publisher: AP via News4Jax (background on the tradition)

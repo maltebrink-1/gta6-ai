@@ -1,0 +1,38 @@
+id: 2026-12-16-gta6-eight-new-york-game-awards-nominations
+status: ready
+created: '2026-12-16'
+author: claude
+format: versus
+title: "GTA 6: The Game Awards vs the New York Game Awards"
+hook_text: EIGHT NOMINATIONS. AGAIN.
+theme: sunset_drive
+lines:
+- text: GTA 6 just got eight award nominations. Again.
+  kind: hook
+  facts: [nyga_2027_gta6_nominations, gta6_game_awards_2026]
+- text: Round one. The Game Awards in Los Angeles.
+  kind: question
+- text: GTA 6 won Game of the Year there, with eight awards in one night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: stat, big: EIGHT, small: GAME AWARDS WINS}
+- text: Round two. The New York Game Awards, run by New York's video game critics.
+  kind: question
+- text: GTA 6 has eight nominations across six categories, the most of any game.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+  card: {type: stat, big: EIGHT, small: NEW YORK NOMINATIONS}
+- text: It's up for the Big Apple Award, which is New York's Game of the Year.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Plus best world, best writing and best music.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: The winners are revealed on January 19th, 2027.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+  card: {type: date, big: JAN 19 2027, small: NEW YORK WINNERS}
+- text: Can it go eight for eight in New York? Comment below and follow.
+  kind: cta
+description: "GTA VI won Game of the Year and eight awards in total at The Game Awards 2026. Now the New York Videogame Critics Circle has given it eight nominations across six categories at the 16th New York Game Awards, the most of any game, including the Big Apple Award for Game of the Year, Best World, Best Writing and Best Music. Winners are revealed January 19, 2027."
+tags: [GTA 6, New York Game Awards, GTA 6 awards, Game of the Year, The Game Awards, GTA VI, Rockstar Games]

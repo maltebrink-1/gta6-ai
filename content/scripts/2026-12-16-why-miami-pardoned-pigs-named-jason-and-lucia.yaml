@@ -1,0 +1,39 @@
+id: 2026-12-16-why-miami-pardoned-pigs-named-jason-and-lucia
+status: ready
+created: '2026-12-16'
+author: claude
+format: explainer
+title: "Why Miami Pardoned Two Pigs Named Jason and Lucia"
+hook_text: JASON & LUCIA... PARDONED?
+theme: ocean_breeze
+lines:
+- text: Jason and Lucia just got pardoned in Miami. Yes, really.
+  kind: hook
+  facts: [miami_pig_pardon_jason_lucia]
+- text: Not the GTA 6 characters. Two piglets named after them.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+- text: Every holiday season, Miami-Dade's mayor pardons pigs, a twist on the White House turkey pardon.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+- text: On December 9th, Mayor Daniella Levine Cava pardoned this year's pair.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+  card: {type: date, big: DEC 9 2026, small: PIG PARDON}
+- text: The restaurant hosting it called the event Grand Theft Lechon.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+  card: {type: text, big: GRAND THEFT LECHON, small: MIAMI}
+- text: Fitting, because Vice City is GTA's take on Miami.
+  kind: claim
+  facts: [leonida_is_florida]
+- text: The mayor said they'd retire with zero wanted stars.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+- text: Jason went to a ranch, and Lucia to an animal sanctuary.
+  kind: claim
+  facts: [miami_pig_pardon_jason_lucia]
+- text: Better ending than the game? Comment below and follow.
+  kind: cta
+description: "On December 9, 2026, Miami-Dade Mayor Daniella Levine Cava ceremonially 'pardoned' two piglets named Jason and Lucia after GTA VI's leads, at the county's annual holiday pig pardon, billed by host restaurant Latin Cafe 2000 as 'Grand Theft Lechon'. The mayor joked they would retire with 'zero wanted stars'. Sources: WLRN, Dexerto. Rockstar was not involved."
+tags: [GTA 6, Jason and Lucia, Miami, Vice City, pig pardon, GTA 6 news, GTA VI]

@@ -1,0 +1,35 @@
+id: 2026-12-16-four-gta6-actors-nominated-in-new-york
+status: ready
+created: '2026-12-16'
+author: claude
+format: spotlight
+title: "Four GTA 6 Actors Just Got Nominated in New York"
+hook_text: FOUR GTA 6 ACTORS NOMINATED
+theme: wanted_level
+lines:
+- text: Four GTA 6 actors just landed the same award nomination list.
+  kind: hook
+  facts: [nyga_2027_gta6_nominations]
+- text: It's the New York Game Awards, and GTA 6 leads with eight nominations.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Dylan Rourke, who plays Jason, and Manni L. Perez, who plays Lucia, are both up for the Great White Way acting award.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations, gta6_lead_actors]
+  card: {type: text, big: ROURKE VS PEREZ, small: SAME CATEGORY}
+- text: Perez already won Best Performance at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Stephen Root and Bobby Moynihan are up for the Lion's Head supporting award.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Root plays Brian Heder, Jason's mentor figure in the Leonida Keys.
+  kind: claim
+  facts: [stephen_root_brian_heder]
+- text: Winners are revealed on January 19th, 2027.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Jason or Lucia, who should win? Comment below and follow.
+  kind: cta
+description: "At the 16th New York Game Awards, GTA VI leads with eight nominations. Dylan Rourke (Jason Duval) and Manni L. Perez (Lucia Caminos) are both up for the Great White Way acting award, and Stephen Root (Brian Heder) and Bobby Moynihan for the Lion's Head supporting award. Perez already won Best Performance at The Game Awards 2026. Winners are revealed January 19, 2027."
+tags: [GTA 6, Manni L. Perez, Dylan Rourke, Stephen Root, Bobby Moynihan, New York Game Awards, GTA 6 actors, GTA VI]
