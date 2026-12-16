@@ -38,11 +38,11 @@
   {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 57,
+   "views": 58,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 57.0,
-   "engagement": 0.0175,
+   "views_per_day": 58.0,
+   "engagement": 0.0172,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -150,8 +150,8 @@
   {
    "name": "history",
    "videos": 30,
-   "median_views_per_day": 9.4,
-   "vs_channel": 1.72,
+   "median_views_per_day": 10.4,
+   "vs_channel": 1.9,
    "engagement": 0.0109
   },
   {
@@ -227,18 +227,18 @@
  ],
  "formats": [
   {
+   "name": "myth",
+   "videos": 2,
+   "median_views_per_day": 14.3,
+   "vs_channel": 2.61,
+   "engagement": 0.0
+  },
+  {
    "name": "versus",
    "videos": 14,
    "median_views_per_day": 13.6,
    "vs_channel": 2.46,
    "engagement": 0.0158
-  },
-  {
-   "name": "myth",
-   "videos": 2,
-   "median_views_per_day": 13.0,
-   "vs_channel": 2.36,
-   "engagement": 0.0
   },
   {
    "name": "timeline",
@@ -343,5 +343,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats versus, myth for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, music and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
 }
