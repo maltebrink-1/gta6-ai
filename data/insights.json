@@ -21,6 +21,38 @@
    ]
   },
   {
+   "id": "2026-12-13-myths-about-where-gta6-takes-place",
+   "title": "Myths About Where GTA 6 Really Takes Place",
+   "views": 78,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 78.0,
+   "engagement": 0.0128,
+   "format": "myth",
+   "theme": "ocean_breeze",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "history",
+    "world"
+   ]
+  },
+  {
+   "id": "2026-12-13-gta6-album-vs-score",
+   "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
+   "views": 72,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 72.0,
+   "engagement": 0.0139,
+   "format": "versus",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "awards",
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -32,22 +64,6 @@
    "theme": "wanted_level",
    "length": "short (<35 s)",
    "topics": [
-    "music"
-   ]
-  },
-  {
-   "id": "2026-12-13-gta6-album-vs-score",
-   "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 58,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 58.0,
-   "engagement": 0.0172,
-   "format": "versus",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "awards",
     "music"
    ]
   },
@@ -65,21 +81,6 @@
    "topics": [
     "characters",
     "history"
-   ]
-  },
-  {
-   "id": "2026-11-23-gta6-first-patch-qna",
-   "title": "GTA 6's First Patch Is Here: What Does It Fix?",
-   "views": 1015,
-   "likes": 14,
-   "comments": 0,
-   "views_per_day": 47.2,
-   "engagement": 0.0138,
-   "format": "qna",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "updates"
    ]
   }
  ],
@@ -141,18 +142,18 @@
    "engagement": 0.0
   },
   {
+   "name": "history",
+   "videos": 30,
+   "median_views_per_day": 11.8,
+   "vs_channel": 2.15,
+   "engagement": 0.0119
+  },
+  {
    "name": "music",
    "videos": 18,
    "median_views_per_day": 11.1,
    "vs_channel": 2.01,
    "engagement": 0.0054
-  },
-  {
-   "name": "history",
-   "videos": 30,
-   "median_views_per_day": 10.4,
-   "vs_channel": 1.9,
-   "engagement": 0.0109
   },
   {
    "name": "reviews",
@@ -208,7 +209,7 @@
    "videos": 16,
    "median_views_per_day": 3.0,
    "vs_channel": 0.55,
-   "engagement": 0.0
+   "engagement": 0.0064
   },
   {
    "name": "tech",
@@ -229,16 +230,16 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 15.0,
-   "vs_channel": 2.73,
-   "engagement": 0.0
+   "median_views_per_day": 47.4,
+   "vs_channel": 8.61,
+   "engagement": 0.0064
   },
   {
    "name": "versus",
    "videos": 14,
    "median_views_per_day": 13.6,
    "vs_channel": 2.46,
-   "engagement": 0.0158
+   "engagement": 0.0141
   },
   {
    "name": "timeline",
@@ -303,7 +304,7 @@
    "videos": 10,
    "median_views_per_day": 5.0,
    "vs_channel": 0.92,
-   "engagement": 0.0
+   "engagement": 0.006
   },
   {
    "name": "neon_night",
@@ -333,7 +334,7 @@
    "videos": 74,
    "median_views_per_day": 4.8,
    "vs_channel": 0.86,
-   "engagement": 0.0067
+   "engagement": 0.008
   },
   {
    "name": "long (>45 s)",
@@ -343,5 +344,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, history and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
 }
