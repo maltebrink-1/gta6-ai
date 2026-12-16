@@ -150,8 +150,8 @@
   {
    "name": "reviews",
    "videos": 11,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.57,
+   "median_views_per_day": 8.8,
+   "vs_channel": 1.73,
    "engagement": 0.0201
   },
   {
@@ -229,8 +229,8 @@
   {
    "name": "timeline",
    "videos": 9,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.57,
+   "median_views_per_day": 8.8,
+   "vs_channel": 1.73,
    "engagement": 0.0
   },
   {
@@ -280,8 +280,8 @@
   {
    "name": "sunset_drive",
    "videos": 30,
-   "median_views_per_day": 8.4,
-   "vs_channel": 1.66,
+   "median_views_per_day": 8.8,
+   "vs_channel": 1.72,
    "engagement": 0.0097
   },
   {
@@ -317,8 +317,8 @@
   {
    "name": "short (<35 s)",
    "videos": 22,
-   "median_views_per_day": 15.6,
-   "vs_channel": 3.06,
+   "median_views_per_day": 15.8,
+   "vs_channel": 3.09,
    "engagement": 0.0049
   },
   {
