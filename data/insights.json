@@ -136,8 +136,8 @@
   {
    "name": "awards",
    "videos": 16,
-   "median_views_per_day": 12.2,
-   "vs_channel": 2.39,
+   "median_views_per_day": 13.5,
+   "vs_channel": 2.65,
    "engagement": 0.0
   },
   {
@@ -173,7 +173,7 @@
    "videos": 25,
    "median_views_per_day": 5.5,
    "vs_channel": 1.08,
-   "engagement": 0.0182
+   "engagement": 0.0189
   },
   {
    "name": "release",
@@ -238,7 +238,7 @@
    "videos": 25,
    "median_views_per_day": 6.9,
    "vs_channel": 1.35,
-   "engagement": 0.0
+   "engagement": 0.0022
   },
   {
    "name": "versus",
@@ -282,7 +282,7 @@
    "videos": 30,
    "median_views_per_day": 8.4,
    "vs_channel": 1.66,
-   "engagement": 0.0093
+   "engagement": 0.0097
   },
   {
    "name": "wanted_level",
@@ -319,7 +319,7 @@
    "videos": 22,
    "median_views_per_day": 15.6,
    "vs_channel": 3.06,
-   "engagement": 0.0038
+   "engagement": 0.0049
   },
   {
    "name": "medium (35-45 s)",
