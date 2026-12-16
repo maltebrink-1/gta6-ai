@@ -21,6 +21,22 @@
    ]
   },
   {
+   "id": "2026-12-13-myths-about-where-gta6-takes-place",
+   "title": "Myths About Where GTA 6 Really Takes Place",
+   "views": 89,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 89.0,
+   "engagement": 0.0112,
+   "format": "myth",
+   "theme": "ocean_breeze",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "history",
+    "world"
+   ]
+  },
+  {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
    "views": 76,
@@ -34,22 +50,6 @@
    "topics": [
     "awards",
     "music"
-   ]
-  },
-  {
-   "id": "2026-12-13-myths-about-where-gta6-takes-place",
-   "title": "Myths About Where GTA 6 Really Takes Place",
-   "views": 74,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 74.0,
-   "engagement": 0.0135,
-   "format": "myth",
-   "theme": "ocean_breeze",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "history",
-    "world"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "videos": 30,
    "median_views_per_day": 11.8,
    "vs_channel": 2.15,
-   "engagement": 0.0123
+   "engagement": 0.0111
   },
   {
    "name": "music",
@@ -209,7 +209,7 @@
    "videos": 16,
    "median_views_per_day": 3.0,
    "vs_channel": 0.55,
-   "engagement": 0.0067
+   "engagement": 0.0056
   },
   {
    "name": "tech",
@@ -230,9 +230,9 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 45.4,
-   "vs_channel": 8.25,
-   "engagement": 0.0067
+   "median_views_per_day": 52.9,
+   "vs_channel": 9.61,
+   "engagement": 0.0056
   },
   {
    "name": "versus",
@@ -304,7 +304,7 @@
    "videos": 10,
    "median_views_per_day": 5.0,
    "vs_channel": 0.92,
-   "engagement": 0.006
+   "engagement": 0.0056
   },
   {
    "name": "neon_night",
