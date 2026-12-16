@@ -39,11 +39,11 @@
   {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 76,
+   "views": 83,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 76.0,
-   "engagement": 0.0132,
+   "views_per_day": 83.0,
+   "engagement": 0.012,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -68,19 +68,19 @@
    ]
   },
   {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1044,
-   "likes": 19,
+   "id": "2026-12-13-gta6-secret-cast-date-by-date",
+   "title": "GTA 6's Secret Cast, Revealed Date by Date",
+   "views": 56,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 48.6,
-   "engagement": 0.0182,
-   "format": "spotlight",
+   "views_per_day": 56.0,
+   "engagement": 0.0179,
+   "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
-    "characters",
-    "history"
+    "awards",
+    "characters"
    ]
   }
  ],
@@ -144,8 +144,8 @@
   {
    "name": "history",
    "videos": 30,
-   "median_views_per_day": 11.8,
-   "vs_channel": 2.15,
+   "median_views_per_day": 12.3,
+   "vs_channel": 2.24,
    "engagement": 0.0111
   },
   {
@@ -167,7 +167,7 @@
    "videos": 26,
    "median_views_per_day": 6.2,
    "vs_channel": 1.13,
-   "engagement": 0.0186
+   "engagement": 0.0181
   },
   {
    "name": "trailers",
@@ -230,8 +230,8 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 52.9,
-   "vs_channel": 9.61,
+   "median_views_per_day": 53.5,
+   "vs_channel": 9.73,
    "engagement": 0.0056
   },
   {
@@ -239,7 +239,7 @@
    "videos": 14,
    "median_views_per_day": 13.6,
    "vs_channel": 2.46,
-   "engagement": 0.0138
+   "engagement": 0.0132
   },
   {
    "name": "timeline",
