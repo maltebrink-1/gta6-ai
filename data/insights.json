@@ -23,11 +23,11 @@
   {
    "id": "2026-12-13-myths-about-where-gta6-takes-place",
    "title": "Myths About Where GTA 6 Really Takes Place",
-   "views": 98,
+   "views": 102,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 65.3,
-   "engagement": 0.0204,
+   "views_per_day": 68.0,
+   "engagement": 0.0196,
    "format": "myth",
    "theme": "ocean_breeze",
    "length": "medium (35-45 s)",
@@ -70,11 +70,11 @@
   {
    "id": "2026-12-13-gta6-secret-cast-date-by-date",
    "title": "GTA 6's Secret Cast, Revealed Date by Date",
-   "views": 71,
+   "views": 73,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 47.3,
-   "engagement": 0.0141,
+   "views_per_day": 48.7,
+   "engagement": 0.0137,
    "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -230,9 +230,9 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 38.2,
-   "vs_channel": 7.22,
-   "engagement": 0.0102
+   "median_views_per_day": 39.6,
+   "vs_channel": 7.47,
+   "engagement": 0.0098
   },
   {
    "name": "versus",
