@@ -4340,6 +4340,172 @@
       "theme": "sunset_drive",
       "title": "GTA 6's Awards Season So Far, Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-14-gta6-music-from-trailer-to-trophy": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-17T10:44:07+00:00",
+      "duration": 37.72,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_flower_hurricane_single",
+        "tga_2026_gta6_wins",
+        "gta6_the_album",
+        "gta6_album_billboard_no1",
+        "gta6_flower_hurricane_global_no1",
+        "tga_2026_gta6_opening_performance",
+        "gta6_score_released"
+      ],
+      "format": "timeline",
+      "id": "2026-12-14-gta6-music-from-trailer-to-trophy",
+      "platforms": {
+        "youtube": {
+          "id": "xH3iy5d8Q4s",
+          "privacy": "public",
+          "published_at": "2026-12-17T10:50:32+00:00",
+          "url": "https://youtube.com/shorts/xH3iy5d8Q4s"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 138.0,
+      "rendered_at": "2026-12-17T10:44:07+00:00",
+      "review": {
+        "decision": null,
+        "issue": 104,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-music-from-trailer-to-trophy-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-music-from-trailer-to-trophy.mp4"
+      },
+      "script": "content/scripts/2026-12-14-gta6-music-from-trailer-to-trophy.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Music, From Trailer to Trophy",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-14-gta6-vs-007-first-light": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-17T10:46:10+00:00",
+      "duration": 38.55,
+      "engine": "kokoro",
+      "fact_ids": [
+        "time_best_game_2026",
+        "bafta_2027_longlist",
+        "tga_2026_goty_rivals",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-14-gta6-vs-007-first-light",
+      "platforms": {
+        "youtube": {
+          "id": "LF9t62Xaqnk",
+          "privacy": "scheduled",
+          "published_at": "2026-12-17T10:50:37+00:00",
+          "scheduled_for": "2026-12-17T11:20:32Z",
+          "url": "https://youtube.com/shorts/LF9t62Xaqnk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 114.0,
+      "rendered_at": "2026-12-17T10:46:10+00:00",
+      "review": {
+        "decision": null,
+        "issue": 105,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-vs-007-first-light-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-gta6-vs-007-first-light.mp4"
+      },
+      "script": "content/scripts/2026-12-14-gta6-vs-007-first-light.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6 vs 007 First Light: Who Owns 2026?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-14-that-gta6-pc-version-is-a-trap": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-17T10:48:40+00:00",
+      "duration": 37.72,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_platforms",
+        "gta6_no_pc_date",
+        "gta6_fake_pc_installers_huntress"
+      ],
+      "format": "qna",
+      "id": "2026-12-14-that-gta6-pc-version-is-a-trap",
+      "platforms": {
+        "youtube": {
+          "id": "WE1PwNQCbTs",
+          "privacy": "scheduled",
+          "published_at": "2026-12-17T10:50:42+00:00",
+          "scheduled_for": "2026-12-17T11:50:32Z",
+          "url": "https://youtube.com/shorts/WE1PwNQCbTs"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 141.3,
+      "rendered_at": "2026-12-17T10:48:40+00:00",
+      "review": {
+        "decision": null,
+        "issue": 106,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-that-gta6-pc-version-is-a-trap-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-14-that-gta6-pc-version-is-a-trap.mp4"
+      },
+      "script": "content/scripts/2026-12-14-that-gta6-pc-version-is-a-trap.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Found GTA 6 for PC? Security Experts Say It's a Trap",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-15-can-a-gta6-achievement-get-you-banned": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-17T10:50:23+00:00",
+      "duration": 32.33,
+      "engine": "kokoro",
+      "fact_ids": [
+        "xbox_gta6_achievement_suspensions"
+      ],
+      "format": "qna",
+      "id": "2026-12-15-can-a-gta6-achievement-get-you-banned",
+      "platforms": {
+        "youtube": {
+          "id": "sF6gFhXR_gE",
+          "privacy": "scheduled",
+          "published_at": "2026-12-17T10:50:46+00:00",
+          "scheduled_for": "2026-12-17T12:20:32Z",
+          "url": "https://youtube.com/shorts/sF6gFhXR_gE"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 94.7,
+      "rendered_at": "2026-12-17T10:50:23+00:00",
+      "review": {
+        "decision": null,
+        "issue": 107,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-can-a-gta6-achievement-get-you-banned-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-can-a-gta6-achievement-get-you-banned.mp4"
+      },
+      "script": "content/scripts/2026-12-15-can-a-gta6-achievement-get-you-banned.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "Can a GTA 6 Achievement Get You Suspended on Xbox?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
