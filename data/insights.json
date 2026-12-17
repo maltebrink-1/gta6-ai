@@ -21,6 +21,22 @@
    ]
   },
   {
+   "id": "2026-12-13-myths-about-where-gta6-takes-place",
+   "title": "Myths About Where GTA 6 Really Takes Place",
+   "views": 95,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 63.3,
+   "engagement": 0.0105,
+   "format": "myth",
+   "theme": "ocean_breeze",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "history",
+    "world"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -36,29 +52,13 @@
    ]
   },
   {
-   "id": "2026-12-13-myths-about-where-gta6-takes-place",
-   "title": "Myths About Where GTA 6 Really Takes Place",
-   "views": 90,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 60.0,
-   "engagement": 0.0111,
-   "format": "myth",
-   "theme": "ocean_breeze",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "history",
-    "world"
-   ]
-  },
-  {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 83,
+   "views": 85,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 55.3,
-   "engagement": 0.012,
+   "views_per_day": 56.7,
+   "engagement": 0.0118,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -68,19 +68,19 @@
    ]
   },
   {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1044,
-   "likes": 19,
+   "id": "2026-12-13-gta6-secret-cast-date-by-date",
+   "title": "GTA 6's Secret Cast, Revealed Date by Date",
+   "views": 70,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 46.4,
-   "engagement": 0.0182,
-   "format": "spotlight",
+   "views_per_day": 46.7,
+   "engagement": 0.0143,
+   "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
-    "characters",
-    "history"
+    "awards",
+    "characters"
    ]
   }
  ],
@@ -153,7 +153,7 @@
    "videos": 30,
    "median_views_per_day": 8.9,
    "vs_channel": 1.89,
-   "engagement": 0.0111
+   "engagement": 0.0109
   },
   {
    "name": "reviews",
@@ -167,7 +167,7 @@
    "videos": 26,
    "median_views_per_day": 5.7,
    "vs_channel": 1.2,
-   "engagement": 0.0171
+   "engagement": 0.0168
   },
   {
    "name": "trailers",
@@ -202,7 +202,7 @@
    "videos": 16,
    "median_views_per_day": 2.8,
    "vs_channel": 0.6,
-   "engagement": 0.0056
+   "engagement": 0.0053
   },
   {
    "name": "culture",
@@ -230,16 +230,16 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 35.6,
-   "vs_channel": 7.57,
-   "engagement": 0.0056
+   "median_views_per_day": 37.2,
+   "vs_channel": 7.93,
+   "engagement": 0.0053
   },
   {
    "name": "versus",
    "videos": 14,
    "median_views_per_day": 11.7,
    "vs_channel": 2.49,
-   "engagement": 0.0132
+   "engagement": 0.013
   },
   {
    "name": "timeline",
@@ -304,7 +304,7 @@
    "videos": 10,
    "median_views_per_day": 4.6,
    "vs_channel": 0.98,
-   "engagement": 0.0056
+   "engagement": 0.0053
   },
   {
    "name": "neon_night",
