@@ -39,11 +39,11 @@
   {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 99,
+   "views": 98,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 66.0,
-   "engagement": 0.0101,
+   "views_per_day": 65.3,
+   "engagement": 0.0102,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -184,18 +184,18 @@
    "engagement": 0.0097
   },
   {
+   "name": "updates",
+   "videos": 6,
+   "median_views_per_day": 3.8,
+   "vs_channel": 0.69,
+   "engagement": 0.0069
+  },
+  {
    "name": "records",
    "videos": 11,
    "median_views_per_day": 3.7,
    "vs_channel": 0.67,
    "engagement": 0.0041
-  },
-  {
-   "name": "updates",
-   "videos": 6,
-   "median_views_per_day": 3.1,
-   "vs_channel": 0.56,
-   "engagement": 0.0069
   },
   {
    "name": "world",
@@ -244,9 +244,9 @@
   {
    "name": "versus",
    "videos": 15,
-   "median_views_per_day": 8.0,
-   "vs_channel": 1.45,
-   "engagement": 0.0101
+   "median_views_per_day": 6.6,
+   "vs_channel": 1.2,
+   "engagement": 0.0102
   },
   {
    "name": "spotlight",
@@ -263,18 +263,18 @@
    "engagement": 0.012
   },
   {
+   "name": "qna",
+   "videos": 12,
+   "median_views_per_day": 4.4,
+   "vs_channel": 0.8,
+   "engagement": 0.0046
+  },
+  {
    "name": "explainer",
    "videos": 12,
    "median_views_per_day": 3.2,
    "vs_channel": 0.57,
    "engagement": 0.007
-  },
-  {
-   "name": "qna",
-   "videos": 12,
-   "median_views_per_day": 2.9,
-   "vs_channel": 0.53,
-   "engagement": 0.0046
   },
   {
    "name": "news",
@@ -295,8 +295,8 @@
   {
    "name": "wanted_level",
    "videos": 26,
-   "median_views_per_day": 6.7,
-   "vs_channel": 1.21,
+   "median_views_per_day": 6.0,
+   "vs_channel": 1.1,
    "engagement": 0.0
   },
   {
@@ -309,8 +309,8 @@
   {
    "name": "neon_night",
    "videos": 24,
-   "median_views_per_day": 3.7,
-   "vs_channel": 0.67,
+   "median_views_per_day": 4.0,
+   "vs_channel": 0.72,
    "engagement": 0.0062
   },
   {
