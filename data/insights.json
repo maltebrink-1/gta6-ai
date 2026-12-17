@@ -37,6 +37,22 @@
    ]
   },
   {
+   "id": "2026-12-13-gta6-album-vs-score",
+   "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
+   "views": 91,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 60.7,
+   "engagement": 0.011,
+   "format": "versus",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "awards",
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -52,29 +68,13 @@
    ]
   },
   {
-   "id": "2026-12-13-gta6-album-vs-score",
-   "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 85,
-   "likes": 2,
-   "comments": 0,
-   "views_per_day": 56.7,
-   "engagement": 0.0235,
-   "format": "versus",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "awards",
-    "music"
-   ]
-  },
-  {
    "id": "2026-12-13-gta6-secret-cast-date-by-date",
    "title": "GTA 6's Secret Cast, Revealed Date by Date",
-   "views": 70,
+   "views": 71,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 46.7,
-   "engagement": 0.0143,
+   "views_per_day": 47.3,
+   "engagement": 0.0141,
    "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -237,9 +237,9 @@
   {
    "name": "versus",
    "videos": 14,
-   "median_views_per_day": 12.3,
-   "vs_channel": 2.32,
-   "engagement": 0.0158
+   "median_views_per_day": 11.9,
+   "vs_channel": 2.25,
+   "engagement": 0.0126
   },
   {
    "name": "timeline",
