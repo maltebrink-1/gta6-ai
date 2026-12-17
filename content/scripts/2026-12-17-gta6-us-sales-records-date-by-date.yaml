@@ -1,0 +1,32 @@
+id: 2026-12-17-gta6-us-sales-records-date-by-date
+status: ready
+created: '2026-12-17'
+author: claude
+format: timeline
+title: "GTA 6's US Records, Date by Date"
+hook_text: ONE MONTH, FOUR RECORDS
+theme: sunset_drive
+lines:
+- text: Here's GTA 6's first month in America, one record at a time.
+  kind: hook
+- text: November 19th. Launch day. Circana says 61% of active US PS5 players jumped in.
+  kind: claim
+  facts: [gta6_release_date, gta6_circana_launch_day]
+  card: {type: stat, big: 61%, small: OF ACTIVE US PS5 PLAYERS}
+- text: Launch week. According to Circana, it took more than 40% of all US PS5 playtime.
+  kind: claim
+  facts: [gta6_circana_launch_week]
+- text: One week in, Circana says it was already 2026's best-selling physical game in the US.
+  kind: claim
+  facts: [gta6_physical_best_seller_2026]
+- text: Even though the box holds a download code, not a disc.
+  kind: claim
+  facts: [gta6_physical_no_disc]
+- text: And now, in its November report, Circana calls it the biggest US launch in history by dollar sales.
+  kind: claim
+  facts: [circana_nov_2026_us_record]
+  card: {type: stat, big: NO. 1, small: BIGGEST US LAUNCH EVER}
+- text: Which record impresses you most? Comment and follow.
+  kind: cta
+description: "GTA VI's first month in the US, per Circana: 61% of active US PS5 players played it on launch day (November 19, 2026), it took more than 40% of US PS5 playtime in launch week, it was 2026's best-selling physical game after one week despite a code-in-a-box edition, and Circana's November report (December 17, 2026) calls it the biggest video game launch in US history by dollar sales."
+tags: [GTA 6, GTA 6 sales, Circana, GTA 6 records, PS5, GTA 6 timeline, GTA VI]

@@ -1,0 +1,34 @@
+id: 2026-12-17-myths-about-gta6-record-november
+status: ready
+created: '2026-12-17'
+author: claude
+format: myth
+title: "Myths About GTA 6's Record-Breaking November"
+hook_text: GTA 6'S RECORD MONTH, BUSTED
+theme: sunset_drive
+lines:
+- text: Three myths about GTA 6's record US sales month.
+  kind: hook
+- text: Myth one. That record November total is all GTA 6 money.
+  kind: question
+- text: Nope. Circana says 7.14 billion dollars is what the whole US market spent on games and hardware. A November record.
+  kind: claim
+  facts: [circana_nov_2026_us_record]
+  card: {type: stat, big: $7.14B, small: THE WHOLE US MARKET}
+- text: Myth two. Circana revealed GTA 6's exact sales.
+  kind: question
+- text: It didn't. Circana ranked it first by dollar sales but never published its total.
+  kind: claim
+  facts: [circana_nov_2026_us_record]
+- text: Myth three. GTA 6 carried the month alone.
+  kind: question
+- text: Not quite. Circana says Ocarina of Time helped too, finishing number two.
+  kind: claim
+  facts: [circana_nov_2026_us_record]
+- text: But according to Circana, GTA 6 is still the biggest US launch ever by dollar sales.
+  kind: claim
+  facts: [circana_nov_2026_us_record]
+- text: Which myth fooled you? Comment below and follow.
+  kind: cta
+description: "Three myths about Circana's November 2026 US report: the record $7.14 billion (up 31%) is total US spending on games, hardware and accessories, not GTA VI's revenue; Circana did not publish GTA VI's own sales total; and The Legend of Zelda: Ocarina of Time was No. 2 on the chart. Circana does call GTA VI the biggest video game launch in US history by dollar sales."
+tags: [GTA 6, GTA 6 sales, Circana, GTA 6 record, GTA 6 myths, video game sales, GTA VI]

@@ -50,7 +50,7 @@ facts:
       - "Right now it's on PlayStation 5 and Xbox Series X and S."
     status: official
     category: release
-    as_of: 2026-11-19
+    as_of: 2026-12-17        # re-verified 2026-12-17: still PS5 and Xbox Series X|S only (Rockstar game page; GTA BOOM, Tom's Guide platform guides)
     recheck_days: 30
     sources:
       - url: https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026
@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-12        # re-verified 2026-12-12: still no official PC date (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
+    as_of: 2026-12-17        # re-verified 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -94,7 +94,7 @@ facts:
       - "The standard edition costs $79.99 in the US."
     status: confirmed
     category: release
-    as_of: 2026-11-19
+    as_of: 2026-12-17        # re-verified 2026-12-17: Rockstar's June 2026 pricing ($79.99 Standard / $99.99 Ultimate) still reported (Windows Central, TechRadar); retailer deals don't change the list price
     recheck_days: 30
     sources:
       - url: https://maketecheasier.com/gta-6-release-date-price-preload/
@@ -103,6 +103,10 @@ facts:
         publisher: Yahoo Tech
       - url: https://www.gamestop.com/video-games/products/grand-theft-auto-vi/20036131.html
         publisher: GameStop listing
+      - url: https://www.windowscentral.com/gaming/grand-theft-auto-vi-price-confirmed-at-usd79-99-with-a-feature-locking-ultimate-edition-at-usd99-99-and-the-physical-edition-is-just-a-code-in-a-box
+        publisher: Windows Central
+      - url: https://www.techradar.com/gaming/we-finally-know-the-official-gta-6-price-its-expensive-but-not-too-bad
+        publisher: TechRadar
 
   - id: gta6_midnight_unlock
     claim: "Rockstar's support page says GTA VI unlocks at midnight local time in each region."
@@ -209,13 +213,17 @@ facts:
     status: reported
     attribution: reviewers
     category: reviews
-    as_of: 2026-11-19
+    as_of: 2026-12-17        # re-verified 2026-12-17: review roundups still cite fiddly controls and console performance (30 fps) as the main criticisms
     recheck_days: 30
     sources:
       - url: https://thepcenthusiast.com/gta-6-reviews-metascore-critic-reactions/
         publisher: The PC Enthusiast
       - url: https://www.g2a.com/news/gta-6-news/gta-vi-reviews-are-in-99-on-metacritic-and-what-critics-agree-on/
         publisher: G2A News
+      - url: https://dotesports.com/gta/news/gta-6-review-roundup
+        publisher: Dot Esports
+      - url: https://theloadout.com/gta-6-review
+        publisher: The Loadout
 
   # ── World & characters ─────────────────────────────────────────────────────
   - id: gta6_setting
@@ -2328,3 +2336,55 @@ facts:
         publisher: Dexerto
       - url: https://www.news4jax.com/news/weird-news/2024/12/20/baby-pigs-get-christmas-pardon-from-florida-mayor-in-a-cuban-twist-on-white-house-turkey-tradition/
         publisher: AP via News4Jax (background on the tradition)
+
+  - id: circana_nov_2026_us_record
+    claim: "Circana's US report for November 2026 (released December 17, 2026; tracking period November 1-28) named GTA VI the biggest video game launch in US history by dollar sales and November's best-selling game, and said it is now the best-selling game ever in US dollar sales on both PlayStation 5 and Xbox Series X|S. Total US spending on games, hardware and accessories hit a November record of $7.14 billion, up 31% year on year, beating the previous November high of $6.97 billion set in 2020; GTA VI and The Legend of Zelda: Ocarina of Time (No. 2 on the November chart) drove the rise. The $7.14 billion is the whole US market, not GTA VI's revenue; Circana did not publish GTA VI's own unit or dollar total."
+    say:
+      - "According to Circana, GTA 6 is the biggest video game launch in US history by dollar sales."
+      - "Circana says it's now the best-selling game ever on both PS5 and Xbox Series in the US, by dollar sales."
+      - "US gamers spent a record 7.14 billion dollars on games and hardware in November, up 31%."
+      - "That's the whole market, not just GTA 6. Circana didn't publish GTA 6's own total."
+      - "The old November record was 6.97 billion dollars, set in 2020."
+      - "Ocarina of Time was No. 2 on Circana's November chart."
+    status: confirmed
+    attribution: Circana
+    category: sales
+    as_of: 2026-12-17        # Circana's tracking month ran Nov 1-28, so GTA VI had about 10 days in it. Year-to-date ranking reported inconsistently — don't use. Don't call $7.14B GTA VI's sales.
+    recheck_days: 60
+    sources:
+      - url: https://seekingalpha.com/news/4683945-gta-vi-leads-record-month-for-us-video-game-spending-circana-reports
+        publisher: Seeking Alpha
+        date: 2026-12-17
+      - url: https://www.invenglobal.com/articles/30158/gta-vi-delivers-the-biggest-video-game-launch-in-us-history-says-circana
+        publisher: Inven Global
+      - url: https://www.gtaboom.com/gta-6-saved-the-industry-for-one-record-breaking-month-a46e
+        publisher: GTA BOOM
+      - url: https://windowsforum.com/news/gta-vi-sets-us-launch-revenue-record-tops-lifetime-ps5-and-xbox-series-sales.457423/
+        publisher: WindowsForum
+      - url: https://gta6.house/news/gta-6-circana-november-2026-us-sales-record
+        publisher: gta6.house
+
+  - id: gta6_china_livestreams_removed
+    claim: "Analyst firm Niko Partners reported (December 2026) that GTA VI livestreams were removed from major Chinese platforms, including Bilibili, Douyin, Huya, Douyu and Xiaohongshu (RedNote), starting December 12, 2026. GTA VI has no official publishing licence in mainland China, and Niko pointed to a 2022 rule against streaming unlicensed games; Huya said it prohibits GTA VI streams because the game lacks a mainland licence. No official reason was given for the timing; Niko noted it came after players found a Taiwan flag in the game. Some streams and clips still slip through using workaround keywords."
+    say:
+      - "According to Niko Partners, GTA 6 streams started vanishing from Chinese platforms on December 12th."
+      - "That includes Bilibili, Douyin, Huya, Douyu and Xiaohongshu."
+      - "GTA 6 has no official licence in mainland China, and streaming unlicensed games falls under a 2022 rule."
+      - "No official reason was given for the timing."
+      - "Niko Partners says some streams still slip through with workaround keywords."
+    status: confirmed
+    attribution: Niko Partners
+    category: culture
+    as_of: 2026-12-17        # platform lists vary slightly (some add Kuaishou) — use Niko's five. Taiwan-flag link is Niko's observation, not an official reason; don't present it as the cause. Niko's China sales estimate varies by outlet — don't use.
+    recheck_days: 30
+    sources:
+      - url: https://nikopartners.com/niko-analysis-grand-theft-auto-vi-broadcasts-removed-from-chinese-livestreaming-platforms/
+        publisher: Niko Partners
+      - url: https://www.breitbart.com/tech/2026/12/16/livestreams-gta6-vanish-china-after-taiwan-flag-discovered-game/
+        publisher: Breitbart
+        date: 2026-12-16
+      - url: https://vandal.elespanol.com/noticia/2026351039/china-endurece-las-restricciones-a-gta-6-y-una-polemica-por-la-bandera-de-taiwan-podria-ser-el-motivo
+        publisher: Vandal
+      - url: https://powerupgaming.co.uk/2026/12/17/gta-6-livestreams-banned-across-major-chinese-platforms/
+        publisher: Power Up Gaming
+        date: 2026-12-17

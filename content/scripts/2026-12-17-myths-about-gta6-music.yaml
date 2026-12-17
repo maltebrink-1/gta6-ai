@@ -1,0 +1,32 @@
+id: 2026-12-17-myths-about-gta6-music
+status: ready
+created: '2026-12-17'
+author: claude
+format: myth
+title: "Myths About GTA 6's Music, Busted"
+hook_text: YOU'VE GOT GTA 6 MUSIC WRONG
+theme: sunset_drive
+lines:
+- text: Three myths about GTA 6's music that just aren't true.
+  kind: hook
+- text: Myth one. Justice made GTA 6's album.
+  kind: question
+- text: No. The Album is 34 original tracks made with Atlantic Records. Justice made the separate score.
+  kind: claim
+  facts: [gta6_the_album, gta6_score_released]
+- text: Myth two. Game soundtracks have topped the Billboard 200 before.
+  kind: question
+  facts: [gta6_album_billboard_no1]
+- text: Never. GTA 6's album was the first video game soundtrack ever to hit number one there.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: stat, big: NO. 1, small: A BILLBOARD 200 FIRST}
+- text: Myth three. That's all the GTA 6 music coming.
+  kind: question
+- text: Wrong again. Rockstar's label CircoLoco Records announced a third album, Vice City Dreamin', due in March 2027.
+  kind: claim
+  facts: [vice_city_dreamin_album]
+- text: Which myth did you believe? Comment below and follow.
+  kind: cta
+description: "Three myths about GTA VI's music: Grand Theft Auto VI: The Album (34 original tracks with Atlantic Records) is separate from Justice's Original Score (released December 11, 2026); The Album was the first video game soundtrack ever to top the Billboard 200; and a third release, CircoLoco Records' Vice City Dreamin', is due in March 2027."
+tags: [GTA 6, GTA 6 music, GTA 6 soundtrack, Justice, Billboard 200, CircoLoco Records, GTA 6 myths, GTA VI]

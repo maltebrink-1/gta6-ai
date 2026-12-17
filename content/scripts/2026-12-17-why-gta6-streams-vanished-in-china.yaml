@@ -1,0 +1,37 @@
+id: 2026-12-17-why-gta6-streams-vanished-in-china
+status: ready
+created: '2026-12-17'
+author: claude
+format: explainer
+title: "Why GTA 6 Streams Vanished in China"
+hook_text: GTA 6 STREAMS JUST VANISHED
+theme: ocean_breeze
+lines:
+- text: GTA 6 streams just disappeared across China. Here's what we know.
+  kind: hook
+- text: According to Niko Partners, the streams started vanishing on December 12th.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+  card: {type: stat, big: DEC 12, small: STREAMS START VANISHING}
+- text: Niko Partners names Bilibili, Douyin, Huya, Douyu and Xiaohongshu.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+- text: The key detail? Niko Partners says GTA 6 has no official licence in mainland China.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+- text: And Niko Partners says a 2022 rule covers streaming unlicensed games.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+- text: No official reason was given for the timing, according to Niko Partners.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+- text: Niko Partners says some streams still slip through with workaround keywords.
+  kind: claim
+  facts: [gta6_china_livestreams_removed]
+- text: Earlier this month, Iraq's media regulator banned the game outright.
+  kind: claim
+  facts: [gta6_iraq_ban]
+- text: Should games need a licence to be streamed? Comment and follow.
+  kind: cta
+description: "Analyst firm Niko Partners reports that GTA VI livestreams started disappearing from Bilibili, Douyin, Huya, Douyu and Xiaohongshu on December 12, 2026. GTA VI has no official publishing licence in mainland China, and a 2022 rule covers streaming unlicensed games; no official reason was given for the timing. Separately, Iraq's media regulator banned the game on December 9, 2026."
+tags: [GTA 6, GTA 6 China, GTA 6 ban, Bilibili, Douyin, Niko Partners, GTA VI]
