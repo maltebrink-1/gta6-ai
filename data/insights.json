@@ -24,10 +24,10 @@
    "id": "2026-12-13-myths-about-where-gta6-takes-place",
    "title": "Myths About Where GTA 6 Really Takes Place",
    "views": 102,
-   "likes": 2,
+   "likes": 1,
    "comments": 0,
    "views_per_day": 68.0,
-   "engagement": 0.0196,
+   "engagement": 0.0098,
    "format": "myth",
    "theme": "ocean_breeze",
    "length": "medium (35-45 s)",
@@ -39,11 +39,11 @@
   {
    "id": "2026-12-13-gta6-album-vs-score",
    "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?",
-   "views": 95,
+   "views": 91,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 63.3,
-   "engagement": 0.0105,
+   "views_per_day": 60.7,
+   "engagement": 0.011,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -152,7 +152,7 @@
    "videos": 30,
    "median_views_per_day": 8.9,
    "vs_channel": 1.93,
-   "engagement": 0.0129
+   "engagement": 0.0109
   },
   {
    "name": "reviews",
@@ -194,7 +194,7 @@
    "videos": 16,
    "median_views_per_day": 2.8,
    "vs_channel": 0.61,
-   "engagement": 0.0083
+   "engagement": 0.0049
   },
   {
    "name": "culture",
@@ -231,21 +231,21 @@
    "videos": 2,
    "median_views_per_day": 39.6,
    "vs_channel": 8.61,
-   "engagement": 0.0098
+   "engagement": 0.0049
+  },
+  {
+   "name": "timeline",
+   "videos": 12,
+   "median_views_per_day": 6.8,
+   "vs_channel": 1.48,
+   "engagement": 0.0
   },
   {
    "name": "versus",
    "videos": 15,
    "median_views_per_day": 6.6,
    "vs_channel": 1.43,
-   "engagement": 0.0105
-  },
-  {
-   "name": "timeline",
-   "videos": 12,
-   "median_views_per_day": 6.5,
-   "vs_channel": 1.41,
-   "engagement": 0.0
+   "engagement": 0.011
   },
   {
    "name": "spotlight",
@@ -287,9 +287,9 @@
   {
    "name": "sunset_drive",
    "videos": 34,
-   "median_views_per_day": 7.1,
-   "vs_channel": 1.53,
-   "engagement": 0.0103
+   "median_views_per_day": 7.3,
+   "vs_channel": 1.6,
+   "engagement": 0.0106
   },
   {
    "name": "wanted_level",
@@ -343,5 +343,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, music and formats myth, timeline for 3 of 4 scripts; use the 4th for something new."
 }
