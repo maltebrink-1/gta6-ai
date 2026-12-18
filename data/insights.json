@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "published_videos": 107,
+ "published_videos": 111,
  "enough_data": true,
  "channel_median_views_per_day": 4.9,
  "top_videos": [
@@ -36,6 +36,22 @@
    ]
   },
   {
+   "id": "2026-12-14-gta6-music-from-trailer-to-trophy",
+   "title": "GTA 6's Music, From Trailer to Trophy",
+   "views": 72,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 48.0,
+   "engagement": 0.0139,
+   "format": "timeline",
+   "theme": "sunset_drive",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "awards",
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-22-lucia-a-first-for-gta",
    "title": "Why Lucia Is a First for GTA",
    "views": 1044,
@@ -52,28 +68,13 @@
    ]
   },
   {
-   "id": "2026-11-23-gta6-first-patch-qna",
-   "title": "GTA 6's First Patch Is Here: What Does It Fix?",
-   "views": 1015,
-   "likes": 14,
-   "comments": 0,
-   "views_per_day": 43.2,
-   "engagement": 0.0138,
-   "format": "qna",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "updates"
-   ]
-  },
-  {
    "id": "2026-12-13-myths-about-where-gta6-takes-place",
    "title": "Myths About Where GTA 6 Really Takes Place",
-   "views": 107,
-   "likes": 1,
+   "views": 111,
+   "likes": 2,
    "comments": 0,
-   "views_per_day": 42.8,
-   "engagement": 0.0093,
+   "views_per_day": 44.4,
+   "engagement": 0.018,
    "format": "myth",
    "theme": "ocean_breeze",
    "length": "medium (35-45 s)",
@@ -116,32 +117,32 @@
    ]
   },
   {
-   "id": "2026-11-25-gta6-car-theft-old-vs-new",
-   "title": "Old GTA vs GTA 6: Stealing a Car Just Got Harder",
-   "views": 3,
+   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
+   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 0.1,
+   "views_per_day": 0.0,
    "engagement": 0.0,
-   "format": "versus",
-   "theme": "swamp_glow",
-   "length": "medium (35-45 s)",
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
    "topics": [
-    "world"
+    "music"
    ]
   }
  ],
  "topics": [
   {
    "name": "awards",
-   "videos": 21,
+   "videos": 23,
    "median_views_per_day": 10.6,
    "vs_channel": 2.16,
    "engagement": 0.0
   },
   {
    "name": "music",
-   "videos": 19,
+   "videos": 21,
    "median_views_per_day": 9.2,
    "vs_channel": 1.88,
    "engagement": 0.0066
@@ -151,21 +152,14 @@
    "videos": 30,
    "median_views_per_day": 7.4,
    "vs_channel": 1.52,
-   "engagement": 0.0109
+   "engagement": 0.0129
   },
   {
    "name": "reviews",
-   "videos": 11,
-   "median_views_per_day": 6.3,
-   "vs_channel": 1.29,
-   "engagement": 0.0201
-  },
-  {
-   "name": "characters",
-   "videos": 26,
-   "median_views_per_day": 5.2,
-   "vs_channel": 1.05,
-   "engagement": 0.0163
+   "videos": 12,
+   "median_views_per_day": 5.7,
+   "vs_channel": 1.16,
+   "engagement": 0.0187
   },
   {
    "name": "trailers",
@@ -173,6 +167,13 @@
    "median_views_per_day": 5.2,
    "vs_channel": 1.06,
    "engagement": 0.0101
+  },
+  {
+   "name": "characters",
+   "videos": 27,
+   "median_views_per_day": 5.0,
+   "vs_channel": 1.02,
+   "engagement": 0.0143
   },
   {
    "name": "release",
@@ -200,7 +201,7 @@
    "videos": 16,
    "median_views_per_day": 2.6,
    "vs_channel": 0.53,
-   "engagement": 0.0046
+   "engagement": 0.0083
   },
   {
    "name": "culture",
@@ -228,30 +229,23 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 25.7,
-   "vs_channel": 5.24,
-   "engagement": 0.0046
-  },
-  {
-   "name": "versus",
-   "videos": 15,
-   "median_views_per_day": 10.0,
-   "vs_channel": 2.04,
-   "engagement": 0.0097
+   "median_views_per_day": 26.5,
+   "vs_channel": 5.41,
+   "engagement": 0.009
   },
   {
    "name": "timeline",
-   "videos": 12,
-   "median_views_per_day": 7.8,
-   "vs_channel": 1.58,
-   "engagement": 0.005
+   "videos": 13,
+   "median_views_per_day": 10.6,
+   "vs_channel": 2.16,
+   "engagement": 0.0101
   },
   {
-   "name": "spotlight",
-   "videos": 25,
-   "median_views_per_day": 5.3,
-   "vs_channel": 1.08,
-   "engagement": 0.0022
+   "name": "versus",
+   "videos": 16,
+   "median_views_per_day": 9.8,
+   "vs_channel": 2.0,
+   "engagement": 0.0095
   },
   {
    "name": "qna",
@@ -259,6 +253,13 @@
    "median_views_per_day": 5.1,
    "vs_channel": 1.04,
    "engagement": 0.0046
+  },
+  {
+   "name": "spotlight",
+   "videos": 27,
+   "median_views_per_day": 4.3,
+   "vs_channel": 0.88,
+   "engagement": 0.0
   },
   {
    "name": "list",
@@ -284,18 +285,18 @@
  ],
  "themes": [
   {
-   "name": "sunset_drive",
-   "videos": 34,
-   "median_views_per_day": 7.5,
-   "vs_channel": 1.54,
-   "engagement": 0.0106
-  },
-  {
    "name": "wanted_level",
-   "videos": 26,
+   "videos": 28,
    "median_views_per_day": 6.3,
    "vs_channel": 1.3,
    "engagement": 0.0
+  },
+  {
+   "name": "sunset_drive",
+   "videos": 36,
+   "median_views_per_day": 5.8,
+   "vs_channel": 1.17,
+   "engagement": 0.0098
   },
   {
    "name": "ocean_breeze",
@@ -322,17 +323,17 @@
  "lengths": [
   {
    "name": "short (<35 s)",
-   "videos": 24,
-   "median_views_per_day": 12.3,
-   "vs_channel": 2.51,
-   "engagement": 0.0049
+   "videos": 27,
+   "median_views_per_day": 10.6,
+   "vs_channel": 2.16,
+   "engagement": 0.0041
   },
   {
    "name": "medium (35-45 s)",
-   "videos": 77,
-   "median_views_per_day": 4.3,
-   "vs_channel": 0.88,
-   "engagement": 0.0069
+   "videos": 78,
+   "median_views_per_day": 4.2,
+   "vs_channel": 0.86,
+   "engagement": 0.0067
   },
   {
    "name": "long (>45 s)",
@@ -342,5 +343,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, music and formats myth, timeline for 3 of 4 scripts; use the 4th for something new."
 }
