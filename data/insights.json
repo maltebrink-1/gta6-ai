@@ -67,18 +67,18 @@
    ]
   },
   {
-   "id": "2026-11-19-meet-lucia-and-jason",
-   "title": "Meet Lucia & Jason: GTA 6's Criminal Duo",
-   "views": 1131,
-   "likes": 27,
-   "comments": 3,
-   "views_per_day": 42.7,
-   "engagement": 0.0265,
-   "format": "spotlight",
+   "id": "2026-12-13-myths-about-where-gta6-takes-place",
+   "title": "Myths About Where GTA 6 Really Takes Place",
+   "views": 107,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 42.8,
+   "engagement": 0.0093,
+   "format": "myth",
    "theme": "ocean_breeze",
-   "length": "short (<35 s)",
+   "length": "medium (35-45 s)",
    "topics": [
-    "characters",
+    "history",
     "world"
    ]
   }
@@ -144,7 +144,7 @@
    "videos": 19,
    "median_views_per_day": 9.2,
    "vs_channel": 1.88,
-   "engagement": 0.0041
+   "engagement": 0.0066
   },
   {
    "name": "history",
@@ -200,7 +200,7 @@
    "videos": 16,
    "median_views_per_day": 2.6,
    "vs_channel": 0.53,
-   "engagement": 0.0048
+   "engagement": 0.0046
   },
   {
    "name": "culture",
@@ -228,15 +228,15 @@
   {
    "name": "myth",
    "videos": 2,
-   "median_views_per_day": 25.1,
-   "vs_channel": 5.12,
-   "engagement": 0.0048
+   "median_views_per_day": 25.7,
+   "vs_channel": 5.24,
+   "engagement": 0.0046
   },
   {
    "name": "versus",
    "videos": 15,
-   "median_views_per_day": 8.7,
-   "vs_channel": 1.78,
+   "median_views_per_day": 10.0,
+   "vs_channel": 2.04,
    "engagement": 0.0097
   },
   {
@@ -244,7 +244,7 @@
    "videos": 12,
    "median_views_per_day": 7.8,
    "vs_channel": 1.58,
-   "engagement": 0.0
+   "engagement": 0.005
   },
   {
    "name": "spotlight",
@@ -254,18 +254,18 @@
    "engagement": 0.0022
   },
   {
+   "name": "qna",
+   "videos": 12,
+   "median_views_per_day": 5.1,
+   "vs_channel": 1.04,
+   "engagement": 0.0046
+  },
+  {
    "name": "list",
    "videos": 22,
    "median_views_per_day": 4.2,
    "vs_channel": 0.85,
    "engagement": 0.012
-  },
-  {
-   "name": "qna",
-   "videos": 12,
-   "median_views_per_day": 4.0,
-   "vs_channel": 0.81,
-   "engagement": 0.0046
   },
   {
    "name": "explainer",
@@ -288,7 +288,7 @@
    "videos": 34,
    "median_views_per_day": 7.5,
    "vs_channel": 1.54,
-   "engagement": 0.0099
+   "engagement": 0.0106
   },
   {
    "name": "wanted_level",
@@ -332,7 +332,7 @@
    "videos": 77,
    "median_views_per_day": 4.3,
    "vs_channel": 0.88,
-   "engagement": 0.0066
+   "engagement": 0.0069
   },
   {
    "name": "long (>45 s)",
