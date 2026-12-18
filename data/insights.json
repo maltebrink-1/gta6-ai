@@ -7,11 +7,11 @@
   {
    "id": "2026-12-14-gta6-music-from-trailer-to-trophy",
    "title": "GTA 6's Music, From Trailer to Trophy",
-   "views": 107,
+   "views": 113,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 71.3,
-   "engagement": 0.0093,
+   "views_per_day": 75.3,
+   "engagement": 0.0088,
    "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -37,6 +37,36 @@
    ]
   },
   {
+   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
+   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
+   "views": 63,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 63.0,
+   "engagement": 0.0,
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-15-every-gta6-album-date-by-date",
+   "title": "Every GTA 6 Album, Date by Date",
+   "views": 59,
+   "likes": 1,
+   "comments": 1,
+   "views_per_day": 59.0,
+   "engagement": 0.0339,
+   "format": "timeline",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -49,37 +79,6 @@
    "length": "short (<35 s)",
    "topics": [
     "music"
-   ]
-  },
-  {
-   "id": "2026-12-15-every-gta6-album-date-by-date",
-   "title": "Every GTA 6 Album, Date by Date",
-   "views": 50,
-   "likes": 1,
-   "comments": 1,
-   "views_per_day": 50.0,
-   "engagement": 0.04,
-   "format": "timeline",
-   "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "music"
-   ]
-  },
-  {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1044,
-   "likes": 19,
-   "comments": 0,
-   "views_per_day": 44.4,
-   "engagement": 0.0182,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "characters",
-    "history"
    ]
   }
  ],
@@ -149,8 +148,8 @@
   {
    "name": "reviews",
    "videos": 12,
-   "median_views_per_day": 7.7,
-   "vs_channel": 1.47,
+   "median_views_per_day": 8.4,
+   "vs_channel": 1.62,
    "engagement": 0.0187
   },
   {
@@ -235,8 +234,8 @@
   {
    "name": "versus",
    "videos": 16,
-   "median_views_per_day": 11.5,
-   "vs_channel": 2.21,
+   "median_views_per_day": 12.8,
+   "vs_channel": 2.46,
    "engagement": 0.0095
   },
   {
@@ -244,7 +243,7 @@
    "videos": 13,
    "median_views_per_day": 10.6,
    "vs_channel": 2.04,
-   "engagement": 0.0093
+   "engagement": 0.0088
   },
   {
    "name": "spotlight",
@@ -286,8 +285,8 @@
   {
    "name": "sunset_drive",
    "videos": 36,
-   "median_views_per_day": 8.8,
-   "vs_channel": 1.7,
+   "median_views_per_day": 9.8,
+   "vs_channel": 1.89,
    "engagement": 0.0095
   },
   {
