@@ -1,0 +1,37 @@
+id: 2026-12-19-justice-2011-peak-vs-gta6-score
+status: ready
+created: '2026-12-19'
+author: claude
+format: versus
+title: "Justice's 2011 Peak vs Their GTA 6 Score"
+hook_text: JUSTICE 2011 VS GTA 6
+theme: sunset_drive
+lines:
+- text: Justice's biggest Australian chart moment? It came from GTA 6.
+  kind: hook
+- text: In 2011, Audio, Video, Disco peaked at number 18 in Australia, according to Billboard.
+  kind: claim
+  facts: [justice_score_aria_debut]
+  card: {type: stat, big: NO. 18, small: 2011 · AUDIO, VIDEO, DISCO}
+- text: In 2026, their GTA 6 score debuted at number 4, Billboard reports.
+  kind: claim
+  facts: [justice_score_aria_debut]
+  card: {type: stat, big: NO. 4, small: GTA 6 SCORE · ARIA ALBUMS}
+- text: Billboard says it was the week's highest debut, and the best-selling vinyl.
+  kind: claim
+  facts: [justice_score_aria_debut]
+- text: So Billboard calls it Justice's best ever chart showing in Australia.
+  kind: claim
+  facts: [justice_score_aria_debut]
+- text: And it's massive. Justice says they made more music for GTA 6 than in their whole 25-year career.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: Rockstar says the score has 30 tracks, plus digital bonus tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+- text: A game score beating a classic album? That's a wild flex.
+  kind: opinion
+- text: Which Justice era wins for you? Comment and follow.
+  kind: cta
+description: "Justice's chart history in Australia, then and now: according to Billboard, the duo's 2011 album Audio, Video, Disco peaked at No. 18 on the ARIA Albums Chart, while their Grand Theft Auto VI: Original Score debuted at No. 4 on the chart published December 18, 2026 — the week's top debut, the best-selling vinyl and Justice's career-best Australian showing. Justice say they made more music for GTA VI than in 25 years of their career; Rockstar lists 30 tracks plus digital bonus tracks."
+tags: [GTA 6, GTA 6 music, Justice, GTA 6 score, ARIA chart, Audio Video Disco, GTA VI]

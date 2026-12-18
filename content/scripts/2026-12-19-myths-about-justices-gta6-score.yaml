@@ -1,0 +1,38 @@
+id: 2026-12-19-myths-about-justices-gta6-score
+status: ready
+created: '2026-12-19'
+author: claude
+format: myth
+title: "Myths About Justice's GTA 6 Score, Busted"
+hook_text: JUSTICE'S GTA 6 SCORE MYTHS
+theme: sunset_drive
+lines:
+- text: Three myths about Justice's GTA 6 score, busted.
+  kind: hook
+- text: Myth one. It's just a short game soundtrack.
+  kind: question
+- text: Nope. Rockstar says it has 30 tracks, plus digital bonus tracks.
+  kind: claim
+  facts: [gta6_justice_score]
+  card: {type: stat, big: '30', small: TRACKS · PER ROCKSTAR}
+- text: And Justice says they made more music for GTA 6 than in their whole 25-year career.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: Myth two. Nobody buys game scores.
+  kind: question
+- text: According to Billboard, it just debuted at number 4 on Australia's ARIA Albums Chart.
+  kind: claim
+  facts: [justice_score_aria_debut]
+  card: {type: stat, big: NO. 4, small: ARIA ALBUMS CHART}
+- text: Billboard says that's Justice's best ever chart showing in Australia.
+  kind: claim
+  facts: [justice_score_aria_debut]
+- text: Myth three. Justice will score more games now.
+  kind: question
+- text: Don't count on it. Justice says this is probably the first and last game score they'll ever do.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: Which myth fooled you? Comment below and follow.
+  kind: cta
+description: "Three myths about Justice's Grand Theft Auto VI: Original Score: Rockstar lists 30 tracks plus digital bonus tracks, and Justice say they made more music for GTA VI than in 25 years of their career; according to Billboard the score debuted at No. 4 on Australia's ARIA Albums Chart (December 18, 2026), Justice's career-best showing there; and Justice say it is probably the first and last game score they will ever do."
+tags: [GTA 6, GTA 6 music, Justice, GTA 6 score, GTA 6 myths, ARIA chart, GTA VI]

@@ -2388,3 +2388,50 @@ facts:
       - url: https://powerupgaming.co.uk/2026/12/17/gta-6-livestreams-banned-across-major-chinese-platforms/
         publisher: Power Up Gaming
         date: 2026-12-17
+
+  - id: justice_score_aria_debut
+    claim: "According to Billboard, Justice's Grand Theft Auto VI: Original Score debuted at No. 4 on Australia's ARIA Albums Chart published December 18, 2026, the week's highest debut and best-selling vinyl. Billboard says it is Justice's career-best chart showing in Australia, beating the No. 18 peak of their 2011 album Audio, Video, Disco."
+    say:
+      - "According to Billboard, Justice's GTA 6 score just debuted at number 4 on Australia's ARIA Albums Chart."
+      - "Billboard says it was the highest new entry of the week."
+      - "Billboard says that's Justice's best ever chart showing in Australia."
+      - "Their old Australian peak was number 18, with Audio, Video, Disco in 2011, according to Billboard."
+    status: reported
+    attribution: Billboard
+    category: music
+    as_of: 2026-12-19        # single reputable source (Billboard chart report, syndicated on Yahoo — same story, not independent). Wikipedia's score page also lists ARIA peak 4. ARIA site not reachable from this session.
+    recheck_days: 30
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/
+        publisher: Billboard
+        date: 2026-12-18
+      - url: https://www.yahoo.com/entertainment/music/new-albums/articles/justice-bags-top-debut-aria-071329742.html
+        publisher: Yahoo Entertainment (Billboard syndication)
+        date: 2026-12-18
+      - url: https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI:_Original_Score
+        publisher: Wikipedia
+
+  - id: ons_uk_retail_nov_2026
+    claim: "The UK's Office for National Statistics reported on December 18, 2026 that Great Britain's retail sales volumes rose 0.3% in November 2026, while economists had expected a fall. The ONS linked part of the rise to strong demand for games and consoles after Grand Theft Auto VI launched on November 19. Over the three months to November, sales volumes rose only 0.1%."
+    say:
+      - "Britain's official statisticians say retail sales rose 0.3 percent in November."
+      - "Economists had expected a fall."
+      - "The ONS pointed to strong demand for games and consoles after GTA 6 launched."
+      - "Over three months, sales grew just 0.1 percent, so it's a small bump, not a boom."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-19        # the expected figure varies by outlet (-0.2% Reuters poll vs -0.3%) — don't quote it. Don't say GTA VI alone caused the rise: fuel, non-food stores and Black Friday also contributed.
+    recheck_days: 60
+    sources:
+      - url: https://stockanalysis.com/news/uk-retail-sales-november-2026/
+        publisher: Stock Analysis (Reuters wire)
+        date: 2026-12-18
+      - url: https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/
+        publisher: Global Banking & Finance Review
+        date: 2026-12-18
+      - url: https://www.archyde.com/uk-retail-sales-rose-0-3-in-november-beating-forecasts/
+        publisher: Archyde
+        date: 2026-12-18
+      - url: https://the-european.eu/story-71354/grand-theft-auto-vi-helps-drive-surprise-rise-in-british-retail-sales.html
+        publisher: The European Magazine
+        date: 2026-12-18

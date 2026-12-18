@@ -1,0 +1,40 @@
+id: 2026-12-19-gta6-music-on-australias-charts-date-by-date
+status: ready
+created: '2026-12-19'
+author: claude
+format: timeline
+title: "GTA 6's Music on Australia's Charts, Date by Date"
+hook_text: GTA 6 TAKES OVER AUSTRALIA
+theme: wanted_level
+lines:
+- text: GTA 6's music keeps climbing Australia's charts. Here's every step.
+  kind: hook
+- text: October 15th. Flower in a Hurricane drops with GTA 6's launch trailer.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+  card: {type: date, big: OCT 15, small: FLOWER IN A HURRICANE}
+- text: It's Justice, featuring Tame Impala, SZA and King Gizzard and the Lizard Wizard.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+- text: November 27th. GTA 6's album debuts at number one on Australia's ARIA Albums Chart.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+  card: {type: date, big: NOV 27, small: ALBUM DEBUTS AT NO. 1}
+- text: It's the first soundtrack to top that chart in 2026.
+  kind: claim
+  facts: [gta6_album_aria_no1]
+- text: December 11th. Justice's original score comes out.
+  kind: claim
+  facts: [gta6_score_released]
+  card: {type: date, big: DEC 11, small: JUSTICE SCORE}
+- text: December 18th. According to Billboard, the score debuts at number 4 on the same chart.
+  kind: claim
+  facts: [justice_score_aria_debut]
+  card: {type: date, big: DEC 18, small: SCORE DEBUTS AT NO. 4}
+- text: Billboard says that beats Justice's old Australian peak of number 18, from 2011.
+  kind: claim
+  facts: [justice_score_aria_debut]
+- text: Is Australia GTA 6's biggest music fan? Comment and follow.
+  kind: cta
+description: "GTA VI's music on Australia's ARIA charts in order: 'Flower in a Hurricane' (Justice featuring Tame Impala, SZA and King Gizzard & the Lizard Wizard) arrived October 15, 2026 with the launch trailer; Grand Theft Auto VI: The Album debuted at No. 1 on the ARIA Albums Chart published November 27, the first soundtrack to top it in 2026; Justice's Original Score came out December 11; and, according to Billboard, it debuted at No. 4 on December 18, beating Justice's previous Australian peak of No. 18 (Audio, Video, Disco, 2011)."
+tags: [GTA 6, GTA 6 music, GTA 6 album, Justice, ARIA chart, Australia, GTA VI]
