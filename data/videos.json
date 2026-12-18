@@ -4506,6 +4506,171 @@
       "theme": "neon_night",
       "title": "Can a GTA 6 Achievement Get You Suspended on Xbox?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-15-every-gta6-album-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-18T10:43:14+00:00",
+      "duration": 33.06,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_the_album",
+        "gta6_score_released",
+        "vice_city_dreamin_album",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "timeline",
+      "id": "2026-12-15-every-gta6-album-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "wpnKnwdyjG4",
+          "privacy": "public",
+          "published_at": "2026-12-18T10:48:47+00:00",
+          "url": "https://youtube.com/shorts/wpnKnwdyjG4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 88.3,
+      "rendered_at": "2026-12-18T10:43:14+00:00",
+      "review": {
+        "decision": null,
+        "issue": 108,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-every-gta6-album-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-every-gta6-album-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-15-every-gta6-album-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Every GTA 6 Album, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-15-gta6-third-album-vice-city-dreamin": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-18T10:45:03+00:00",
+      "duration": 32.15,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_no1",
+        "vice_city_dreamin_album"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
+      "platforms": {
+        "youtube": {
+          "id": "xnOd8Mpzqoo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-18T10:48:49+00:00",
+          "scheduled_for": "2026-12-18T11:18:47Z",
+          "url": "https://youtube.com/shorts/xnOd8Mpzqoo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 100.2,
+      "rendered_at": "2026-12-18T10:45:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 109,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-gta6-third-album-vice-city-dreamin-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-gta6-third-album-vice-city-dreamin.mp4"
+      },
+      "script": "content/scripts/2026-12-15-gta6-third-album-vice-city-dreamin.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-15-the-1998-game-that-keeps-beating-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-18T10:47:07+00:00",
+      "duration": 36.48,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_metacritic_ocarina_retakes_top",
+        "gta6_metacritic_99",
+        "gta6_metacritic_ps5_98",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-15-the-1998-game-that-keeps-beating-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "Pbcsq7TanUw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-18T10:48:52+00:00",
+          "scheduled_for": "2026-12-18T11:48:47Z",
+          "url": "https://youtube.com/shorts/Pbcsq7TanUw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 116.4,
+      "rendered_at": "2026-12-18T10:47:07+00:00",
+      "review": {
+        "decision": null,
+        "issue": 110,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-the-1998-game-that-keeps-beating-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-15-the-1998-game-that-keeps-beating-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-15-the-1998-game-that-keeps-beating-gta6.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "The 1998 Game That Keeps Beating GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-16-four-gta6-actors-nominated-in-new-york": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-18T10:48:40+00:00",
+      "duration": 33.86,
+      "engine": "kokoro",
+      "fact_ids": [
+        "nyga_2027_gta6_nominations",
+        "gta6_lead_actors",
+        "tga_2026_gta6_wins",
+        "stephen_root_brian_heder"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-16-four-gta6-actors-nominated-in-new-york",
+      "platforms": {
+        "youtube": {
+          "id": "yA36HGi-uCQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-18T10:48:54+00:00",
+          "scheduled_for": "2026-12-18T12:18:47Z",
+          "url": "https://youtube.com/shorts/yA36HGi-uCQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 85.6,
+      "rendered_at": "2026-12-18T10:48:40+00:00",
+      "review": {
+        "decision": null,
+        "issue": 111,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-16-four-gta6-actors-nominated-in-new-york-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-16-four-gta6-actors-nominated-in-new-york.mp4"
+      },
+      "script": "content/scripts/2026-12-16-four-gta6-actors-nominated-in-new-york.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Four GTA 6 Actors Just Got Nominated in New York",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
