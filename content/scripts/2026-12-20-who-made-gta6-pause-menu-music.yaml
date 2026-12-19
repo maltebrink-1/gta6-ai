@@ -1,0 +1,34 @@
+id: 2026-12-20-who-made-gta6-pause-menu-music
+status: ready
+created: '2026-12-20'
+author: claude
+format: spotlight
+title: "Who Made GTA 6's Pause Menu Music?"
+hook_text: WHO MADE THE PAUSE MUSIC?
+theme: sunset_drive
+lines:
+- text: You've heard this every time you pause GTA 6. Who made it?
+  kind: hook
+- text: The track is called Welcome to Leonida.
+  kind: claim
+  facts: [overmono_pause_music]
+  card: {type: text, big: WELCOME TO LEONIDA, small: GTA 6 PAUSE MENU}
+- text: It's by Overmono, a Welsh duo made up of brothers Tom and Ed Russell.
+  kind: claim
+  facts: [overmono_pause_music]
+- text: Overmono say Rockstar reached out after their 2023 debut album, Good Lies.
+  kind: claim
+  facts: [overmono_50_tracks]
+- text: And Overmono say they worked on around 50 tracks for GTA 6, over about three and a half years.
+  kind: claim
+  facts: [overmono_50_tracks]
+  card: {type: stat, big: '~50', small: TRACKS · PER OVERMONO}
+- text: On November 23rd, Welcome to Leonida landed on the deluxe edition of GTA 6's album.
+  kind: claim
+  facts: [gta6_album_deluxe]
+- text: Pause music this good? Honestly, I leave the menu open.
+  kind: opinion
+- text: Do you sit on the pause screen too? Comment and follow.
+  kind: cta
+description: "GTA VI's pause-menu track 'Welcome to Leonida' is by Overmono, the Welsh electronic duo of brothers Tom and Ed Russell. In December 2026 interviews (Dazed, Mixmag, BBC News) the duo said Rockstar approached them after their 2023 debut album Good Lies and that they worked on around 50 tracks over about three and a half years. 'Welcome to Leonida' was released on the deluxe edition of Grand Theft Auto VI: The Album on November 23, 2026."
+tags: [GTA 6, GTA 6 music, GTA 6 pause menu, Overmono, Welcome to Leonida, GTA 6 soundtrack, GTA VI]

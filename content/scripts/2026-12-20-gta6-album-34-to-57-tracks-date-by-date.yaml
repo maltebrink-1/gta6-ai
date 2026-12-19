@@ -1,0 +1,38 @@
+id: 2026-12-20-gta6-album-34-to-57-tracks-date-by-date
+status: ready
+created: '2026-12-20'
+author: claude
+format: timeline
+title: "GTA 6's Album Went From 34 Tracks to 57, Date by Date"
+hook_text: 34 TRACKS TO 57
+theme: wanted_level
+lines:
+- text: GTA 6's album quietly grew from 34 tracks to 57. Here's how.
+  kind: hook
+  facts: [gta6_the_album, gta6_album_deluxe]
+- text: October 15th. Flower in a Hurricane by Justice drops with the launch trailer.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+  card: {type: date, big: OCT 15, small: FIRST SINGLE}
+- text: Around launch, The Album arrives with 34 original tracks.
+  kind: claim
+  facts: [gta6_the_album]
+  card: {type: stat, big: '34', small: ORIGINAL TRACKS}
+- text: November 23rd. A deluxe edition adds 23 bonus tracks, for 57 in total.
+  kind: claim
+  facts: [gta6_album_deluxe]
+  card: {type: date, big: NOV 23, small: 57 TRACKS}
+- text: Five of them are by Overmono, including the pause music, Welcome to Leonida.
+  kind: claim
+  facts: [gta6_album_deluxe, overmono_pause_music]
+- text: Chart dated December 5th. It's the first video game soundtrack ever to top the Billboard 200.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: date, big: DEC 5, small: BILLBOARD NO. 1}
+- text: A week later, it holds number one again.
+  kind: claim
+  facts: [gta6_album_billboard_week2]
+- text: Which bonus track should've been in the original? Comment and follow.
+  kind: cta
+description: "How Grand Theft Auto VI: The Album grew: 'Flower in a Hurricane' by Justice arrived on October 15, 2026 with the launch trailer; the 34-track album came out around the game's November launch; a deluxe edition on November 23 added 23 bonus tracks (57 in total), five of them by Overmono including the pause-menu track 'Welcome to Leonida'; it became the first video game soundtrack to top the Billboard 200 (chart dated December 5) and held No. 1 a second week (chart dated December 12)."
+tags: [GTA 6, GTA 6 music, GTA 6 album, GTA 6 deluxe album, Overmono, Billboard 200, GTA VI]

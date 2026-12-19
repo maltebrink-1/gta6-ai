@@ -573,7 +573,7 @@ facts:
       - "It adds exclusive premium vehicles, weapons and outfits for Jason and Lucia."
     status: official
     category: release
-    as_of: 2026-11-21
+    as_of: 2026-12-20        # re-verified 2026-12-20: still $99.99 / Standard $79.99, no price change reported (Tom's Guide, Windows Central, TechRadar)
     recheck_days: 30
     sources:
       - url: https://www.gematsu.com/2026/06/grand-theft-auto-vi-pricing-ultimate-edition-and-pre-order-bonuses-announced
@@ -2435,3 +2435,117 @@ facts:
       - url: https://the-european.eu/story-71354/grand-theft-auto-vi-helps-drive-surprise-rise-in-british-retail-sales.html
         publisher: The European Magazine
         date: 2026-12-18
+
+  # ── Added 2026-12-20 ───────────────────────────────────────────────────────
+  - id: gta6_album_deluxe
+    claim: "On November 23, 2026, four days after GTA VI launched, Rockstar and Atlantic Records released a deluxe edition of Grand Theft Auto VI: The Album that adds 23 bonus tracks to the 34-track standard album, for 57 tracks in total. Five of the bonus tracks are by the Welsh duo Overmono, ending with 'Welcome to Leonida'."
+    say:
+      - "On November 23rd, a deluxe edition of GTA 6's album added 23 bonus tracks."
+      - "That took it from 34 tracks to 57."
+      - "Five of the new tracks are by the Welsh duo Overmono."
+    status: confirmed
+    category: music
+    as_of: 2026-12-20        # an extra iTunes-only batch (Nov 24) is reported by one site only — don't count it
+    recheck_days: 120
+    sources:
+      - url: https://www.officialcharts.com/chart-news/gta-6-deluxe-album-travis-scott-slayyter-overmono-order/
+        publisher: Official Charts Company
+      - url: https://rombomagazine.com/gta-vi-album-adds-23-tracks-in-deluxe-edition-overmono-land-five/
+        publisher: ROMBO Magazine
+      - url: https://redxgame.com/blog/gta-6/gta-6-the-album-deluxe-edition-lands-with-23-bonus-tracks
+        publisher: RedXGame
+      - url: https://thegta6news.com/news/gta-6-the-album-deluxe-edition-tracklist
+        publisher: The GTA 6 News
+
+  - id: overmono_pause_music
+    claim: "GTA VI's pause-menu music, 'Welcome to Leonida', was made by Overmono, the Welsh electronic duo of brothers Tom and Ed Russell. Two existing Overmono tracks, 'Good Lies' and 'Even Angels Ghost', also play on the in-game station Stockyard FM."
+    say:
+      - "That pause-menu music in GTA 6? It's called Welcome to Leonida."
+      - "It's by Overmono, a Welsh duo made up of brothers Tom and Ed Russell."
+    status: confirmed
+    category: music
+    as_of: 2026-12-20
+    recheck_days: 180
+    sources:
+      - url: https://mixmag.net/feature/overmono-gta-vi-grand-theft-auto-pause-music-carly-rae-jepsen-leonida
+        publisher: Mixmag
+      - url: https://www.newsbytesapp.com/news/entertainment/welsh-electronic-duo-overmonos-gta-6-soundtrack-reaches-wider-audiences/tldr
+        publisher: NewsBytes (summarising BBC News)
+        date: 2026-12-19
+      - url: https://routenote.com/radar/who-made-the-gta-6-pause-music-overmonos-soundtrack-explained/
+        publisher: RouteNote
+      - url: https://thegta6news.com/news/gta-6-overmono-50-tracks-pause-menu-music
+        publisher: The GTA 6 News
+
+  - id: overmono_50_tracks
+    claim: "In December 2026 interviews (Dazed, Mixmag, BBC News), Overmono said they worked on around 50 tracks for GTA VI over about three and a half years, after Rockstar approached them following their 2023 debut album 'Good Lies'."
+    say:
+      - "Overmono say they worked on around 50 tracks for GTA 6."
+      - "They say it took about three and a half years."
+      - "Rockstar reached out after their 2023 debut album, Good Lies."
+    status: confirmed
+    attribution: Overmono
+    category: music
+    as_of: 2026-12-20        # outlets differ between "around 50" and "more than 50" — say "around 50"
+    recheck_days: 180
+    sources:
+      - url: https://www.dazeddigital.com/music/article/71501/1/electronic-duo-overmono-score-gtavi-producing-pure-devotion-bacardi-a-cold-wall
+        publisher: Dazed
+        date: 2026-12-17
+      - url: https://mixmag.net/feature/overmono-gta-vi-grand-theft-auto-pause-music-carly-rae-jepsen-leonida
+        publisher: Mixmag
+      - url: https://games.gg/news/grand-theft-auto-6-overmono-songs/
+        publisher: games.gg
+      - url: https://www.newsbytesapp.com/news/entertainment/welsh-electronic-duo-overmonos-gta-6-soundtrack-reaches-wider-audiences/tldr
+        publisher: NewsBytes (summarising BBC News)
+
+  - id: overmono_justice_split
+    claim: "According to Mixmag, Justice wrote GTA VI's music for the big action sequences, while Overmono worked on the game's stripped-back, emotional material."
+    say:
+      - "According to Mixmag, Justice took the big action scenes."
+      - "Overmono took the quieter, emotional moments."
+    status: reported
+    attribution: Mixmag
+    category: music
+    as_of: 2026-12-20
+    recheck_days: 180
+    sources:
+      - url: https://mixmag.net/feature/overmono-gta-vi-grand-theft-auto-pause-music-carly-rae-jepsen-leonida
+        publisher: Mixmag
+      - url: https://games.gg/news/grand-theft-auto-6-overmono-songs/
+        publisher: games.gg
+
+  - id: sideshow_gta6_figures
+    claim: "On December 17, 2026, Sideshow Collectibles announced a partnership with Rockstar Games to make official sixth-scale (1:6) Grand Theft Auto VI figures. Sideshow has not yet revealed which characters, prices or release dates; its page only invites fans to sign up for updates."
+    say:
+      - "Sideshow just announced official GTA 6 figures with Rockstar."
+      - "They're sixth scale, so one sixth of life size."
+      - "But no characters, prices or release dates have been revealed yet."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-20        # fan pages guessing Jason and Lucia are speculation — don't name characters
+    recheck_days: 30
+    sources:
+      - url: https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/
+        publisher: Insider Gaming
+      - url: https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe
+        publisher: GTA BOOM
+      - url: https://aroundprague.cz/en/news/us/gta-6-figures-are-coming-what-rockstar-and-sideshow-have-confirmed-so-far
+        publisher: Around Prague
+
+  - id: gta6_goodtime_state_box
+    claim: "Rockstar's 'The Goodtime State – Vice City Collection' is a $399.99 box of 11 pieces of GTA VI-inspired merchandise sold through the Rockstar Store. It does not include a copy of the game."
+    say:
+      - "Rockstar already sells a $399.99 GTA 6 collector's box."
+      - "It has 11 pieces of merch, but no copy of the game."
+    status: official
+    category: culture
+    as_of: 2026-12-20
+    recheck_days: 60
+    sources:
+      - url: https://www.gematsu.com/2026/09/grand-theft-auto-vi-the-goodtime-state-vice-city-collection-collectible-set-announced
+        publisher: Gematsu (reporting Rockstar's announcement)
+      - url: https://techradar.com/gaming/gta-6-gets-a-vice-city-collection-box-set-for-super-fans-but-its-usd399-and-doesnt-even-come-with-the-game
+        publisher: TechRadar
+      - url: https://www.psu.com/news/grand-theft-auto-vi-the-goodtime-state-vice-city-collection-costs-400-and-doesnt-include-the-game/
+        publisher: PSU

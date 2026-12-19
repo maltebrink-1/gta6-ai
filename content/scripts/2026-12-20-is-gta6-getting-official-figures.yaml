@@ -1,0 +1,39 @@
+id: 2026-12-20-is-gta6-getting-official-figures
+status: ready
+created: '2026-12-20'
+author: claude
+format: qna
+title: "Is GTA 6 Getting Official Figures?"
+hook_text: OFFICIAL GTA 6 FIGURES?
+theme: ocean_breeze
+lines:
+- text: GTA 6 figures are coming. So what do we know?
+  kind: hook
+  facts: [sideshow_gta6_figures]
+- text: Who's making them?
+  kind: question
+- text: On December 17th, Sideshow announced a partnership with Rockstar for official GTA 6 figures.
+  kind: claim
+  facts: [sideshow_gta6_figures]
+  card: {type: date, big: DEC 17, small: SIDESHOW X ROCKSTAR}
+- text: How big are they?
+  kind: question
+- text: They're sixth scale, so one sixth of life size.
+  kind: claim
+  facts: [sideshow_gta6_figures]
+  card: {type: stat, big: '1:6', small: SCALE}
+- text: Which characters, and how much?
+  kind: question
+- text: Nobody knows yet. No characters, prices or release dates have been revealed.
+  kind: claim
+  facts: [sideshow_gta6_figures]
+- text: Can you buy GTA 6 merch right now?
+  kind: question
+- text: Yes. Rockstar sells a $399.99 collector's box with 11 pieces of merch, but no copy of the game.
+  kind: claim
+  facts: [gta6_goodtime_state_box]
+  card: {type: stat, big: $399.99, small: COLLECTOR'S BOX · NO GAME}
+- text: Which character should get the first figure? Comment and follow.
+  kind: cta
+description: "On December 17, 2026, Sideshow Collectibles announced a partnership with Rockstar Games for official sixth-scale (1:6) Grand Theft Auto VI figures; no characters, prices or release dates have been revealed yet. Rockstar already sells 'The Goodtime State – Vice City Collection', a $399.99 box of 11 pieces of GTA VI merchandise that does not include the game."
+tags: [GTA 6, GTA 6 figures, Sideshow, GTA 6 merch, GTA 6 collectibles, Rockstar Store, GTA VI]

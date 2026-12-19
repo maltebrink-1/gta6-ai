@@ -1,0 +1,35 @@
+id: 2026-12-20-justice-vs-overmono-gta6-music
+status: ready
+created: '2026-12-20'
+author: claude
+format: versus
+title: "Justice vs Overmono: GTA 6's Two Music Duos"
+hook_text: JUSTICE VS OVERMONO
+theme: wanted_level
+lines:
+- text: GTA 6's music came from two electronic duos. Here's how they compare.
+  kind: hook
+- text: "In one corner: Justice, the French duo Rockstar picked for the original score."
+  kind: claim
+  facts: [gta6_justice_score]
+- text: According to Mixmag, Justice took the big action scenes.
+  kind: claim
+  facts: [overmono_justice_split]
+  card: {type: text, big: JUSTICE, small: ACTION · PER MIXMAG}
+- text: "In the other: Overmono, Welsh brothers Tom and Ed Russell."
+  kind: claim
+  facts: [overmono_pause_music]
+- text: Mixmag says Overmono took the quieter, emotional moments, including the pause music.
+  kind: claim
+  facts: [overmono_justice_split, overmono_pause_music]
+  card: {type: text, big: OVERMONO, small: EMOTION · PER MIXMAG}
+- text: Workload? Justice says they made more music for GTA 6 than in their whole 25-year career.
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: Overmono say they worked on around 50 tracks, over about three and a half years.
+  kind: claim
+  facts: [overmono_50_tracks]
+- text: Team Justice or Team Overmono? Comment and follow.
+  kind: cta
+description: "Two electronic duos shaped GTA VI's music: French duo Justice composed Grand Theft Auto VI: Original Score, and Welsh brothers Tom and Ed Russell, Overmono, made the pause-menu track 'Welcome to Leonida'. According to Mixmag, Justice handled the big action sequences while Overmono worked on the stripped-back, emotional material. Justice say they made more music for GTA VI than in 25 years of their career; Overmono say they worked on around 50 tracks over about three and a half years."
+tags: [GTA 6, GTA 6 music, Justice, Overmono, GTA 6 score, GTA 6 soundtrack, GTA VI]
