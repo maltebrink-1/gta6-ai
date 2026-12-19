@@ -21,6 +21,21 @@
    ]
   },
   {
+   "id": "2026-12-15-every-gta6-album-date-by-date",
+   "title": "Every GTA 6 Album, Date by Date",
+   "views": 82,
+   "likes": 1,
+   "comments": 1,
+   "views_per_day": 54.7,
+   "engagement": 0.0244,
+   "format": "timeline",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -36,27 +51,12 @@
    ]
   },
   {
-   "id": "2026-12-15-every-gta6-album-date-by-date",
-   "title": "Every GTA 6 Album, Date by Date",
-   "views": 78,
-   "likes": 1,
-   "comments": 1,
-   "views_per_day": 52.0,
-   "engagement": 0.0256,
-   "format": "timeline",
-   "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "music"
-   ]
-  },
-  {
    "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
    "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
-   "views": 72,
+   "views": 80,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 48.0,
+   "views_per_day": 53.3,
    "engagement": 0.0,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -68,11 +68,11 @@
   {
    "id": "2026-12-14-gta6-music-from-trailer-to-trophy",
    "title": "GTA 6's Music, From Trailer to Trophy",
-   "views": 113,
+   "views": 126,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 45.2,
-   "engagement": 0.0088,
+   "views_per_day": 50.4,
+   "engagement": 0.0079,
    "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -243,7 +243,7 @@
    "videos": 13,
    "median_views_per_day": 10.2,
    "vs_channel": 2.12,
-   "engagement": 0.0088
+   "engagement": 0.0079
   },
   {
    "name": "spotlight",
