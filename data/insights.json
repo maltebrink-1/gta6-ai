@@ -51,33 +51,33 @@
    ]
   },
   {
-   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
-   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
-   "views": 80,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 53.3,
-   "engagement": 0.0,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "music"
-   ]
-  },
-  {
    "id": "2026-12-14-gta6-music-from-trailer-to-trophy",
    "title": "GTA 6's Music, From Trailer to Trophy",
-   "views": 126,
+   "views": 128,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 50.4,
-   "engagement": 0.0079,
+   "views_per_day": 51.2,
+   "engagement": 0.0078,
    "format": "timeline",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
     "awards",
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
+   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
+   "views": 71,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 47.3,
+   "engagement": 0.0,
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
     "music"
    ]
   }
@@ -236,7 +236,7 @@
    "videos": 14,
    "median_views_per_day": 7.2,
    "vs_channel": 1.64,
-   "engagement": 0.004
+   "engagement": 0.0039
   },
   {
    "name": "myth",
