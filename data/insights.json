@@ -38,13 +38,28 @@
   {
    "id": "2026-12-15-every-gta6-album-date-by-date",
    "title": "Every GTA 6 Album, Date by Date",
-   "views": 69,
+   "views": 78,
    "likes": 1,
    "comments": 1,
-   "views_per_day": 46.0,
-   "engagement": 0.029,
+   "views_per_day": 52.0,
+   "engagement": 0.0256,
    "format": "timeline",
    "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
+   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
+   "views": 72,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 48.0,
+   "engagement": 0.0,
+   "format": "spotlight",
+   "theme": "sunset_drive",
    "length": "short (<35 s)",
    "topics": [
     "music"
@@ -63,21 +78,6 @@
    "length": "medium (35-45 s)",
    "topics": [
     "awards",
-    "music"
-   ]
-  },
-  {
-   "id": "2026-12-15-gta6-third-album-vice-city-dreamin",
-   "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'",
-   "views": 66,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 44.0,
-   "engagement": 0.0,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
     "music"
    ]
   }
@@ -232,18 +232,18 @@
    "engagement": 0.009
   },
   {
+   "name": "versus",
+   "videos": 16,
+   "median_views_per_day": 10.4,
+   "vs_channel": 2.18,
+   "engagement": 0.0095
+  },
+  {
    "name": "timeline",
    "videos": 13,
    "median_views_per_day": 10.2,
    "vs_channel": 2.12,
    "engagement": 0.0088
-  },
-  {
-   "name": "versus",
-   "videos": 16,
-   "median_views_per_day": 9.8,
-   "vs_channel": 2.03,
-   "engagement": 0.0095
   },
   {
    "name": "spotlight",
@@ -285,8 +285,8 @@
   {
    "name": "sunset_drive",
    "videos": 36,
-   "median_views_per_day": 9.5,
-   "vs_channel": 1.98,
+   "median_views_per_day": 9.8,
+   "vs_channel": 2.04,
    "engagement": 0.0095
   },
   {
@@ -341,5 +341,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics awards, music and formats myth, timeline for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics awards, music and formats myth, versus for 3 of 4 scripts; use the 4th for something new."
 }
