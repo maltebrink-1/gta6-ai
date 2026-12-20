@@ -2549,3 +2549,26 @@ facts:
         publisher: TechRadar
       - url: https://www.psu.com/news/grand-theft-auto-vi-the-goodtime-state-vice-city-collection-costs-400-and-doesnt-include-the-game/
         publisher: PSU
+
+  # ── Added 2026-12-21 ───────────────────────────────────────────────────────
+  - id: ps_store_nov_2026_downloads
+    claim: "On PlayStation Store's November 2026 download charts, GTA VI was No. 1 on PS5 in both the US/Canada and Europe, despite only going on sale on November 19. Call of Duty: Modern Warfare 4 and EA Sports FC 27 took second and third (second in US/Canada was Modern Warfare 4; in Europe the two swapped). Grand Theft Auto V was also in both PS5 top tens (10th in US/Canada, 6th in Europe), and Red Dead Redemption 2 was No. 1 on the PS4 charts in both regions. Sony's charts are rankings only and give no download numbers."
+    say:
+      - "GTA 6 was the number one PS5 download in November, in both the US and Europe."
+      - "It only went on sale on November 19th."
+      - "GTA 5 still made both PS5 top tens."
+      - "And on PS4, Red Dead Redemption 2 was number one in both regions."
+      - "Sony only publishes the rankings, not download numbers."
+    status: confirmed
+    category: records
+    as_of: 2026-12-21        # official PlayStation Blog post not reachable from the editor session; figures agree across the outlets below
+    recheck_days: 60
+    sources:
+      - url: https://pushsquare.com/news/2026/12/rockstar-dominates-ps5-ps4-download-charts-with-gta-6-and-red-dead-redemption-2
+        publisher: Push Square
+      - url: https://beebom.com/gta-6-tops-ps5-download-charts-november/
+        publisher: Beebom
+      - url: https://mixed-news.com/en/gta-6-gta-5-playstation-store-november-downloads/
+        publisher: MIXED
+      - url: https://games.gg/news/grand-theft-auto-vi-tops-november-ps5-downloads-in-us-and-europe/
+        publisher: games.gg

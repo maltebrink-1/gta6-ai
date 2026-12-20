@@ -1,0 +1,37 @@
+id: 2026-12-21-gta6-metacritic-score-date-by-date
+status: ready
+created: '2026-12-21'
+author: claude
+format: timeline
+title: "GTA 6's Metacritic Score, Date by Date"
+hook_text: FROM 99 TO 98
+theme: sunset_drive
+lines:
+- text: GTA 6's review score has had a wild month. Here's the timeline.
+  kind: hook
+- text: November. GTA 6 launches with a 99 on Metacritic, tying the site's highest score ever.
+  kind: claim
+  facts: [gta6_metacritic_99]
+  card: {type: stat, big: '99', small: METASCORE AT LAUNCH}
+- text: That beats GTA 4's 98, making it Rockstar's highest-rated game on Metacritic at launch.
+  kind: claim
+  facts: [gta6_beats_gta4]
+- text: December 1st. TIME names it the best video game of 2026.
+  kind: claim
+  facts: [time_best_game_2026]
+  card: {type: date, big: DEC 1, small: TIME'S NO. 1}
+- text: Days later, Ocarina of Time, from 1998, takes back Metacritic's top spot. The tiebreak came down to decimals.
+  kind: claim
+  facts: [gta6_metacritic_ocarina_retakes_top]
+- text: Then one 7 out of 10 from Jimquisition drops GTA 6's PS5 Metascore from 99 to 98.
+  kind: claim
+  facts: [gta6_metacritic_ps5_98]
+  card: {type: stat, big: '98', small: PS5 METASCORE}
+- text: December 10th. It wins Game of the Year at The Game Awards anyway.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: date, big: DEC 10, small: GAME OF THE YEAR}
+- text: After all that, does the score even matter? Comment and follow.
+  kind: cta
+description: "GTA VI's review score over its first month: it launched in November 2026 with a 99 Metascore, tying Metacritic's all-time high and beating GTA IV's 98; TIME named it the best game of 2026 on December 1; around December 4-6 Ocarina of Time moved back to No. 1 on Metacritic on unrounded averages; a 7/10 from Jimquisition lowered the PS5 Metascore to 98; and on December 10 it won Game of the Year at The Game Awards. Live scores can change."
+tags: [GTA 6, GTA 6 reviews, Metacritic, GTA 6 Metascore, Ocarina of Time, Game of the Year, GTA VI]

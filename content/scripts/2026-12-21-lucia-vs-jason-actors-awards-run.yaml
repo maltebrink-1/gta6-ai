@@ -1,0 +1,36 @@
+id: 2026-12-21-lucia-vs-jason-actors-awards-run
+status: ready
+created: '2026-12-21'
+author: claude
+format: versus
+title: "Lucia's Actor vs Jason's Actor: Who's Winning Awards Season?"
+hook_text: LUCIA VS JASON
+theme: wanted_level
+lines:
+- text: Lucia versus Jason, but this time it's the actors' trophy race.
+  kind: hook
+- text: Manni L. Perez plays Lucia. Dylan Rourke plays Jason.
+  kind: claim
+  facts: [gta6_lead_actors]
+- text: Round one, The Game Awards. Perez was nominated for Best Performance.
+  kind: claim
+  facts: [gta6_game_awards_2026]
+- text: And she won it, for playing Lucia.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: PEREZ WINS, small: BEST PERFORMANCE}
+- text: Round two, BAFTA. Rourke and Perez both made the performer longlists, though a longlist isn't a nomination yet.
+  kind: claim
+  facts: [bafta_2027_longlist]
+  card: {type: text, big: TIE, small: BAFTA LONGLISTS}
+- text: Round three, New York. Both are nominated for the Great White Way acting award.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+- text: Those winners are revealed on January 19th, 2027.
+  kind: claim
+  facts: [nyga_2027_gta6_nominations]
+  card: {type: date, big: JAN 19, small: NEW YORK WINNERS}
+- text: So Perez leads for now, but Rourke has two shots left. Who deserves it? Comment and follow.
+  kind: cta
+description: "Lucia's actor Manni L. Perez vs Jason's actor Dylan Rourke in GTA VI's awards season: Perez was nominated for and won Best Performance at The Game Awards 2026; both are on BAFTA's 2027 performer longlists (a longlist is not a nomination); and both are nominated for the Great White Way acting award at the New York Game Awards, whose winners are revealed on January 19, 2027."
+tags: [GTA 6, Lucia, Jason, Manni L. Perez, Dylan Rourke, GTA 6 awards, GTA VI]

@@ -1,0 +1,37 @@
+id: 2026-12-21-gta6-tops-playstation-november-downloads
+status: ready
+created: '2026-12-21'
+author: claude
+format: news
+title: "GTA 6 Topped PlayStation's November Downloads. So Did Red Dead"
+hook_text: ROCKSTAR OWNED NOVEMBER
+theme: neon_night
+lines:
+- text: Rockstar just took the top spot on both PlayStation consoles.
+  kind: hook
+  facts: [ps_store_nov_2026_downloads]
+- text: GTA 6 was the number one PS5 download in November, in both the US and Europe.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+  card: {type: stat, big: NO. 1, small: PS5 · US AND EUROPE}
+- text: And it only went on sale on November 19th.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+  card: {type: date, big: NOV 19, small: ON SALE}
+- text: Modern Warfare 4 and EA Sports FC 27 filled out the top three.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+- text: GTA 5 still made both PS5 top tens, sixth in Europe.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+- text: Over on PS4, Red Dead Redemption 2 was number one in both regions.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+  card: {type: text, big: RED DEAD, small: NO. 1 ON PS4}
+- text: One catch. Sony only publishes the rankings, not download numbers.
+  kind: claim
+  facts: [ps_store_nov_2026_downloads]
+- text: Will GTA 6 hold number one in December? Comment and follow.
+  kind: cta
+description: "PlayStation Store's November 2026 charts: GTA VI was the No. 1 PS5 download in both the US/Canada and Europe despite going on sale on November 19, ahead of Call of Duty: Modern Warfare 4 and EA Sports FC 27. GTA V also made both PS5 top tens, and Red Dead Redemption 2 topped the PS4 charts in both regions. Sony publishes rankings only, not download numbers."
+tags: [GTA 6, PlayStation Store, PS5, Red Dead Redemption 2, GTA 5, GTA VI]

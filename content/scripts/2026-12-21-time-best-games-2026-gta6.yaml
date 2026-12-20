@@ -1,0 +1,38 @@
+id: 2026-12-21-time-best-games-2026-gta6
+status: ready
+created: '2026-12-21'
+author: claude
+format: spotlight
+title: "TIME's Best Games of 2026: GTA 6 and Its Rivals"
+hook_text: TIME'S GAME OF 2026
+theme: wanted_level
+lines:
+- text: TIME magazine picked its best game of 2026. Here's the list.
+  kind: hook
+  facts: [time_best_game_2026]
+- text: TIME's list of the 10 best video games of 2026 came out on December 1st.
+  kind: claim
+  facts: [time_best_game_2026]
+  card: {type: date, big: DEC 1, small: TIME'S TOP 10}
+- text: And sitting at number one on that list? GTA 6.
+  kind: claim
+  facts: [time_best_game_2026]
+  card: {type: stat, big: NO. 1, small: GTA 6}
+- text: Second place went to 007 First Light, with Cairn third.
+  kind: claim
+  facts: [time_best_game_2026]
+- text: Control Resonant landed fifth, and Resident Evil Requiem eighth.
+  kind: claim
+  facts: [time_best_game_2026]
+- text: That's TIME's own editorial ranking, chosen by the magazine and separate from The Game Awards.
+  kind: claim
+  facts: [time_best_game_2026]
+- text: But nine days later, GTA 6 won Game of the Year there too.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: GAME OF THE YEAR, small: THE GAME AWARDS}
+- text: Should 007 First Light have taken number one? Comment and follow.
+  kind: cta
+  facts: [time_best_game_2026]
+description: "TIME magazine ranked Grand Theft Auto VI No. 1 on 'The 10 Best Video Games of 2026', published December 1, 2026, ahead of 007 First Light (No. 2) and Cairn (No. 3), with Control Resonant at No. 5 and Resident Evil Requiem at No. 8. It is TIME's editorial ranking, separate from The Game Awards, where GTA VI won Game of the Year on December 10, 2026."
+tags: [GTA 6, TIME, best games of 2026, 007 First Light, Game of the Year, GTA VI]
