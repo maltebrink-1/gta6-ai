@@ -248,6 +248,13 @@
    "engagement": 0.0
   },
   {
+   "name": "myth",
+   "videos": 5,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.05,
+   "engagement": 0.0
+  },
+  {
    "name": "list",
    "videos": 22,
    "median_views_per_day": 3.6,
@@ -273,13 +280,6 @@
    "videos": 7,
    "median_views_per_day": 1.2,
    "vs_channel": 0.32,
-   "engagement": 0.0
-  },
-  {
-   "name": "myth",
-   "videos": 5,
-   "median_views_per_day": 1.0,
-   "vs_channel": 0.26,
    "engagement": 0.0
   }
  ],

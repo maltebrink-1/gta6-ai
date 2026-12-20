@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "collected_at": "2026-12-20T17:11:46+00:00",
+ "collected_at": "2026-12-20T21:28:07+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
    "views": 19140,
-   "videos": 118
+   "videos": 119
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -605,7 +605,7 @@
     "title": "This GTA 6 Actor Kept a Secret From His Son for 5 Years"
    },
    "ujKoyGVjIvk": {
-    "views": 103,
+    "views": 105,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6's Album vs Its Score: Which Soundtrack Wins?"
@@ -701,7 +701,7 @@
     "title": "GTA 6's US Records, Date by Date"
    },
    "63xJ0HXHIKk": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "title": "Myths About GTA 6's Music, Busted"
@@ -763,6 +763,14 @@
     "views": 185,
     "likes": 1,
     "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-18",
+    "views": 297,
+    "likes": 1,
+    "comments": 1,
     "subscribersGained": 0,
     "subscribersLost": 0
    }
