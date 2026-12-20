@@ -116,18 +116,19 @@
    ]
   },
   {
-   "id": "2026-12-16-gta6-eight-new-york-game-awards-nominations",
-   "title": "GTA 6: The Game Awards vs the New York Game Awards",
+   "id": "2026-12-16-myths-about-gta6-awards-run",
+   "title": "Myths About GTA 6's Awards Run",
    "views": 0,
    "likes": 0,
    "comments": 0,
    "views_per_day": 0.0,
    "engagement": 0.0,
-   "format": "versus",
+   "format": "myth",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
    "topics": [
-    "awards"
+    "awards",
+    "records"
    ]
   }
  ],
@@ -210,18 +211,18 @@
    "engagement": 0.0
   },
   {
-   "name": "sales",
-   "videos": 12,
-   "median_views_per_day": 1.1,
-   "vs_channel": 0.26,
-   "engagement": 0.0137
-  },
-  {
    "name": "records",
    "videos": 13,
-   "median_views_per_day": 1.1,
-   "vs_channel": 0.28,
+   "median_views_per_day": 1.3,
+   "vs_channel": 0.33,
    "engagement": 0.0
+  },
+  {
+   "name": "sales",
+   "videos": 12,
+   "median_views_per_day": 1.2,
+   "vs_channel": 0.3,
+   "engagement": 0.0137
   }
  ],
  "formats": [
