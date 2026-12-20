@@ -4837,6 +4837,167 @@
       "theme": "sunset_drive",
       "title": "GTA 6's US Records, Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-17-myths-about-gta6-music": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-20T15:38:59+00:00",
+      "duration": 34.53,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_the_album",
+        "gta6_score_released",
+        "gta6_album_billboard_no1",
+        "vice_city_dreamin_album"
+      ],
+      "format": "myth",
+      "id": "2026-12-17-myths-about-gta6-music",
+      "platforms": {
+        "youtube": {
+          "id": "63xJ0HXHIKk",
+          "privacy": "public",
+          "published_at": "2026-12-20T15:43:09+00:00",
+          "url": "https://youtube.com/shorts/63xJ0HXHIKk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 67.2,
+      "rendered_at": "2026-12-20T15:38:59+00:00",
+      "review": {
+        "decision": null,
+        "issue": 116,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-myths-about-gta6-music-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-myths-about-gta6-music.mp4"
+      },
+      "script": "content/scripts/2026-12-17-myths-about-gta6-music.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Myths About GTA 6's Music, Busted",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-17-myths-about-gta6-record-november": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-20T15:40:18+00:00",
+      "duration": 38.04,
+      "engine": "kokoro",
+      "fact_ids": [
+        "circana_nov_2026_us_record"
+      ],
+      "format": "myth",
+      "id": "2026-12-17-myths-about-gta6-record-november",
+      "platforms": {
+        "youtube": {
+          "id": "sWcXUfjCx-s",
+          "privacy": "scheduled",
+          "published_at": "2026-12-20T15:43:11+00:00",
+          "scheduled_for": "2026-12-20T16:13:09Z",
+          "url": "https://youtube.com/shorts/sWcXUfjCx-s"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 72.6,
+      "rendered_at": "2026-12-20T15:40:18+00:00",
+      "review": {
+        "decision": null,
+        "issue": 117,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-myths-about-gta6-record-november-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-myths-about-gta6-record-november.mp4"
+      },
+      "script": "content/scripts/2026-12-17-myths-about-gta6-record-november.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Myths About GTA 6's Record-Breaking November",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-17-why-gta6-streams-vanished-in-china": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-20T15:41:38+00:00",
+      "duration": 38.14,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_china_livestreams_removed",
+        "gta6_iraq_ban"
+      ],
+      "format": "explainer",
+      "id": "2026-12-17-why-gta6-streams-vanished-in-china",
+      "platforms": {
+        "youtube": {
+          "id": "f36EPYtEHeQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-20T15:43:14+00:00",
+          "scheduled_for": "2026-12-20T16:43:09Z",
+          "url": "https://youtube.com/shorts/f36EPYtEHeQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 73.6,
+      "rendered_at": "2026-12-20T15:41:38+00:00",
+      "review": {
+        "decision": null,
+        "issue": 118,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-why-gta6-streams-vanished-in-china-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-17-why-gta6-streams-vanished-in-china.mp4"
+      },
+      "script": "content/scripts/2026-12-17-why-gta6-streams-vanished-in-china.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Why GTA 6 Streams Vanished in China",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-19-did-gta6-lift-britains-shopping-numbers": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-20T15:43:03+00:00",
+      "duration": 41.21,
+      "engine": "kokoro",
+      "fact_ids": [
+        "ons_uk_retail_nov_2026",
+        "gta6_release_date",
+        "barclays_uk_digital_spending"
+      ],
+      "format": "qna",
+      "id": "2026-12-19-did-gta6-lift-britains-shopping-numbers",
+      "platforms": {
+        "youtube": {
+          "id": "_3I4cnQOUlY",
+          "privacy": "scheduled",
+          "published_at": "2026-12-20T15:43:16+00:00",
+          "scheduled_for": "2026-12-20T17:13:09Z",
+          "url": "https://youtube.com/shorts/_3I4cnQOUlY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 77.2,
+      "rendered_at": "2026-12-20T15:43:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 119,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-did-gta6-lift-britains-shopping-numbers-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-did-gta6-lift-britains-shopping-numbers.mp4"
+      },
+      "script": "content/scripts/2026-12-19-did-gta6-lift-britains-shopping-numbers.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Did GTA 6 Just Lift Britain's Shopping Numbers?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
