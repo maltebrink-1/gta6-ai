@@ -1,0 +1,34 @@
+id: 2026-12-22-gta6-vs-gta5-speedrun
+status: ready
+created: '2026-12-22'
+author: claude
+format: versus
+title: "GTA 6 vs GTA 5: How Fast Can You Beat It?"
+hook_text: BEATEN IN UNDER 20 HOURS
+theme: sunset_drive
+lines:
+- text: Someone just beat GTA 6 in under 20 hours.
+  kind: hook
+  facts: [gta6_speedrun_record]
+- text: On December 16th, English_Ben became the first runner under 24 hours, at about 21 hours and 38 minutes.
+  kind: claim
+  facts: [gta6_speedrun_record]
+  card: {type: date, big: DEC 16, small: FIRST RUN UNDER 24 HOURS}
+- text: Two days later, HazelPietro smashed it on Xbox Series X, in 19 hours and 46 minutes.
+  kind: claim
+  facts: [gta6_speedrun_record]
+  card: {type: stat, big: '19:46:21', small: RECORD AS OF DEC 21}
+- text: Now compare GTA 5. Its record is 5 hours and 36 minutes.
+  kind: claim
+  facts: [gta6_speedrun_record]
+  card: {type: stat, big: '5:36:54', small: GTA 5 ANY% RECORD}
+- text: But GTA 5 has been out since 2013, so runners have had years to cut it down.
+  kind: claim
+  facts: [gta5_pc_gap]
+- text: One speedrunning moderator expects GTA 6 to drop to between 16 and 18 hours within months.
+  kind: claim
+  facts: [gta6_speedrun_record]
+- text: How long did your first playthrough take? Comment and follow.
+  kind: cta
+description: "GTA VI vs GTA V speedruns: English_Ben was first under 24 hours on December 16, 2026 (about 21 hours 38 minutes on PS5), and HazelPietro lowered the Any% record to 19:46:21 on Xbox Series X on December 18. GTA V's Any% record is 5:36:54. A speedrunning moderator expects GTA VI to land between 16 and 18 hours after a few months. Record as of December 21, 2026; it can fall at any time."
+tags: [GTA 6, GTA 6 speedrun, GTA 5 speedrun, speedrunning, HazelPietro, English_Ben, GTA VI]

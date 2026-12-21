@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-17        # re-verified 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
+    as_of: 2026-12-22        # re-verified 2026-12-22: still no official PC date (Xboxygen, PC Gamer explainers via web search; CNBC 2026-12-19 on unofficial builds). Earlier 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -2572,3 +2572,129 @@ facts:
         publisher: MIXED
       - url: https://games.gg/news/grand-theft-auto-vi-tops-november-ps5-downloads-in-us-and-europe/
         publisher: games.gg
+
+  # ── Added 2026-12-22 ───────────────────────────────────────────────────────
+  # Outlet and chart pages were not reachable from the editor session; facts were
+  # checked through web-search extracts of the sources listed below.
+  - id: gta6_album_billboard_week3
+    claim: "Grand Theft Auto VI: The Album slipped to No. 2 on the US Billboard 200 in its third week (chart dated December 19, 2026), with 82,000 equivalent album units, down 25%. Don Toliver's 'Nitrous' debuted at No. 1 with 207,000 units, ending the GTA VI album's two-week run at the top. The GTA VI album's US total after three weeks is 356,000 units. Holiday albums took five of the top 10 places."
+    say:
+      - "In week three, Don Toliver's Nitrous debuted at number one with 207,000 units."
+      - "GTA 6's album slipped to number two, with 82,000 units."
+      - "That's 356,000 US album units in three weeks."
+      - "Holiday albums took half of the top 10 that week."
+    status: confirmed
+    category: music
+    as_of: 2026-12-22        # 165,000 + 109,000 + 82,000 = 356,000. The chart dated December 26 was not verified yet — don't state a week-four position
+    recheck_days: 365
+    sources:
+      - url: https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/
+        publisher: Variety
+      - url: https://hypebeast.com/2026/12/don-toliver-nitrous-debuts-no-1-billboard-200-his-second-chart-topper-2026
+        publisher: Hypebeast
+      - url: https://www.officialcharts.com/charts/billboard-200/20261216/bb200/
+        publisher: Official Charts Company (Billboard 200 listing)
+      - url: https://ratingsgamemusic.com/2026/12/13/top-5-albums-billboard-200-december-13-2026-don-toliver-gta-olivia-rodrigo/
+        publisher: Ratings Game Music
+        date: 2026-12-13
+
+  - id: justice_score_uk_debut
+    claim: "Justice's Grand Theft Auto VI: Original Score debuted at No. 4 on the UK's Official Albums Chart dated December 18, 2026, the duo's best UK finish; their previous UK peak was No. 34 with Hyperdrama in 2024. Sienna Spiro's Visitor was No. 1, Olivia Rodrigo No. 2 and Michael Bublé's Christmas No. 3."
+    say:
+      - "Justice's GTA 6 score debuted at number 4 on the UK albums chart."
+      - "Their old UK best was number 34, with Hyperdrama in 2024."
+      - "Only Sienna Spiro, Olivia Rodrigo and Michael Bublé's Christmas album finished higher."
+    status: confirmed
+    category: music
+    as_of: 2026-12-22
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/sienna-spiro-visitor-number-one-uk-albums-chart-1236410071/
+        publisher: Billboard
+        date: 2026-12-18
+      - url: https://geekradar.co/article/gta-vi-justice-original-score-uk-charts
+        publisher: GeekRadar
+      - url: https://www.officialcharts.com/albums/justice-hyperdrama/
+        publisher: Official Charts Company (Hyperdrama peak)
+
+  - id: mcdonald_son_starting_from_zero
+    claim: "Michael McDonald co-wrote 'Starting From Zero', the song that plays over GTA VI's opening credits, with his son Dylan McDonald and the duo Justice. The San Francisco Chronicle reported that McDonald had banned Dylan from playing GTA as a kid; he worried video games would distract from schoolwork. McDonald credits Dylan with the song's title and told Billboard he is glad his son talked him into doing it."
+    say:
+      - "Michael McDonald co-wrote GTA 6's opening song with his son Dylan and Justice."
+      - "He once kept Dylan away from GTA, worried that games would distract him from schoolwork."
+      - "Dylan came up with the title, Starting From Zero."
+      - "McDonald told Billboard he's glad his son talked him into it."
+    status: confirmed
+    category: music
+    as_of: 2026-12-22        # some outlets call it a limit rather than a total ban — the ban wording is the Chronicle's
+    recheck_days: 365
+    sources:
+      - url: https://www.sfchronicle.com/entertainment/article/michael-mcdonald-gta-vi-22575133.php
+        publisher: San Francisco Chronicle
+      - url: https://www.billboard.com/music/rock/michael-mcdonald-grand-theft-auto-vi-song-1236398768/
+        publisher: Billboard
+      - url: https://www.spinmagazine.com/2026/12/michael-mcdonald-justice-grand-theft-auto/
+        publisher: SPIN
+      - url: https://parade.com/news/michael-mcdonald-was-blown-away-to-have-song-he-recorded-with-his-son-open-grand-theft-auto-vi
+        publisher: Parade
+
+  - id: mcdonald_skipper_mcd
+    claim: "Michael McDonald also voices Skipper McD, a co-host of GTA VI's in-game classic rock station V-Rock, alongside Fleetwood Mac's Lindsey Buckingham."
+    say:
+      - "McDonald is also in the game as Skipper McD, a host on the radio station V-Rock."
+      - "His co-host is Fleetwood Mac's Lindsey Buckingham."
+    status: confirmed
+    category: music
+    as_of: 2026-12-22
+    recheck_days: 365
+    sources:
+      - url: https://www.nme.com/features/gaming-features/michael-mcdonald-interview-grand-theft-auto-gta6-starting-from-zero-justice-yacht-rock-3979527
+        publisher: NME
+      - url: https://geekradar.co/article/gta-vi-v-rock-michael-mcdonald-skipper-mcd
+        publisher: GeekRadar
+      - url: https://gta6songs.com/guides/radio-hosts-and-voice-actors/
+        publisher: GTA6Songs (in-game credits)
+
+  - id: gta6_speedrun_record
+    claim: "On December 16, 2026, English_Ben became the first player with a verified GTA VI Any% speedrun under 24 hours, at about 21 hours 38 minutes on PS5. On December 18, HazelPietro beat it with 19:46:21 on Xbox Series X, the first run under 20 hours. The GTA V Any% record is 5:36:54. A speedrunning moderator expects the GTA VI record to land between 16 and 18 hours after a few months."
+    say:
+      - "On December 16th, English_Ben beat GTA 6 in about 21 hours and 38 minutes."
+      - "Two days later, HazelPietro did it in 19 hours and 46 minutes."
+      - "GTA 5's Any% record is 5 hours and 36 minutes."
+      - "A speedrunning moderator expects 16 to 18 hours within a few months."
+    status: confirmed
+    category: records
+    as_of: 2026-12-22        # record can fall any day — always say "as of December 21st". IGN/GameRant time 21:38:14 vs leaderboard 21:38:06, so say "about 21 hours 38 minutes"
+    recheck_days: 7
+    sources:
+      - url: https://gamerant.com/gta-6-speedrun-world-record/
+        publisher: GameRant (English_Ben run)
+      - url: https://games.gg/news/gta-6-any-speedrun-world-record-is-under-22-hours/
+        publisher: games.gg (English_Ben run)
+      - url: https://pro-gamer.gg/gta-6-sub-20-hour-speedrun-hazelpietro/
+        publisher: Pro-Gamer (HazelPietro run)
+      - url: https://gta6direct.com/story/speedrun
+        publisher: GTA6Direct (leaderboard, checked December 21, 2026)
+      - url: https://kicksandgrips.com/news/gta-6-speedrunning-begins-with-19-hour-runs-and-a-phone-call-problem
+        publisher: Kicks and Grips
+
+  - id: gta6_iran_ban
+    claim: "Around December 19-20, 2026, Iran's National Foundation for Computer Games announced a ban on the sale and distribution of GTA VI, citing violence, nudity, sexual content and drug use. It followed Iraq's ban earlier in December."
+    say:
+      - "Iran has banned the sale and distribution of GTA 6."
+      - "Officials cited violence, nudity, sexual content and drug use."
+      - "Iraq announced its own ban earlier in December."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-22        # outlets differ on Saturday vs Sunday for the announcement — don't give an exact day
+    recheck_days: 30
+    sources:
+      - url: https://www.upi.com/Top_News/World-News/2026/12/20/iran-grand-theft-auto-ban/5501797781050/
+        publisher: UPI
+        date: 2026-12-20
+      - url: https://www.jpost.com/middle-east/iran-news/article-918734
+        publisher: The Jerusalem Post
+      - url: https://qz.com/iran-bans-grand-theft-auto-vi-sale-violence-122026
+        publisher: Quartz
+      - url: https://www.ksl.com/article/51653353/iran-bans-gta-vi-over-drug-use-sexual-content-and-unconventional-relationships
+        publisher: KSL

@@ -1,0 +1,37 @@
+id: 2026-12-22-michael-mcdonald-son-gta6-opening-song
+status: ready
+created: '2026-12-22'
+author: claude
+format: spotlight
+title: "He Banned His Son From GTA. Then They Wrote GTA 6's Opening Song"
+hook_text: BANNED FROM GTA
+theme: wanted_level
+lines:
+- text: This singer banned his son from GTA. Now they've written its opening song.
+  kind: hook
+  facts: [mcdonald_son_starting_from_zero]
+- text: That's Michael McDonald, and the ban story comes from the San Francisco Chronicle.
+  kind: claim
+  facts: [mcdonald_son_starting_from_zero]
+  card: {type: text, big: MICHAEL MCDONALD, small: STARTING FROM ZERO}
+- text: He worried that video games would distract his son Dylan from schoolwork.
+  kind: claim
+  facts: [mcdonald_son_starting_from_zero]
+- text: Years later, the two of them co-wrote Starting From Zero with Justice.
+  kind: claim
+  facts: [mcdonald_son_starting_from_zero]
+- text: It plays over GTA 6's opening credits, and Dylan came up with the title.
+  kind: claim
+  facts: [mcdonald_son_starting_from_zero]
+- text: McDonald is in the game too, as Skipper McD, a host on the radio station V-Rock.
+  kind: claim
+  facts: [mcdonald_skipper_mcd]
+  card: {type: text, big: SKIPPER MCD, small: V-ROCK HOST}
+- text: And on December 10th, he played the song live at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_opening_performance]
+  card: {type: date, big: DEC 10, small: LIVE AT THE GAME AWARDS}
+- text: Did your parents ban GTA? Comment and follow.
+  kind: cta
+description: "Michael McDonald co-wrote 'Starting From Zero', the song over GTA VI's opening credits, with his son Dylan and the duo Justice. The San Francisco Chronicle reports he had banned Dylan from GTA as a kid, worried that games would distract from schoolwork. McDonald also voices V-Rock host Skipper McD, and performed the song live at The Game Awards on December 10, 2026."
+tags: [GTA 6, Michael McDonald, Starting From Zero, GTA 6 music, Justice, V-Rock, GTA VI]

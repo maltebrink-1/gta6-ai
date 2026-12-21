@@ -1,0 +1,38 @@
+id: 2026-12-22-gta6-album-us-chart-run-date-by-date
+status: ready
+created: '2026-12-22'
+author: claude
+format: timeline
+title: "Who Knocked GTA 6's Album Off No. 1? Date by Date"
+hook_text: WHO BEAT GTA 6'S ALBUM?
+theme: wanted_level
+lines:
+- text: Somebody finally knocked GTA 6's album off number one.
+  kind: hook
+  facts: [gta6_album_billboard_week3]
+- text: Billboard's December 5th chart. It debuts on top, the first video game soundtrack ever to do it.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: date, big: DEC 5, small: NO. 1 DEBUT}
+- text: That week, it moved 165,000 album units.
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+- text: December 12th. Still number one, with another 109,000.
+  kind: claim
+  facts: [gta6_album_billboard_week2]
+  card: {type: date, big: DEC 12, small: STILL NO. 1}
+- text: December 19th. Don Toliver's Nitrous crashes in with 207,000 units and takes the crown.
+  kind: claim
+  facts: [gta6_album_billboard_week3]
+  card: {type: date, big: DEC 19, small: NITROUS TAKES NO. 1}
+- text: GTA 6 slips just one place, to number two, while holiday albums fill half the top 10.
+  kind: claim
+  facts: [gta6_album_billboard_week3]
+- text: The total after three weeks? 356,000 US album units.
+  kind: claim
+  facts: [gta6_album_billboard_week3]
+  card: {type: stat, big: '356,000', small: US UNITS BY WEEK THREE}
+- text: Nitrous or the GTA 6 album? Comment and follow.
+  kind: cta
+description: "Grand Theft Auto VI: The Album on the US Billboard 200, week by week: No. 1 on the chart dated December 5, 2026 with 165,000 equivalent album units (the first video game soundtrack to top the chart), No. 1 again on December 12 with 109,000, then No. 2 on December 19 with 82,000 as Don Toliver's Nitrous debuted on top with 207,000. Three-week US total: 356,000 units."
+tags: [GTA 6, GTA 6 album, Billboard 200, Don Toliver, Nitrous, GTA 6 music, GTA VI]

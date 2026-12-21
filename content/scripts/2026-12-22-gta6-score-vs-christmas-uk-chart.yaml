@@ -1,0 +1,35 @@
+id: 2026-12-22-gta6-score-vs-christmas-uk-chart
+status: ready
+created: '2026-12-22'
+author: claude
+format: versus
+title: "GTA 6's Score vs Michael Bublé: The UK Christmas Chart Fight"
+hook_text: GTA 6 VS BUBLÉ
+theme: sunset_drive
+lines:
+- text: GTA 6's score just went up against Michael Bublé at Christmas.
+  kind: hook
+  facts: [justice_score_uk_debut]
+- text: In this corner, the GTA 6 score by Justice, which only came out on December 11th.
+  kind: claim
+  facts: [gta6_score_released]
+- text: In the other corner, Bublé's album, which is literally called Christmas.
+  kind: claim
+  facts: [justice_score_uk_debut]
+- text: The UK albums chart dated December 18th has the result. Bublé, number 3. GTA 6, number 4.
+  kind: claim
+  facts: [justice_score_uk_debut]
+  card: {type: stat, big: 3 VS 4, small: BUBLÉ EDGES IT}
+- text: Sienna Spiro was number one, with Olivia Rodrigo second.
+  kind: claim
+  facts: [justice_score_uk_debut]
+- text: So a loss? Not for Justice. Their old UK best was number 34, with Hyperdrama in 2024.
+  kind: claim
+  facts: [justice_score_uk_debut]
+  card: {type: stat, big: 34 TO 4, small: JUSTICE'S UK BEST}
+- text: Losing to Bublé in December? No shame in that.
+  kind: opinion
+- text: Which one's on your Christmas playlist? Comment and follow.
+  kind: cta
+description: "Justice's Grand Theft Auto VI: Original Score, released December 11, 2026, debuted at No. 4 on the UK's Official Albums Chart dated December 18, one place behind Michael Bublé's Christmas. Sienna Spiro's Visitor was No. 1 and Olivia Rodrigo No. 2. It is Justice's best UK finish, beating the No. 34 peak of Hyperdrama in 2024."
+tags: [GTA 6, GTA 6 score, Justice, Michael Bublé, UK albums chart, GTA 6 music, GTA VI]
