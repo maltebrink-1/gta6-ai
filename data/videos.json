@@ -4998,6 +4998,173 @@
       "theme": "ocean_breeze",
       "title": "Did GTA 6 Just Lift Britain's Shopping Numbers?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-19-gta6-music-on-australias-charts-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-21T19:48:12+00:00",
+      "duration": 41.17,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_flower_hurricane_single",
+        "gta6_album_aria_no1",
+        "gta6_score_released",
+        "justice_score_aria_debut"
+      ],
+      "format": "timeline",
+      "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "Xw1KuEFWgXk",
+          "privacy": "public",
+          "published_at": "2026-12-21T19:55:41+00:00",
+          "url": "https://youtube.com/shorts/Xw1KuEFWgXk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 122.5,
+      "rendered_at": "2026-12-21T19:48:12+00:00",
+      "review": {
+        "decision": null,
+        "issue": 120,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-gta6-music-on-australias-charts-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-gta6-music-on-australias-charts-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-19-gta6-music-on-australias-charts-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Music on Australia's Charts, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-19-justice-2011-peak-vs-gta6-score": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-21T19:50:57+00:00",
+      "duration": 39.64,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_score_aria_debut",
+        "justice_more_music_than_career",
+        "gta6_justice_score"
+      ],
+      "format": "versus",
+      "id": "2026-12-19-justice-2011-peak-vs-gta6-score",
+      "platforms": {
+        "youtube": {
+          "id": "EFaQg15YEmo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-21T19:55:44+00:00",
+          "scheduled_for": "2026-12-21T20:25:41Z",
+          "url": "https://youtube.com/shorts/EFaQg15YEmo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 155.2,
+      "rendered_at": "2026-12-21T19:50:57+00:00",
+      "review": {
+        "decision": null,
+        "issue": 121,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-justice-2011-peak-vs-gta6-score-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-justice-2011-peak-vs-gta6-score.mp4"
+      },
+      "script": "content/scripts/2026-12-19-justice-2011-peak-vs-gta6-score.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Justice's 2011 Peak vs Their GTA 6 Score",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-19-myths-about-justices-gta6-score": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-21T19:53:33+00:00",
+      "duration": 36.14,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_justice_score",
+        "justice_more_music_than_career",
+        "justice_score_aria_debut"
+      ],
+      "format": "myth",
+      "id": "2026-12-19-myths-about-justices-gta6-score",
+      "platforms": {
+        "youtube": {
+          "id": "ukq1JqqmBRo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-21T19:55:47+00:00",
+          "scheduled_for": "2026-12-21T20:55:41Z",
+          "url": "https://youtube.com/shorts/ukq1JqqmBRo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 146.2,
+      "rendered_at": "2026-12-21T19:53:33+00:00",
+      "review": {
+        "decision": null,
+        "issue": 122,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-myths-about-justices-gta6-score-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-19-myths-about-justices-gta6-score.mp4"
+      },
+      "script": "content/scripts/2026-12-19-myths-about-justices-gta6-score.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Myths About Justice's GTA 6 Score, Busted",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-20-gta6-album-34-to-57-tracks-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-21T19:55:33+00:00",
+      "duration": 34.1,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_the_album",
+        "gta6_album_deluxe",
+        "gta6_flower_hurricane_single",
+        "overmono_pause_music",
+        "gta6_album_billboard_no1",
+        "gta6_album_billboard_week2"
+      ],
+      "format": "timeline",
+      "id": "2026-12-20-gta6-album-34-to-57-tracks-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "2hKxyE4_GJw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-21T19:55:51+00:00",
+          "scheduled_for": "2026-12-21T21:25:41Z",
+          "url": "https://youtube.com/shorts/2hKxyE4_GJw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 109.9,
+      "rendered_at": "2026-12-21T19:55:33+00:00",
+      "review": {
+        "decision": null,
+        "issue": 123,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-gta6-album-34-to-57-tracks-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-gta6-album-34-to-57-tracks-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-20-gta6-album-34-to-57-tracks-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Album Went From 34 Tracks to 57, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
