@@ -5165,6 +5165,173 @@
       "theme": "wanted_level",
       "title": "GTA 6's Album Went From 34 Tracks to 57, Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-20-is-gta6-getting-official-figures": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-22T17:31:12+00:00",
+      "duration": 33.0,
+      "engine": "kokoro",
+      "fact_ids": [
+        "sideshow_gta6_figures",
+        "gta6_goodtime_state_box"
+      ],
+      "format": "qna",
+      "id": "2026-12-20-is-gta6-getting-official-figures",
+      "platforms": {
+        "youtube": {
+          "id": "9aMoelnp1p0",
+          "privacy": "public",
+          "published_at": "2026-12-22T17:36:35+00:00",
+          "url": "https://youtube.com/shorts/9aMoelnp1p0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 98.6,
+      "rendered_at": "2026-12-22T17:31:12+00:00",
+      "review": {
+        "decision": null,
+        "issue": 124,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-is-gta6-getting-official-figures-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-is-gta6-getting-official-figures.mp4"
+      },
+      "script": "content/scripts/2026-12-20-is-gta6-getting-official-figures.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Is GTA 6 Getting Official Figures?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-20-justice-vs-overmono-gta6-music": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-22T17:32:38+00:00",
+      "duration": 33.58,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_justice_score",
+        "overmono_justice_split",
+        "overmono_pause_music",
+        "justice_more_music_than_career",
+        "overmono_50_tracks"
+      ],
+      "format": "versus",
+      "id": "2026-12-20-justice-vs-overmono-gta6-music",
+      "platforms": {
+        "youtube": {
+          "id": "LFWgAtkO4JQ",
+          "privacy": "scheduled",
+          "published_at": "2026-12-22T17:36:38+00:00",
+          "scheduled_for": "2026-12-22T18:06:35Z",
+          "url": "https://youtube.com/shorts/LFWgAtkO4JQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 79.1,
+      "rendered_at": "2026-12-22T17:32:38+00:00",
+      "review": {
+        "decision": null,
+        "issue": 125,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-justice-vs-overmono-gta6-music-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-justice-vs-overmono-gta6-music.mp4"
+      },
+      "script": "content/scripts/2026-12-20-justice-vs-overmono-gta6-music.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Justice vs Overmono: GTA 6's Two Music Duos",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-20-who-made-gta6-pause-menu-music": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-22T17:34:22+00:00",
+      "duration": 32.39,
+      "engine": "kokoro",
+      "fact_ids": [
+        "overmono_pause_music",
+        "overmono_50_tracks",
+        "gta6_album_deluxe"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-20-who-made-gta6-pause-menu-music",
+      "platforms": {
+        "youtube": {
+          "id": "E5Hp6WJhMdA",
+          "privacy": "scheduled",
+          "published_at": "2026-12-22T17:36:41+00:00",
+          "scheduled_for": "2026-12-22T18:36:35Z",
+          "url": "https://youtube.com/shorts/E5Hp6WJhMdA"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 95.7,
+      "rendered_at": "2026-12-22T17:34:22+00:00",
+      "review": {
+        "decision": null,
+        "issue": 126,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-who-made-gta6-pause-menu-music-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-20-who-made-gta6-pause-menu-music.mp4"
+      },
+      "script": "content/scripts/2026-12-20-who-made-gta6-pause-menu-music.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Who Made GTA 6's Pause Menu Music?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-21-gta6-metacritic-score-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-22T17:36:28+00:00",
+      "duration": 41.16,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_metacritic_99",
+        "gta6_beats_gta4",
+        "time_best_game_2026",
+        "gta6_metacritic_ocarina_retakes_top",
+        "gta6_metacritic_ps5_98",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "timeline",
+      "id": "2026-12-21-gta6-metacritic-score-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "JYjVEqF8Gm4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-22T17:36:44+00:00",
+          "scheduled_for": "2026-12-22T19:06:35Z",
+          "url": "https://youtube.com/shorts/JYjVEqF8Gm4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 118.1,
+      "rendered_at": "2026-12-22T17:36:28+00:00",
+      "review": {
+        "decision": null,
+        "issue": 127,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-gta6-metacritic-score-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-gta6-metacritic-score-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-21-gta6-metacritic-score-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Metacritic Score, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
