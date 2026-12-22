@@ -1,13 +1,13 @@
 {
  "date": "2026-12-22",
- "collected_at": "2026-12-22T16:38:28+00:00",
+ "collected_at": "2026-12-22T21:52:39+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 19240,
-   "videos": 123
+   "views": 19424,
+   "videos": 127
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -665,7 +665,7 @@
     "title": "GTA 6 Is Getting Another Album: Vice City Dreamin'"
    },
    "Pbcsq7TanUw": {
-    "views": 18,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "title": "The 1998 Game That Keeps Beating GTA 6"
@@ -713,7 +713,7 @@
     "title": "Myths About GTA 6's Record-Breaking November"
    },
    "f36EPYtEHeQ": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "title": "Why GTA 6 Streams Vanished in China"
@@ -725,28 +725,52 @@
     "title": "Did GTA 6 Just Lift Britain's Shopping Numbers?"
    },
    "Xw1KuEFWgXk": {
-    "views": 113,
-    "likes": 1,
+    "views": 125,
+    "likes": 2,
     "comments": 0,
     "title": "GTA 6's Music on Australia's Charts, Date by Date"
    },
    "EFaQg15YEmo": {
-    "views": 78,
+    "views": 90,
     "likes": 1,
     "comments": 0,
     "title": "Justice's 2011 Peak vs Their GTA 6 Score"
    },
    "ukq1JqqmBRo": {
-    "views": 61,
+    "views": 63,
     "likes": 0,
     "comments": 0,
     "title": "Myths About Justice's GTA 6 Score, Busted"
    },
    "2hKxyE4_GJw": {
-    "views": 15,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Album Went From 34 Tracks to 57, Date by Date"
+   },
+   "9aMoelnp1p0": {
+    "views": 9,
+    "likes": 1,
+    "comments": 0,
+    "title": "Is GTA 6 Getting Official Figures?"
+   },
+   "LFWgAtkO4JQ": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "title": "Justice vs Overmono: GTA 6's Two Music Duos"
+   },
+   "E5Hp6WJhMdA": {
+    "views": 76,
+    "likes": 3,
+    "comments": 0,
+    "title": "Who Made GTA 6's Pause Menu Music?"
+   },
+   "JYjVEqF8Gm4": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "title": "GTA 6's Metacritic Score, Date by Date"
    }
   },
   "daily": [
@@ -776,7 +800,7 @@
    },
    {
     "day": "2026-12-18",
-    "views": 297,
+    "views": 287,
     "likes": 1,
     "comments": 1,
     "subscribersGained": 0,
@@ -785,6 +809,14 @@
    {
     "day": "2026-12-19",
     "views": 35,
+    "likes": 0,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-20",
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "subscribersGained": 0,
