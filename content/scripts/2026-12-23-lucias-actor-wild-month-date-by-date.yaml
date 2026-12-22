@@ -1,0 +1,37 @@
+id: 2026-12-23-lucias-actor-wild-month-date-by-date
+status: ready
+created: '2026-12-23'
+author: claude
+format: timeline
+title: "Lucia's Actor Had a Wild Month, Date by Date"
+hook_text: "LUCIA'S WILD MONTH"
+theme: wanted_level
+lines:
+- text: One month of GTA 6 changed Lucia's actor's life.
+  kind: hook
+  facts: [manni_perez_breakout_year]
+- text: November 19th. Launch day. Manni L. Perez and Dylan Rourke confirm they play Lucia and Jason.
+  kind: claim
+  facts: [gta6_lead_actors]
+  card: {type: date, big: NOV 19, small: ROLES CONFIRMED}
+- text: Less than two weeks later, she passes 1 million Instagram followers.
+  kind: claim
+  facts: [manni_perez_breakout_year]
+  card: {type: stat, big: 1 MILLION, small: INSTAGRAM FOLLOWERS}
+- text: December 10th. She wins Best Performance at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: date, big: DEC 10, small: BEST PERFORMANCE}
+- text: Around December 17th, she's at about 3 million followers.
+  kind: claim
+  facts: [manni_perez_breakout_year]
+- text: Days later, she posts that she's exhausted, quite burnt out, but overwhelmingly grateful.
+  kind: claim
+  facts: [manni_perez_breakout_year]
+- text: Fair enough. She says she spent almost a decade bringing Lucia to life.
+  kind: claim
+  facts: [manni_perez_breakout_year]
+- text: What's Lucia's best scene? No spoilers. Comment and follow.
+  kind: cta
+description: "Manni L. Perez's month as GTA VI's Lucia: she and Dylan Rourke confirmed their roles on launch day, November 19, 2026; she passed 1 million Instagram followers less than two weeks later; won Best Performance at The Game Awards on December 10; and reached about 3 million followers around December 17. She then posted that she was exhausted, quite burnt out but overwhelmingly grateful (NME, Complex)."
+tags: [GTA 6, Lucia, Manni L. Perez, Dylan Rourke, Best Performance, The Game Awards 2026, GTA 6 cast, GTA VI]

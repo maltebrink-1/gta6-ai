@@ -472,7 +472,7 @@ facts:
     status: reported
     attribution: Sensor Tower
     category: sales
-    as_of: 2026-11-23        # re-verified 2026-11-23: outlets report Sensor Tower's ~24.6M copies / $2.36B launch-day estimate
+    as_of: 2026-12-23        # re-verified 2026-12-23 (via web search): TweakTown, Notebookcheck still report Sensor Tower's ~24.6M copies / $2.36B launch-day estimate
     recheck_days: 30         # fixed launch-day estimate; Take-Two's official figures are in gta6_day_one_sales
     sources:
       - url: https://www.notebookcheck.net/GTA-6-passes-2-36-billion-in-estimated-launch-day-sales.1455216.0.html
@@ -2698,3 +2698,137 @@ facts:
         publisher: Quartz
       - url: https://www.ksl.com/article/51653353/iran-bans-gta-vi-over-drug-use-sexual-content-and-unconventional-relationships
         publisher: KSL
+
+  - id: justice_score_top_dance_albums
+    claim: "Justice's Grand Theft Auto VI: Original Score debuted at No. 1 on Billboard's US Top Dance Albums chart dated December 26, 2026, with 41,000 equivalent album units in the US in its first week (December 11-17, per Luminate). It is Justice's fourth No. 1 on that chart, after Cross (July 2007), Woman (December 2016) and Hyperdrama (May 2024), which each spent one week at No. 1. It is the first soundtrack to lead the chart since Nine Inch Nails' TRON: Ares in October 2025."
+    say:
+      - "Justice's GTA 6 score debuted at number one on Billboard's Top Dance Albums chart."
+      - "It moved 41,000 US album units in its first week."
+      - "It's Justice's fourth number one there, after Cross, Woman and Hyperdrama."
+      - "Each of the first three spent one week at number one."
+    status: confirmed
+    category: music
+    as_of: 2026-12-23        # checked via web search. This is the DANCE chart, not the Billboard 200 — always name the chart. The score's Billboard 200 position was not found; don't state one
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/justice-grand-theft-auto-6-score-number-1-top-dance-albums-1236411933/
+        publisher: Billboard
+        date: 2026-12-22
+      - url: https://www.inquisitr.com/justice-gta-vi-score-tops-dance-chart/
+        publisher: Inquisitr
+      - url: https://www.aninews.in/news/entertainment/music/justice8217s-8216grand-theft-auto-vi8217-original-score-debuts-at-no-1-on-billboard8217s-top-dance-albums-chart20261222225044/
+        publisher: ANI
+        date: 2026-12-22
+
+  - id: justice_my_only_vice_hot100
+    claim: "'My Only Vice' by Justice featuring The Weeknd, from Grand Theft Auto VI: Original Score, debuted at No. 81 on the US Billboard Hot 100 and No. 3 on Hot Dance/Electronic Songs in December 2026. It is Justice's third career Hot 100 entry, after 'Wake Me Up' and 'Flower in a Hurricane'."
+    say:
+      - "My Only Vice, with The Weeknd, debuted at number 81 on the Hot 100."
+      - "It's Justice's third Hot 100 entry ever."
+    status: confirmed
+    category: music
+    as_of: 2026-12-23        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.yahoo.com/entertainment/music/new-albums/articles/justice-grand-theft-auto-vi-164609714.html
+        publisher: Billboard via Yahoo
+        date: 2026-12-22
+      - url: https://newsable.asianetnews.com/entertainment/justice-duo-tops-billboard-dance-chart-with-gta-vi-original-score-album-articleshow-24mi6u4
+        publisher: Asianet Newsable
+
+  - id: famitsu_2026_creator_poll
+    claim: "In Famitsu's 2026 year-end poll, 186 game creators and well-known game fans such as voice actors each picked their five favorite games of the year. The Legend of Zelda: Ocarina of Time (the 2026 Nintendo Switch 2 remake) finished first and Grand Theft Auto VI second, followed by Resident Evil Requiem, Pokémon Pokopia and Onimusha: Way of the Sword."
+    say:
+      - "Japanese magazine Famitsu asked 186 creators and famous game fans for their five favorite games of 2026."
+      - "Ocarina of Time came first. GTA 6 came second."
+      - "Resident Evil Requiem was third, Pokémon Pokopia fourth and Onimusha: Way of the Sword fifth."
+    status: confirmed
+    category: awards
+    as_of: 2026-12-23        # checked via web search. Vote totals were not published in this coverage — never call it close or a landslide. Voters are not only developers
+    recheck_days: 180
+    sources:
+      - url: https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830
+        publisher: Kotaku
+      - url: https://nintendoeverything.com/top-5-games-of-2026-chosen-by-japanese-industry-zelda-ocarina-of-time-beats-out-gta-6-for-first/
+        publisher: Nintendo Everything
+      - url: https://mynintendonews.com/2026/12/22/japan-developers-creators-vote-zelda-ocarina-of-time-no-1-in-famitsu-most-popular-game-awards-2026/
+        publisher: My Nintendo News
+        date: 2026-12-22
+
+  - id: manni_perez_breakout_year
+    claim: "Manni L. Perez, who plays Lucia in GTA VI, passed 1 million Instagram followers less than two weeks after the November 19, 2026 launch and reached about 3 million around December 17. Around December 21, 2026 she posted that she was 'exhausted, quite burnt out but overwhelmingly grateful'. She has said she dedicated almost a decade to bringing Lucia to life."
+    say:
+      - "Less than two weeks after launch, she passed 1 million Instagram followers."
+      - "By mid-December, she had about 3 million."
+      - "She says she's exhausted, quite burnt out, but overwhelmingly grateful."
+      - "She says she spent almost a decade bringing Lucia to life."
+    status: confirmed
+    category: characters
+    as_of: 2026-12-23        # checked via web search. Pre-launch follower counts differ by outlet (360,000 vs 434,000) — don't state one
+    recheck_days: 60
+    sources:
+      - url: https://www.nme.com/news/gaming-news/lucia-grand-theft-auto-6-manni-perez-actor-gta6-breakout-year-interview-3979640
+        publisher: NME
+      - url: https://www.complex.com/pop-culture/a/tracewilliamcowen/grand-theft-auto-vi-manni-perez-grateful-2026
+        publisher: Complex
+      - url: https://www.comingsoon.net/games/news/2247435-gta-6-jason-lucia-actors-huge-wins-outside-vice-city
+        publisher: ComingSoon
+        date: 2026-12-16
+      - url: https://x.com/Complex/status/2127941768767230363
+        publisher: Complex on X (1 million milestone)
+      - url: https://tech.yahoo.com/gaming/articles/gta-6-lucia-actor-dedicated-173604864.html
+        publisher: Yahoo Tech (almost a decade)
+
+  - id: gta6_no_official_snow
+    claim: "As of December 22, 2026, Rockstar has not announced snow or a Christmas event for GTA VI. Clips showing snow in Leonida were made by modders and do not show the standard game."
+    say:
+      - "Rockstar hasn't announced snow or a Christmas event for GTA 6."
+      - "The snow clips going around were made by modders."
+    status: confirmed
+    category: world
+    as_of: 2026-12-23        # checked via web search; could change any day over the holidays
+    recheck_days: 3
+    sources:
+      - url: https://sixshore.com/news/gta6-snow-christmas-event/
+        publisher: SixShore
+      - url: https://www.nacionale.com/en/articles/does-it-snow-in-gta-6-leonida-snow-mod-gta-6-online-christmas
+        publisher: Nacionale
+      - url: https://www.ibtimes.sg/gta-6-christmas-update-snow-coming-vice-city-what-rockstar-has-actually-confirmed-97661
+        publisher: IBTimes Singapore
+
+  - id: gta6_christmas_house
+    claim: "GTA VI has a Christmas House on Sunset Drive in Key Lento. It is decorated all year round, not just in December, and its Christmas lights come on at night. A speedboat called Rudolph Tao sits in the yard."
+    say:
+      - "There's a Christmas House on Sunset Drive in Key Lento."
+      - "It's decorated all year, and the lights come on at night."
+      - "There's a speedboat called Rudolph Tao in the yard."
+    status: confirmed
+    category: world
+    as_of: 2026-12-23        # checked via web search; in-game detail documented by several independent guides. Guides disagree on the house's colours — don't describe them
+    recheck_days: 90
+    sources:
+      - url: https://www.techloy.com/gta-6-christmas-house-location-snow/
+        publisher: Techloy
+      - url: https://gtascoop.com/guides/gta-6-christmas-house/
+        publisher: GTAScoop
+      - url: https://gta6info.com/wiki/Christmas_House
+        publisher: GTA 6 Wiki (gta6info)
+
+  - id: gta_online_holidays_2026
+    claim: "GTA Online's 2026 holiday event runs from December 17, 2026 to January 6, 2027. It brings snow to Los Santos, and every player can claim a free Maibatsu MonstroCiti."
+    say:
+      - "GTA Online's holiday event runs from December 17th to January 6th."
+      - "It has snow in Los Santos and a free Maibatsu MonstroCiti."
+    status: confirmed
+    category: updates
+    as_of: 2026-12-23        # checked via web search. The event window is agreed; outlets disagree on when the snow itself starts and stops — never give snow dates
+    recheck_days: 14
+    sources:
+      - url: https://worthplaying.com/article/2026/12/3/news/151576-grand-theft-auto-online-update-adds-free-maibatsu-monstrociti-yeti-hunt-festive-gifts-snowball-deathmatches-and-more/
+        publisher: Worthplaying
+        date: 2026-12-03
+      - url: https://www.thexboxhub.com/gta-online-gets-festive-with-snow-free-cars-and-christmas-chaos-in-december-update/
+        publisher: TheXboxHub
+      - url: https://savepointmag.com/2026/12/08/gta-online-holidays-free-maibatsu-monstrociti-yeti-hunt-snow/
+        publisher: SavePoint
+        date: 2026-12-08

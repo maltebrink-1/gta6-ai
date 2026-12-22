@@ -1,0 +1,35 @@
+id: 2026-12-23-justice-four-us-number-ones-date-by-date
+status: ready
+created: '2026-12-23'
+author: claude
+format: timeline
+title: "Justice's Four US No. 1s, Ending With GTA 6"
+hook_text: "GTA 6 JUST MADE IT FOUR"
+theme: wanted_level
+lines:
+- text: GTA 6 just handed Justice another American number one.
+  kind: hook
+  facts: [justice_score_top_dance_albums]
+- text: July 2007. Their album Cross tops Billboard's dance albums chart for one week.
+  kind: claim
+  facts: [justice_score_top_dance_albums]
+  card: {type: date, big: JUL 2007, small: CROSS}
+- text: Then, nine years of waiting. December 2016, Woman gets them back on top.
+  kind: claim
+  facts: [justice_score_top_dance_albums]
+  card: {type: date, big: DEC 2016, small: WOMAN}
+- text: May 2024. Hyperdrama makes it three, again for just one week.
+  kind: claim
+  facts: [justice_score_top_dance_albums]
+  card: {type: date, big: MAY 2024, small: HYPERDRAMA}
+- text: And on the chart dated December 26th, 2026, the GTA 6 score debuts at number one, with 41,000 US album units.
+  kind: claim
+  facts: [justice_score_top_dance_albums]
+  card: {type: stat, big: '41,000', small: US UNITS IN WEEK ONE}
+- text: My Only Vice, with The Weeknd, also lands on the Hot 100, at number 81.
+  kind: claim
+  facts: [justice_my_only_vice_hot100]
+- text: Cross, Woman, Hyperdrama or GTA 6? Comment your pick and follow.
+  kind: cta
+description: "Justice's No. 1s on Billboard's US Top Dance Albums chart, date by date: Cross (July 2007), Woman (December 2016), Hyperdrama (May 2024) and Grand Theft Auto VI: Original Score, which debuted on top of the chart dated December 26, 2026 with 41,000 equivalent album units. 'My Only Vice' featuring The Weeknd also debuted at No. 81 on the Billboard Hot 100."
+tags: [GTA 6, GTA 6 score, Justice, Hyperdrama, The Weeknd, My Only Vice, Billboard, GTA 6 music, GTA VI]

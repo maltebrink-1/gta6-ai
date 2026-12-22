@@ -1,0 +1,39 @@
+id: 2026-12-23-does-it-snow-in-gta6-christmas-qna
+status: ready
+created: '2026-12-23'
+author: claude
+format: qna
+title: "Does It Snow in GTA 6 at Christmas?"
+hook_text: "SNOW IN GTA 6?"
+theme: ocean_breeze
+lines:
+- text: Is it going to snow in GTA 6 this Christmas?
+  kind: hook
+- text: Rockstar hasn't announced any snow, or any Christmas event, for GTA 6.
+  kind: claim
+  facts: [gta6_no_official_snow]
+  card: {type: text, big: NOT ANNOUNCED, small: AS OF DECEMBER 22}
+- text: So what about those snowy Vice City clips?
+  kind: question
+- text: Made by modders. That's not the standard game.
+  kind: claim
+  facts: [gta6_no_official_snow]
+- text: Is there anything festive in Leonida?
+  kind: question
+- text: Yes! Find the Christmas House on Sunset Drive in Key Lento. It's decorated all year, so go at night, when the lights come on.
+  kind: claim
+  facts: [gta6_christmas_house]
+  card: {type: text, big: CHRISTMAS HOUSE, small: SUNSET DRIVE · KEY LENTO}
+- text: There's even a speedboat in the yard called Rudolph Tao.
+  kind: claim
+  facts: [gta6_christmas_house]
+- text: And if you need real snow?
+  kind: question
+- text: That's GTA Online. Its holiday event runs until January 6th, with snow in Los Santos.
+  kind: claim
+  facts: [gta_online_holidays_2026]
+  card: {type: date, big: JAN 6, small: GTA ONLINE EVENT ENDS}
+- text: Should Vice City get snow? Comment and follow.
+  kind: cta
+description: "Does it snow in GTA VI? As of December 22, 2026, Rockstar has not announced snow or a Christmas event for GTA VI, and the snowy clips going around were made by modders. The game does have a Christmas House on Sunset Drive in Key Lento that is decorated all year. GTA Online's holiday event, with snow in Los Santos, runs from December 17, 2026 to January 6, 2027."
+tags: [GTA 6, GTA 6 snow, GTA 6 Christmas, Christmas House, Key Lento, Vice City, GTA Online, GTA VI]

@@ -1,0 +1,36 @@
+id: 2026-12-23-famitsu-poll-zelda-vs-gta6
+status: ready
+created: '2026-12-23'
+author: claude
+format: versus
+title: "Japan's Famitsu Poll Puts Zelda Above GTA 6"
+hook_text: "ZELDA BEATS GTA 6 IN JAPAN"
+theme: sunset_drive
+lines:
+- text: GTA 6 just lost a game of the year vote in Japan.
+  kind: hook
+  facts: [famitsu_2026_creator_poll]
+- text: Famitsu magazine asked 186 creators and famous game fans to pick their five favorites of 2026.
+  kind: claim
+  facts: [famitsu_2026_creator_poll]
+  card: {type: stat, big: '186', small: FAMITSU VOTERS}
+- text: First place? The new Ocarina of Time on Switch 2. GTA 6 finished second.
+  kind: claim
+  facts: [famitsu_2026_creator_poll]
+  card: {type: versus, big: ZELDA VS GTA 6, small: ZELDA TAKES FIRST}
+- text: Behind them came Resident Evil Requiem, Pokémon Pokopia, and Onimusha, Way of the Sword.
+  kind: claim
+  facts: [famitsu_2026_creator_poll]
+- text: Now flip to Los Angeles. At The Game Awards, GTA 6 won Game of the Year and eight awards in total.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: stat, big: EIGHT WINS, small: THE GAME AWARDS 2026}
+- text: Zelda still grabbed Best Art Direction, the only category GTA 6 lost that night.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+- text: Honestly, second place behind Zelda in Japan is no insult.
+  kind: opinion
+- text: So who got it right, Japan or LA? Comment and follow.
+  kind: cta
+description: "In Famitsu's 2026 year-end poll, 186 game creators and well-known game fans ranked The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) first and Grand Theft Auto VI second, ahead of Resident Evil Requiem, Pokémon Pokopia and Onimusha: Way of the Sword. At The Game Awards on December 10, 2026, GTA VI won eight awards including Game of the Year, while Zelda won Best Art Direction."
+tags: [GTA 6, Famitsu, Ocarina of Time, Zelda, Game of the Year 2026, The Game Awards 2026, GTA 6 awards, GTA VI]
