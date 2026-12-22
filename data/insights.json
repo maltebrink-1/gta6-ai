@@ -7,13 +7,28 @@
   {
    "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
    "title": "GTA 6's Music on Australia's Charts, Date by Date",
-   "views": 96,
+   "views": 113,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 64.0,
-   "engagement": 0.0104,
+   "views_per_day": 75.3,
+   "engagement": 0.0088,
    "format": "timeline",
    "theme": "wanted_level",
+   "length": "medium (35-45 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-19-justice-2011-peak-vs-gta6-score",
+   "title": "Justice's 2011 Peak vs Their GTA 6 Score",
+   "views": 78,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 52.0,
+   "engagement": 0.0128,
+   "format": "versus",
+   "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
     "music"
@@ -51,34 +66,18 @@
    ]
   },
   {
-   "id": "2026-12-19-justice-2011-peak-vs-gta6-score",
-   "title": "Justice's 2011 Peak vs Their GTA 6 Score",
-   "views": 63,
-   "likes": 1,
+   "id": "2026-12-19-myths-about-justices-gta6-score",
+   "title": "Myths About Justice's GTA 6 Score, Busted",
+   "views": 61,
+   "likes": 0,
    "comments": 0,
-   "views_per_day": 42.0,
-   "engagement": 0.0159,
-   "format": "versus",
+   "views_per_day": 40.7,
+   "engagement": 0.0,
+   "format": "myth",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
    "topics": [
     "music"
-   ]
-  },
-  {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1044,
-   "likes": 19,
-   "comments": 0,
-   "views_per_day": 38.0,
-   "engagement": 0.0182,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
-   "topics": [
-    "characters",
-    "history"
    ]
   }
  ],
@@ -135,8 +134,8 @@
   {
    "name": "music",
    "videos": 26,
-   "median_views_per_day": 8.1,
-   "vs_channel": 2.25,
+   "median_views_per_day": 8.9,
+   "vs_channel": 2.49,
    "engagement": 0.0054
   },
   {
@@ -228,8 +227,8 @@
   {
    "name": "timeline",
    "videos": 16,
-   "median_views_per_day": 6.9,
-   "vs_channel": 1.92,
+   "median_views_per_day": 9.3,
+   "vs_channel": 2.6,
    "engagement": 0.0039
   },
   {
@@ -286,8 +285,8 @@
   {
    "name": "wanted_level",
    "videos": 30,
-   "median_views_per_day": 5.0,
-   "vs_channel": 1.39,
+   "median_views_per_day": 5.3,
+   "vs_channel": 1.49,
    "engagement": 0.0
   },
   {
@@ -323,8 +322,8 @@
   {
    "name": "short (<35 s)",
    "videos": 33,
-   "median_views_per_day": 7.4,
-   "vs_channel": 2.06,
+   "median_views_per_day": 8.8,
+   "vs_channel": 2.44,
    "engagement": 0.0022
   },
   {
