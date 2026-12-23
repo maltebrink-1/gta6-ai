@@ -5332,6 +5332,168 @@
       "theme": "sunset_drive",
       "title": "GTA 6's Metacritic Score, Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-21-gta6-tops-playstation-november-downloads": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-23T17:11:35+00:00",
+      "duration": 33.35,
+      "engine": "kokoro",
+      "fact_ids": [
+        "ps_store_nov_2026_downloads"
+      ],
+      "format": "news",
+      "id": "2026-12-21-gta6-tops-playstation-november-downloads",
+      "platforms": {
+        "youtube": {
+          "id": "s6_PaAAMfdI",
+          "privacy": "public",
+          "published_at": "2026-12-23T17:15:39+00:00",
+          "url": "https://youtube.com/shorts/s6_PaAAMfdI"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 75.6,
+      "rendered_at": "2026-12-23T17:11:35+00:00",
+      "review": {
+        "decision": null,
+        "issue": 128,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-gta6-tops-playstation-november-downloads-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-gta6-tops-playstation-november-downloads.mp4"
+      },
+      "script": "content/scripts/2026-12-21-gta6-tops-playstation-november-downloads.yaml",
+      "status": "published",
+      "theme": "neon_night",
+      "title": "GTA 6 Topped PlayStation's November Downloads. So Did Red Dead",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-21-lucia-vs-jason-actors-awards-run": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-23T17:12:50+00:00",
+      "duration": 32.7,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_lead_actors",
+        "gta6_game_awards_2026",
+        "tga_2026_gta6_wins",
+        "bafta_2027_longlist",
+        "nyga_2027_gta6_nominations"
+      ],
+      "format": "versus",
+      "id": "2026-12-21-lucia-vs-jason-actors-awards-run",
+      "platforms": {
+        "youtube": {
+          "id": "tZbI-_DS2Uw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-23T17:15:42+00:00",
+          "scheduled_for": "2026-12-23T17:45:39Z",
+          "url": "https://youtube.com/shorts/tZbI-_DS2Uw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 68.9,
+      "rendered_at": "2026-12-23T17:12:50+00:00",
+      "review": {
+        "decision": null,
+        "issue": 129,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-lucia-vs-jason-actors-awards-run-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-lucia-vs-jason-actors-awards-run.mp4"
+      },
+      "script": "content/scripts/2026-12-21-lucia-vs-jason-actors-awards-run.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Lucia's Actor vs Jason's Actor: Who's Winning Awards Season?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-21-time-best-games-2026-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-23T17:14:08+00:00",
+      "duration": 33.21,
+      "engine": "kokoro",
+      "fact_ids": [
+        "time_best_game_2026",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-21-time-best-games-2026-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "wZmizG1kYGg",
+          "privacy": "scheduled",
+          "published_at": "2026-12-23T17:15:45+00:00",
+          "scheduled_for": "2026-12-23T18:15:39Z",
+          "url": "https://youtube.com/shorts/wZmizG1kYGg"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 71.2,
+      "rendered_at": "2026-12-23T17:14:08+00:00",
+      "review": {
+        "decision": null,
+        "issue": 130,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-time-best-games-2026-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-21-time-best-games-2026-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-21-time-best-games-2026-gta6.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "TIME's Best Games of 2026: GTA 6 and Its Rivals",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-22-gta6-album-us-chart-run-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-23T17:15:32+00:00",
+      "duration": 36.34,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_week3",
+        "gta6_album_billboard_no1",
+        "gta6_album_billboard_week2"
+      ],
+      "format": "timeline",
+      "id": "2026-12-22-gta6-album-us-chart-run-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "CNVrSiKbnrM",
+          "privacy": "scheduled",
+          "published_at": "2026-12-23T17:15:48+00:00",
+          "scheduled_for": "2026-12-23T18:45:39Z",
+          "url": "https://youtube.com/shorts/CNVrSiKbnrM"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 76.1,
+      "rendered_at": "2026-12-23T17:15:32+00:00",
+      "review": {
+        "decision": null,
+        "issue": 131,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-album-us-chart-run-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-album-us-chart-run-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-22-gta6-album-us-chart-run-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Who Knocked GTA 6's Album Off No. 1? Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
