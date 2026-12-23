@@ -1,0 +1,37 @@
+id: 2026-12-24-travis-scott-gta6-video-date-by-date
+status: ready
+created: '2026-12-24'
+author: claude
+format: timeline
+title: "Travis Scott Put Lucia's Actor in a GTA 6 Music Video"
+hook_text: "LUCIA GOES LIVE ACTION"
+theme: sunset_drive
+lines:
+- text: Travis Scott just brought GTA 6 into the real world.
+  kind: hook
+  facts: [travis_scott_gta6_video]
+- text: November 23rd. His song lands on the deluxe edition of GTA 6's album.
+  kind: claim
+  facts: [travis_scott_gta6_video, gta6_album_deluxe]
+  card: {type: date, big: NOV 23, small: THE SONG}
+- text: Mid-December. He's spotted filming in Miami with Manni L. Perez, the actor behind Lucia.
+  kind: claim
+  facts: [travis_scott_gta6_video]
+  card: {type: text, big: MIAMI, small: THE SHOOT}
+- text: December 22nd. A teaser drops.
+  kind: claim
+  facts: [travis_scott_gta6_video]
+  card: {type: date, big: DEC 22, small: THE TEASER}
+- text: One day later, the full video is out, directed by Gabriel Moses.
+  kind: claim
+  facts: [travis_scott_gta6_video]
+  card: {type: date, big: DEC 23, small: THE VIDEO}
+- text: Look closely at Perez. Some of her outfits are inspired by what Lucia wears in the game.
+  kind: claim
+  facts: [travis_scott_gta6_video]
+- text: Honestly, this makes me want a whole live-action GTA short film.
+  kind: opinion
+- text: Which Lucia outfit is the best? Comment and follow.
+  kind: cta
+description: "Travis Scott released a live-action music video for his GTA VI song on December 23, 2026, starring Manni L. Perez, the actor behind Lucia, and directed by Gabriel Moses. The song came out on the deluxe edition of Grand Theft Auto VI: The Album on November 23; the pair were spotted filming in Miami in mid-December and a teaser followed on December 22."
+tags: [GTA 6, Travis Scott, Lucia, Manni L. Perez, Gabriel Moses, GTA 6 music, GTA 6 album, GTA VI]

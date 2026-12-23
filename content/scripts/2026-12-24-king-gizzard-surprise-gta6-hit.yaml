@@ -1,0 +1,37 @@
+id: 2026-12-24-king-gizzard-surprise-gta6-hit
+status: ready
+created: '2026-12-24'
+author: claude
+format: spotlight
+title: "This Band Can't Explain Its Own GTA 6 Hit"
+hook_text: "NOT SURE HOW THAT HAPPENED"
+theme: sunset_drive
+lines:
+- text: This band's first ever Hot 100 hit came from GTA 6.
+  kind: hook
+  facts: [flower_hurricane_hot100_run]
+- text: Meet King Gizzard and the Lizard Wizard, from Australia.
+  kind: claim
+  facts: [flower_hurricane_hot100_run]
+  card: {type: text, big: KING GIZZARD, small: AND THE LIZARD WIZARD}
+- text: They're on Flower in a Hurricane with Justice, Tame Impala and SZA. You heard it in GTA 6's launch trailer.
+  kind: claim
+  facts: [gta6_flower_hurricane_single]
+- text: In October, it entered America's Hot 100 at number 62.
+  kind: claim
+  facts: [flower_hurricane_hot100_run]
+  card: {type: stat, big: 'NO. 62', small: HOT 100 DEBUT}
+- text: Then GTA 6 launched, and it shot up to number 11.
+  kind: claim
+  facts: [flower_hurricane_hot100_run]
+  card: {type: stat, big: 'NO. 11', small: HOT 100 PEAK}
+- text: Frontman Stu Mackenzie's reaction? "Not sure how that happened!"
+  kind: claim
+  facts: [king_gizzard_not_sure]
+- text: Mackenzie doesn't even know if that's still them playing the guitar riff.
+  kind: claim
+  facts: [king_gizzard_not_sure]
+- text: Did GTA 6 introduce you to them? Comment and follow.
+  kind: cta
+description: "King Gizzard & the Lizard Wizard scored their first Billboard Hot 100 hit with GTA VI's 'Flower in a Hurricane', with Justice, Tame Impala and SZA. It debuted at No. 62 (chart dated October 31, 2026) and peaked at No. 11 (December 5). Frontman Stu Mackenzie told SPIN 'Not sure how that happened!' and told Guitar World he doesn't know if it's still the band on the guitar riff."
+tags: [GTA 6, King Gizzard, Flower in a Hurricane, Justice, Tame Impala, SZA, GTA 6 trailer song, GTA 6 music, GTA VI]

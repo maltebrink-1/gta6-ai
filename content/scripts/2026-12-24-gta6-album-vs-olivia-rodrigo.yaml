@@ -1,0 +1,35 @@
+id: 2026-12-24-gta6-album-vs-olivia-rodrigo
+status: ready
+created: '2026-12-24'
+author: claude
+format: versus
+title: "GTA 6's Album vs Olivia Rodrigo: Unlucky by One Week"
+hook_text: "UNLUCKY BY ONE WEEK"
+theme: wanted_level
+lines:
+- text: GTA 6's album just had some brutal chart luck.
+  kind: hook
+  facts: [gta6_album_billboard_week3, rodrigo_billboard_sixth_week]
+- text: On the US chart dated December 19th, it earned 82,000 units. That got it second place.
+  kind: claim
+  facts: [gta6_album_billboard_week3]
+  card: {type: stat, big: '82,000', small: 'GTA 6 ALBUM: NO. 2'}
+- text: The problem? Don Toliver's new album showed up with 207,000.
+  kind: claim
+  facts: [gta6_album_billboard_week3]
+- text: One week later, Olivia Rodrigo took number one with just 80,000.
+  kind: claim
+  facts: [rodrigo_billboard_sixth_week]
+  card: {type: stat, big: '80,000', small: 'OLIVIA RODRIGO: NO. 1'}
+- text: Ouch. Fewer units, better spot.
+  kind: opinion
+- text: But she earned it. That's six weeks on top, the most of any album in 2026.
+  kind: claim
+  facts: [rodrigo_billboard_sixth_week]
+- text: GTA 6 got two, and it's the first video game soundtrack ever to get there.
+  kind: claim
+  facts: [gta6_album_billboard_week2, gta6_album_billboard_no1]
+- text: Rodrigo or GTA 6, who's on your playlist? Comment and follow.
+  kind: cta
+description: "Chart timing matters: Grand Theft Auto VI: The Album earned 82,000 equivalent album units on the Billboard 200 dated December 19, 2026 and finished No. 2 behind Don Toliver's Nitrous (207,000). One week later, Olivia Rodrigo returned to No. 1 with 80,000, her album's sixth week on top. The GTA VI album spent two weeks at No. 1 and is the first video game soundtrack to top the chart."
+tags: [GTA 6, GTA 6 album, Olivia Rodrigo, Don Toliver, Billboard 200, GTA 6 music, GTA 6 soundtrack, GTA VI]

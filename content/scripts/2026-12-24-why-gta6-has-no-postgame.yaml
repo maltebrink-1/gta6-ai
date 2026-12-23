@@ -1,0 +1,33 @@
+id: 2026-12-24-why-gta6-has-no-postgame
+status: ready
+created: '2026-12-24'
+author: claude
+format: explainer
+title: "Why GTA 6 Has No Postgame (No Spoilers)"
+hook_text: "IT STARTED WITH GTA 4"
+theme: sunset_drive
+lines:
+- text: GTA 6 has no real postgame, and there's a reason.
+  kind: hook
+  facts: [gta6_no_postgame]
+- text: No spoilers here. When the story ends, the game puts you back before the final mission.
+  kind: claim
+  facts: [gta6_no_postgame]
+  card: {type: text, big: REWIND, small: BEFORE THE FINAL MISSION}
+- text: You can still explore the open world from there.
+  kind: claim
+  facts: [gta6_no_postgame]
+- text: So why not carry on afterwards? Rockstar North's Rob Nelson told VGC he'd replayed GTA 4.
+  kind: claim
+  facts: [nelson_postgame_gta4]
+- text: Nelson says being dropped back into that world after the story left him feeling quite empty. Like purgatory.
+  kind: claim
+  facts: [nelson_postgame_gta4]
+  card: {type: text, big: PURGATORY, small: ROB NELSON ON GTA 4}
+- text: Nelson also says GTA 6 would have needed too many different game states.
+  kind: claim
+  facts: [nelson_postgame_gta4]
+- text: Good call, or do you miss it? Comment without spoilers, and follow.
+  kind: cta
+description: "Spoiler-free: after GTA VI's story ends, the game returns you to a point before the final mission. Rockstar North co-studio head Rob Nelson told Video Games Chronicle that replaying GTA IV, which left him feeling 'quite empty' once its story was over, influenced the decision, and that a postgame would have meant supporting too many different game states."
+tags: [GTA 6, GTA 6 postgame, GTA 6 free roam, GTA 4, Rob Nelson, Rockstar North, GTA 6 story, GTA VI]

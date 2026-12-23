@@ -2832,3 +2832,131 @@ facts:
       - url: https://savepointmag.com/2026/12/08/gta-online-holidays-free-maibatsu-monstrociti-yeti-hunt-snow/
         publisher: SavePoint
         date: 2026-12-08
+
+  # ── Added 2026-12-24 ───────────────────────────────────────────────────────
+  - id: travis_scott_gta6_video
+    claim: "Travis Scott released a live-action music video for his GTA VI song 'Burn This S*** Down' on YouTube on December 23, 2026, starring Manni L. Perez, the actor who plays Lucia. The song came out on November 23, 2026 on the deluxe edition of Grand Theft Auto VI: The Album. Scott and Perez were spotted filming in Miami in mid-December, and a teaser followed on December 22. Gabriel Moses directed it, and some of Perez's outfits are inspired by clothes Lucia wears in the game."
+    say:
+      - "On December 23rd, Travis Scott released a live-action GTA 6 music video starring Lucia's actor."
+      - "It was filmed in Miami and directed by Gabriel Moses."
+      - "Some of her outfits are inspired by Lucia's clothes in the game."
+    status: confirmed
+    category: music
+    as_of: 2026-12-24        # checked via web search. The song title has a swear word — never say it. Rockstar has not publicly confirmed being involved in the video, so don't call it a Rockstar video
+    recheck_days: 180
+    sources:
+      - url: https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035
+        publisher: Kotaku
+        date: 2026-12-23
+      - url: https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/
+        publisher: RockstarINTEL
+      - url: https://www.complex.com/music/a/tracewilliamcowen/travis-scott-gta-vi-manni-l-perez-video
+        publisher: Complex
+      - url: https://www.invenglobal.com/articles/30347/gta-6s-lucia-actress-drops-first-look-at-travis-scotts-burn-this-shit-down-video-out-december-23
+        publisher: Inven Global (teaser)
+      - url: https://wild941.com/2026/12/14/travis-scott-spotted-shooting-music-video-in-miami-with-gta-6-lucia-actress-manni-l-perez/
+        publisher: WiLD 94.1 (filming in Miami)
+        date: 2026-12-14
+
+  - id: flower_hurricane_hot100_run
+    claim: "'Flower in a Hurricane' debuted at No. 62 on the US Billboard Hot 100 dated October 31, 2026, was at No. 45 on the November 28 chart, jumped 34 places to a peak of No. 11 on the December 5 chart after GTA VI launched, and was at No. 25 on the December 12 chart. It is the first Hot 100 hit for Australian band King Gizzard & the Lizard Wizard."
+    say:
+      - "The song debuted at number 62 on the Hot 100 dated October 31st."
+      - "After GTA 6 launched, it jumped 34 places to number 11."
+      - "It's King Gizzard and the Lizard Wizard's first Hot 100 hit."
+    status: confirmed
+    category: music
+    as_of: 2026-12-24        # checked via web search. No position verified for the December 26 chart — don't state a current one
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/chart-beat/king-gizzard-and-the-lizard-wizard-first-hot-100-hit-gta-6-1236368170/
+        publisher: Billboard
+      - url: https://x.com/chartdata/status/2127594346128068989
+        publisher: chart data on X
+      - url: https://www.musictimes.com/articles/113498/20261207/justice-tame-impala-sza-king-gizzard-collaboration-jumps-no-11-hot-100.htm
+        publisher: Music Times
+        date: 2026-12-07
+      - url: https://readdork.com/news/king-gizzard-not-sure-how-gta-6
+        publisher: Dork
+
+  - id: king_gizzard_not_sure
+    claim: "King Gizzard & the Lizard Wizard frontman Stu Mackenzie told SPIN 'Not sure how that happened!' about 'Flower in a Hurricane' reaching No. 11 on the Billboard Hot 100. He told Guitar World he doesn't know whether it is still the band playing the guitar riff on the finished song."
+    say:
+      - "Frontman Stu Mackenzie's reaction? 'Not sure how that happened!'"
+      - "Mackenzie says he doesn't even know if that's still them playing the guitar riff."
+    status: confirmed
+    attribution: "Mackenzie"
+    category: music
+    as_of: 2026-12-24        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://readdork.com/news/king-gizzard-not-sure-how-gta-6
+        publisher: Dork (quoting SPIN and Guitar World)
+      - url: https://rombomagazine.com/king-gizzards-gta-vi-song-reaches-number-11-and-the-band-cant-quite-explain-it/
+        publisher: ROMBO Magazine
+
+  - id: rodrigo_billboard_sixth_week
+    claim: "Olivia Rodrigo's album 'you seem pretty sad for a girl so in love' rose from No. 3 back to No. 1 on the US Billboard 200 dated December 26, 2026, its sixth total week on top, with 80,000 equivalent album units in the week ending December 17, according to Luminate. That is the most weeks at No. 1 of any album in 2026."
+    say:
+      - "Olivia Rodrigo went back to number one with 80,000 units."
+      - "It's her album's sixth week on top, the most of any album in 2026."
+    status: confirmed
+    category: music
+    as_of: 2026-12-24        # checked via web search. GTA VI: The Album's own position on this chart was NOT found — don't state one
+    recheck_days: 30
+    sources:
+      - url: https://www.billboard.com/lists/olivia-rodrigo-mariah-carey-chart-highlights-dec-26-2026/
+        publisher: Billboard
+      - url: https://musicindustryweekly.com/olivia-rodrigo-logs-sixth-week-atop-billboard-200/
+        publisher: Music Industry Weekly
+      - url: https://www.goldderby.com/lists/billboard-200-chart-topping-albums-of-2026
+        publisher: Gold Derby
+
+  - id: gta6_no_postgame
+    claim: "GTA VI has no traditional postgame: after the story ends, the game returns players to a point before the final mission, where they can keep exploring the open world."
+    say:
+      - "Finish GTA 6's story and the game puts you back before the final mission."
+      - "You can keep exploring the open world from there."
+    status: confirmed
+    category: world
+    as_of: 2026-12-24        # checked via web search. Keep scripts spoiler-free: no endings, no fates
+    recheck_days: 60
+    sources:
+      - url: https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/
+        publisher: Video Games Chronicle
+      - url: https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/
+        publisher: Forbes
+        date: 2026-12-22
+
+  - id: nelson_postgame_gta4
+    claim: "Rockstar North co-studio head Rob Nelson told VGC that replaying GTA IV influenced GTA VI's lack of a postgame. Being dropped back into GTA IV's world after its story left him feeling 'quite empty', and he said 'It felt like this purgatory'. He also said a GTA VI postgame would have meant supporting too many different game states."
+    say:
+      - "Rob Nelson told VGC that replaying GTA 4 shaped the decision."
+      - "Nelson said being back in GTA 4's world after the story felt like purgatory."
+    status: confirmed
+    attribution: "Nelson"
+    category: world
+    as_of: 2026-12-24        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/
+        publisher: Video Games Chronicle
+      - url: https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/
+        publisher: Forbes
+        date: 2026-12-22
+      - url: https://libertycity.net/news/gta-6/10754-rockstar-explains-the-absence-of-a.html
+        publisher: LibertyCity
+
+  - id: acep_gta6_hospital_letter
+    claim: "In a letter dated December 15, 2026, the American College of Emergency Physicians (ACEP) asked Rockstar's Sam Houser to remove missions and scenarios in GTA VI that encourage violence against healthcare workers or in hospitals, and to make hospitals no-violence zones. As of December 23, 2026, no public response from Rockstar had been reported."
+    say:
+      - "America's emergency physicians' group asked Rockstar to make GTA 6's hospitals no-violence zones."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-24        # checked via web search. The '38,000 doctors' headline figure is not verified — don't use it
+    recheck_days: 7
+    sources:
+      - url: https://www.beckershospitalreview.com/workforce/emergency-physician-group-calls-on-rockstar-to-remove-hospital-violence-in-new-grand-theft-auto-game/
+        publisher: Becker's Hospital Review
+      - url: https://www.fox32chicago.com/video/fmc-brvm6n2bl09bx8mr
+        publisher: FOX 32 Chicago
