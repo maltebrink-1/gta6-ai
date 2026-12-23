@@ -1,13 +1,13 @@
 {
  "date": "2026-12-23",
- "collected_at": "2026-12-23T09:48:39+00:00",
+ "collected_at": "2026-12-23T22:49:03+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 19688,
-   "videos": 127
+   "views": 19997,
+   "videos": 131
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -725,13 +725,13 @@
     "title": "Did GTA 6 Just Lift Britain's Shopping Numbers?"
    },
    "Xw1KuEFWgXk": {
-    "views": 140,
+    "views": 188,
     "likes": 2,
     "comments": 0,
     "title": "GTA 6's Music on Australia's Charts, Date by Date"
    },
    "EFaQg15YEmo": {
-    "views": 91,
+    "views": 92,
     "likes": 1,
     "comments": 0,
     "title": "Justice's 2011 Peak vs Their GTA 6 Score"
@@ -743,34 +743,58 @@
     "title": "Myths About Justice's GTA 6 Score, Busted"
    },
    "2hKxyE4_GJw": {
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Album Went From 34 Tracks to 57, Date by Date"
    },
    "9aMoelnp1p0": {
-    "views": 20,
+    "views": 31,
     "likes": 1,
     "comments": 0,
     "title": "Is GTA 6 Getting Official Figures?"
    },
    "LFWgAtkO4JQ": {
-    "views": 35,
+    "views": 70,
     "likes": 1,
     "comments": 0,
     "title": "Justice vs Overmono: GTA 6's Two Music Duos"
    },
    "E5Hp6WJhMdA": {
-    "views": 326,
-    "likes": 3,
+    "views": 496,
+    "likes": 5,
     "comments": 0,
     "title": "Who Made GTA 6's Pause Menu Music?"
    },
    "JYjVEqF8Gm4": {
-    "views": 7,
+    "views": 15,
     "likes": 1,
     "comments": 0,
     "title": "GTA 6's Metacritic Score, Date by Date"
+   },
+   "s6_PaAAMfdI": {
+    "views": 20,
+    "likes": 0,
+    "comments": 0,
+    "title": "GTA 6 Topped PlayStation's November Downloads. So Did Red Dead"
+   },
+   "tZbI-_DS2Uw": {
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "title": "Lucia's Actor vs Jason's Actor: Who's Winning Awards Season?"
+   },
+   "wZmizG1kYGg": {
+    "views": 10,
+    "likes": 0,
+    "comments": 0,
+    "title": "TIME's Best Games of 2026: GTA 6 and Its Rivals"
+   },
+   "CNVrSiKbnrM": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "title": "Who Knocked GTA 6's Album Off No. 1? Date by Date"
    }
   },
   "daily": [
@@ -800,7 +824,7 @@
    },
    {
     "day": "2026-12-19",
-    "views": 35,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "subscribersGained": 0,
@@ -810,6 +834,14 @@
     "day": "2026-12-20",
     "views": 18,
     "likes": 0,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-21",
+    "views": 254,
+    "likes": -1,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
