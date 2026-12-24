@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "published_videos": 135,
  "enough_data": true,
- "channel_median_views_per_day": 3.2,
+ "channel_median_views_per_day": 2.9,
  "top_videos": [
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 565,
+   "views": 569,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 226.0,
+   "views_per_day": 162.6,
    "engagement": 0.0088,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -22,11 +22,11 @@
   {
    "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
    "title": "GTA 6's Music on Australia's Charts, Date by Date",
-   "views": 222,
+   "views": 229,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 63.4,
-   "engagement": 0.009,
+   "views_per_day": 50.9,
+   "engagement": 0.0087,
    "format": "timeline",
    "theme": "wanted_level",
    "length": "medium (35-45 s)",
@@ -37,11 +37,11 @@
   {
    "id": "2026-12-20-justice-vs-overmono-gta6-music",
    "title": "Justice vs Overmono: GTA 6's Two Music Duos",
-   "views": 129,
+   "views": 149,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 51.6,
-   "engagement": 0.0233,
+   "views_per_day": 42.6,
+   "engagement": 0.0201,
    "format": "versus",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -55,7 +55,7 @@
    "views": 1055,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 43.1,
+   "views_per_day": 41.4,
    "engagement": 0.0066,
    "format": "list",
    "theme": "wanted_level",
@@ -65,19 +65,19 @@
    ]
   },
   {
-   "id": "2026-12-09-lucia-jason-actors-bafta-list",
-   "title": "Lucia and Jason's Actors Both Made BAFTA's List",
-   "views": 452,
-   "likes": 1,
+   "id": "2026-11-22-lucia-a-first-for-gta",
+   "title": "Why Lucia Is a First for GTA",
+   "views": 1044,
+   "likes": 19,
    "comments": 0,
-   "views_per_day": 36.2,
-   "engagement": 0.0022,
+   "views_per_day": 34.2,
+   "engagement": 0.0182,
    "format": "spotlight",
    "theme": "sunset_drive",
-   "length": "short (<35 s)",
+   "length": "medium (35-45 s)",
    "topics": [
-    "awards",
-    "characters"
+    "characters",
+    "history"
    ]
   }
  ],
@@ -134,91 +134,91 @@
   {
    "name": "music",
    "videos": 31,
-   "median_views_per_day": 7.1,
-   "vs_channel": 2.22,
+   "median_views_per_day": 6.5,
+   "vs_channel": 2.24,
    "engagement": 0.0041
-  },
-  {
-   "name": "awards",
-   "videos": 28,
-   "median_views_per_day": 5.0,
-   "vs_channel": 1.55,
-   "engagement": 0.0
   },
   {
    "name": "history",
    "videos": 31,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.53,
-   "engagement": 0.011
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.66,
+   "engagement": 0.0147
   },
   {
    "name": "reviews",
    "videos": 13,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.53,
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.66,
    "engagement": 0.0201
+  },
+  {
+   "name": "awards",
+   "videos": 28,
+   "median_views_per_day": 4.5,
+   "vs_channel": 1.53,
+   "engagement": 0.0
   },
   {
    "name": "trailers",
    "videos": 5,
-   "median_views_per_day": 4.1,
-   "vs_channel": 1.28,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.38,
    "engagement": 0.0101
   },
   {
    "name": "characters",
    "videos": 28,
-   "median_views_per_day": 3.8,
-   "vs_channel": 1.19,
+   "median_views_per_day": 3.5,
+   "vs_channel": 1.22,
    "engagement": 0.0138
   },
   {
    "name": "release",
    "videos": 32,
    "median_views_per_day": 2.5,
-   "vs_channel": 0.8,
+   "vs_channel": 0.84,
    "engagement": 0.0065
   },
   {
    "name": "records",
    "videos": 15,
-   "median_views_per_day": 2.5,
-   "vs_channel": 0.78,
-   "engagement": 0.0
-  },
-  {
-   "name": "updates",
-   "videos": 7,
-   "median_views_per_day": 1.7,
-   "vs_channel": 0.53,
+   "median_views_per_day": 2.4,
+   "vs_channel": 0.83,
    "engagement": 0.0
   },
   {
    "name": "world",
    "videos": 18,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.5,
+   "vs_channel": 0.53,
+   "engagement": 0.0
+  },
+  {
+   "name": "updates",
+   "videos": 7,
+   "median_views_per_day": 1.6,
+   "vs_channel": 0.55,
    "engagement": 0.0
   },
   {
    "name": "culture",
    "videos": 14,
-   "median_views_per_day": 1.2,
+   "median_views_per_day": 1.1,
    "vs_channel": 0.38,
    "engagement": 0.0
   },
   {
    "name": "tech",
    "videos": 11,
-   "median_views_per_day": 1.1,
+   "median_views_per_day": 1.0,
    "vs_channel": 0.34,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 13,
-   "median_views_per_day": 0.9,
+   "median_views_per_day": 0.8,
    "vs_channel": 0.28,
    "engagement": 0.0101
   }
@@ -227,57 +227,57 @@
   {
    "name": "timeline",
    "videos": 18,
-   "median_views_per_day": 7.6,
-   "vs_channel": 2.36,
+   "median_views_per_day": 6.4,
+   "vs_channel": 2.22,
    "engagement": 0.0039
   },
   {
    "name": "versus",
    "videos": 22,
-   "median_views_per_day": 5.0,
-   "vs_channel": 1.55,
-   "engagement": 0.0064
-  },
-  {
-   "name": "myth",
-   "videos": 6,
-   "median_views_per_day": 4.1,
-   "vs_channel": 1.27,
-   "engagement": 0.0
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.67,
+   "engagement": 0.0094
   },
   {
    "name": "spotlight",
    "videos": 30,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.23,
+   "median_views_per_day": 3.6,
+   "vs_channel": 1.24,
+   "engagement": 0.0
+  },
+  {
+   "name": "myth",
+   "videos": 6,
+   "median_views_per_day": 3.5,
+   "vs_channel": 1.19,
    "engagement": 0.0
   },
   {
    "name": "list",
    "videos": 22,
-   "median_views_per_day": 2.9,
-   "vs_channel": 0.89,
+   "median_views_per_day": 2.7,
+   "vs_channel": 0.93,
    "engagement": 0.012
   },
   {
    "name": "qna",
    "videos": 15,
-   "median_views_per_day": 2.0,
-   "vs_channel": 0.62,
+   "median_views_per_day": 1.9,
+   "vs_channel": 0.66,
    "engagement": 0.0
   },
   {
    "name": "explainer",
    "videos": 14,
-   "median_views_per_day": 1.7,
-   "vs_channel": 0.53,
+   "median_views_per_day": 1.6,
+   "vs_channel": 0.55,
    "engagement": 0.0
   },
   {
    "name": "news",
    "videos": 8,
    "median_views_per_day": 1.1,
-   "vs_channel": 0.36,
+   "vs_channel": 0.4,
    "engagement": 0.0
   }
  ],
@@ -285,36 +285,36 @@
   {
    "name": "sunset_drive",
    "videos": 47,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.53,
-   "engagement": 0.0078
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.38,
+   "engagement": 0.0088
   },
   {
    "name": "wanted_level",
    "videos": 35,
-   "median_views_per_day": 4.5,
-   "vs_channel": 1.41,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.38,
    "engagement": 0.0
   },
   {
    "name": "neon_night",
    "videos": 25,
-   "median_views_per_day": 2.6,
-   "vs_channel": 0.81,
+   "median_views_per_day": 2.4,
+   "vs_channel": 0.83,
    "engagement": 0.0057
   },
   {
    "name": "swamp_glow",
    "videos": 12,
-   "median_views_per_day": 2.3,
-   "vs_channel": 0.72,
+   "median_views_per_day": 2.2,
+   "vs_channel": 0.78,
    "engagement": 0.0126
   },
   {
    "name": "ocean_breeze",
    "videos": 16,
-   "median_views_per_day": 2.2,
-   "vs_channel": 0.7,
+   "median_views_per_day": 2.1,
+   "vs_channel": 0.74,
    "engagement": 0.0
   }
  ],
@@ -322,24 +322,24 @@
   {
    "name": "short (<35 s)",
    "videos": 41,
-   "median_views_per_day": 8.4,
+   "median_views_per_day": 7.6,
    "vs_channel": 2.62,
    "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
    "videos": 88,
-   "median_views_per_day": 3.0,
-   "vs_channel": 0.92,
-   "engagement": 0.0025
+   "median_views_per_day": 2.7,
+   "vs_channel": 0.93,
+   "engagement": 0.0058
   },
   {
    "name": "long (>45 s)",
    "videos": 6,
-   "median_views_per_day": 0.8,
-   "vs_channel": 0.23,
+   "median_views_per_day": 0.7,
+   "vs_channel": 0.22,
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics music, awards and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics music, history and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
 }
