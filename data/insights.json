@@ -7,11 +7,11 @@
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 516,
+   "views": 549,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 206.4,
-   "engagement": 0.0097,
+   "views_per_day": 219.6,
+   "engagement": 0.0091,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -22,14 +22,29 @@
   {
    "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
    "title": "GTA 6's Music on Australia's Charts, Date by Date",
-   "views": 199,
+   "views": 219,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 56.9,
-   "engagement": 0.0101,
+   "views_per_day": 62.6,
+   "engagement": 0.0091,
    "format": "timeline",
    "theme": "wanted_level",
    "length": "medium (35-45 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-20-justice-vs-overmono-gta6-music",
+   "title": "Justice vs Overmono: GTA 6's Two Music Duos",
+   "views": 113,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 45.2,
+   "engagement": 0.0088,
+   "format": "versus",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
    "topics": [
     "music"
    ]
@@ -63,21 +78,6 @@
    "topics": [
     "awards",
     "characters"
-   ]
-  },
-  {
-   "id": "2026-12-20-justice-vs-overmono-gta6-music",
-   "title": "Justice vs Overmono: GTA 6's Two Music Duos",
-   "views": 89,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 35.6,
-   "engagement": 0.0112,
-   "format": "versus",
-   "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "music"
    ]
   }
  ],
@@ -134,8 +134,8 @@
   {
    "name": "music",
    "videos": 29,
-   "median_views_per_day": 7.1,
-   "vs_channel": 2.15,
+   "median_views_per_day": 8.0,
+   "vs_channel": 2.42,
    "engagement": 0.0066
   },
   {
@@ -227,8 +227,8 @@
   {
    "name": "timeline",
    "videos": 18,
-   "median_views_per_day": 7.2,
-   "vs_channel": 2.17,
+   "median_views_per_day": 7.6,
+   "vs_channel": 2.29,
    "engagement": 0.0039
   },
   {
@@ -236,7 +236,7 @@
    "videos": 20,
    "median_views_per_day": 5.2,
    "vs_channel": 1.56,
-   "engagement": 0.0094
+   "engagement": 0.009
   },
   {
    "name": "spotlight",
@@ -287,13 +287,13 @@
    "videos": 45,
    "median_views_per_day": 4.9,
    "vs_channel": 1.48,
-   "engagement": 0.0092
+   "engagement": 0.0091
   },
   {
    "name": "wanted_level",
    "videos": 34,
-   "median_views_per_day": 4.6,
-   "vs_channel": 1.39,
+   "median_views_per_day": 4.7,
+   "vs_channel": 1.42,
    "engagement": 0.0
   },
   {
@@ -322,8 +322,8 @@
   {
    "name": "short (<35 s)",
    "videos": 39,
-   "median_views_per_day": 8.7,
-   "vs_channel": 2.64,
+   "median_views_per_day": 9.6,
+   "vs_channel": 2.91,
    "engagement": 0.0022
   },
   {
