@@ -1,0 +1,37 @@
+id: 2026-12-25-daft-punk-gta6-rumor-date-by-date
+status: ready
+created: '2026-12-25'
+author: claude
+format: timeline
+title: "Did Daft Punk Turn Down GTA 6? Date by Date"
+hook_text: "DAFT PUNK SAID NO?"
+theme: sunset_drive
+lines:
+- text: Did Daft Punk really turn down GTA 6? Let's check the dates.
+  kind: hook
+  facts: [gta6_daft_punk_rumor_denied]
+- text: September 17th. GTA 6's album is announced, with a Travis Scott song called RHYNO.
+  kind: claim
+  facts: [gta6_rhyno_guy_manuel]
+  card: {type: date, big: SEP 17, small: THE ALBUM}
+- text: October 15th. Rockstar names Justice as the composers of the score.
+  kind: claim
+  facts: [gta6_justice_named_composer]
+  card: {type: date, big: OCT 15, small: JUSTICE}
+- text: October 19th. One unverified post on X claims Daft Punk got asked first and said no.
+  kind: claim
+  facts: [gta6_daft_punk_rumor_denied]
+  card: {type: date, big: OCT 19, small: ONE UNVERIFIED POST}
+- text: Then Justice's Xavier de Rosnay gets asked about it by GQ. His answer? It's a fake rumor.
+  kind: claim
+  facts: [gta6_daft_punk_rumor_denied]
+  card: {type: text, big: FAKE RUMOR, small: XAVIER DE ROSNAY TO GQ}
+- text: But here's the twist. Remember RHYNO? It was produced by Guy-Manuel de Homem-Christo, one half of Daft Punk.
+  kind: claim
+  facts: [gta6_rhyno_guy_manuel]
+- text: So there's a bit of Daft Punk in GTA 6 after all.
+  kind: opinion
+- text: Did you spot that credit? Comment and follow.
+  kind: cta
+description: "A single unverified post on X on October 19, 2026 claimed Daft Punk turned down the GTA VI score. Justice's Xavier de Rosnay told GQ it is a fake rumor. There is one real Daft Punk link: Guy-Manuel de Homem-Christo, one half of the duo, produced Travis Scott's RHYNO on Grand Theft Auto VI: The Album, announced September 17. Rockstar named Justice as the score's composers on October 15."
+tags: [GTA 6, Daft Punk, Justice, Travis Scott, RHYNO, GTA 6 music, GTA 6 score, GTA VI]

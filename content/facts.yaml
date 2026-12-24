@@ -1968,9 +1968,11 @@ facts:
     status: reported
     attribution: Kotaku
     category: release
-    as_of: 2026-12-10
+    as_of: 2026-12-25        # re-checked via web search: report unchanged, still no Rockstar announcement
     recheck_days: 14
     sources:
+      - url: https://www.nme.com/news/gaming-news/grand-theft-auto-6-online-release-date-2027-report-summer-3979088
+        publisher: NME (relaying Kotaku)
       - url: https://tech.yahoo.com/gaming/articles/gta-6-online-still-development-233902712.html
         publisher: Kotaku (via Yahoo Tech)
         date: 2026-12-09
@@ -2786,9 +2788,11 @@ facts:
       - "The snow clips going around were made by modders."
     status: confirmed
     category: world
-    as_of: 2026-12-23        # checked via web search; could change any day over the holidays
+    as_of: 2026-12-25        # checked via web search; could change any day over the holidays
     recheck_days: 3
     sources:
+      - url: https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/
+        publisher: FINCHANNEL
       - url: https://sixshore.com/news/gta6-snow-christmas-event/
         publisher: SixShore
       - url: https://www.nacionale.com/en/articles/does-it-snow-in-gta-6-leonida-snow-mod-gta-6-online-christmas
@@ -2960,3 +2964,144 @@ facts:
         publisher: Becker's Hospital Review
       - url: https://www.fox32chicago.com/video/fmc-brvm6n2bl09bx8mr
         publisher: FOX 32 Chicago
+
+  # ── Added 2026-12-25 ───────────────────────────────────────────────────────
+  - id: gta6_daft_punk_rumor_denied
+    claim: "On October 19, 2026, a single unverified post on X claimed Daft Punk had been Rockstar's first choice for the GTA VI score and turned it down. Justice's Xavier de Rosnay dismissed it in an interview with GQ, calling it 'a fake rumour'."
+    say:
+      - "On October 19th, a single post on X claimed Daft Punk had turned GTA 6 down."
+      - "Justice's Xavier de Rosnay told GQ it's a fake rumour."
+    status: confirmed
+    category: music
+    as_of: 2026-12-25        # checked via web search. What is verified is that the claim was made and that de Rosnay denied it — never present the claim itself as true. Interview date differs by outlet, don't give one
+    recheck_days: 180
+    sources:
+      - url: https://www.pushsquare.com/news/2026/12/its-definitely-a-justice-album-justice-talk-about-their-gta-6-music-score-in-fascinating-interview
+        publisher: Push Square (quoting GQ)
+      - url: https://www.xboxygen.com/News/377714-daft-punk-premier-choix-de-rockstar-pour-la-musique-de-gta-6-justice-met-les-choses-au-clair
+        publisher: Xboxygen (quoting GQ)
+        date: 2026-12-09
+      - url: https://www.yahoo.com/entertainment/music/articles/daft-punk-center-unsubstantiated-gta-184433842.html
+        publisher: Yahoo (origin of the claim)
+
+  - id: gta6_rhyno_guy_manuel
+    claim: "Travis Scott's 'RHYNO', on Grand Theft Auto VI: The Album, was produced by Guy-Manuel de Homem-Christo, one half of Daft Punk. It was among the first six songs when the album was announced on September 17, 2026."
+    say:
+      - "On September 17th, GTA 6's album was announced with Travis Scott's song RHYNO."
+      - "RHYNO was produced by Guy-Manuel de Homem-Christo, one half of Daft Punk."
+    status: confirmed
+    category: music
+    as_of: 2026-12-25        # checked via web search. A solo producer credit, not a Daft Punk reunion
+    recheck_days: 365
+    sources:
+      - url: https://mixmag.asia/read/daft-punk-guy-manuel-produced-track-forthcoming-gta-vi-soundtrack-news
+        publisher: Mixmag Asia
+      - url: https://www.vice.com/en/article/gta-6-album-soundtrack-artists-songs-prices/
+        publisher: VICE
+      - url: https://en.wikipedia.org/wiki/Rhyno_(song)
+        publisher: Wikipedia (credits)
+
+  - id: gta6_justice_named_composer
+    claim: "Rockstar named Justice as the composers of GTA VI's original score on October 15, 2026, alongside the game's launch trailer."
+    say:
+      - "On October 15th, Rockstar named Justice as the composers of GTA 6's score."
+    status: confirmed
+    category: music
+    as_of: 2026-12-25        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://gtaintel.com/news/gta-6-daft-punk-rumor-justice-score
+        publisher: GTA Intel
+      - url: https://www.pathline.games/en/articles/daft-punk-refus-rockstar-gta-6-rumeur
+        publisher: Pathline
+      - url: https://www.yahoo.com/entertainment/music/articles/daft-punk-center-unsubstantiated-gta-184433842.html
+        publisher: Yahoo
+
+  - id: justice_watched_not_played
+    claim: "On the French TV show Quotidien (November 24, 2026), Justice said they spent a week at Rockstar's Manhattan headquarters watching GTA VI for several hours a day before taking on the score. Rockstar offered to let them play during development, but they preferred to watch, partly because Xavier de Rosnay gets motion sickness."
+    say:
+      - "Justice spent a week at Rockstar's Manhattan office watching GTA 6 before taking the job."
+      - "Justice were allowed to play GTA 6 during development, but chose to watch instead."
+      - "One reason: Justice's Xavier de Rosnay gets motion sickness."
+    status: confirmed
+    attribution: "Justice"
+    category: music
+    as_of: 2026-12-25        # checked via web search. The 'eight hours a day' figure traces only to RockstarINTEL's translation — don't use it
+    recheck_days: 365
+    sources:
+      - url: https://vice-central.com/gta-vi-justice-quotidien-coulisses-bande-originale/
+        publisher: Vice Central (on Quotidien, TMC)
+      - url: https://rockstarintel.com/justice-watched-gta-vi-for-8-hours-a-day-story-rewrites-changed-it-all/
+        publisher: RockstarINTEL (on Quotidien, TMC)
+      - url: https://rockstarreport.com/news/gta-6-justice-score-story-rewrites
+        publisher: Rockstar Report
+
+  - id: justice_motion_sickness_bbc
+    claim: "Asked by BBC News whether his GTA VI play style is stealthy or violent, Justice's Xavier de Rosnay answered: 'My play style is motion sickness!' At the time of that December 2026 interview, neither member of Justice had played GTA VI yet, and de Rosnay planned to start it with his daughter."
+    say:
+      - "De Rosnay told the BBC: 'My play style is motion sickness!'"
+      - "De Rosnay said he planned to start playing with his daughter."
+    status: confirmed
+    attribution: "de Rosnay"
+    category: music
+    as_of: 2026-12-25        # checked via web search. They may have played since — keep it in the past tense
+    recheck_days: 365
+    sources:
+      - url: https://www.yahoo.com/entertainment/music/new-albums/articles/justice-made-more-music-gta-000043796.html
+        publisher: BBC News (via Yahoo)
+      - url: https://www.inquisitr.com/justice-grand-theft-auto-vi-score-music/
+        publisher: Inquisitr (relaying BBC News)
+
+  - id: gta6_flash_fm_hosts
+    claim: "GTA VI's pop station Flash FM is hosted by Swedish pop star Robyn and model Alex Consani. Robyn's own song 'Show Me Love' is on the station's playlist. Rockstar revealed the station on October 8, 2026."
+    say:
+      - "Flash FM is GTA 6's pop station, hosted by Robyn and Alex Consani."
+      - "Robyn's own song Show Me Love is on the playlist."
+    status: confirmed
+    category: music
+    as_of: 2026-12-25        # checked via web search. Song totals differ by outlet (38, 79, 80) — don't state one
+    recheck_days: 180
+    sources:
+      - url: https://consequence.net/2026/10/gta-6-radio-stations-hosts-details/
+        publisher: Consequence
+      - url: https://www.rollingstone.com/music/music-news/bad-bunny-lana-del-rey-gta-6-radio-stations-1235639652/
+        publisher: Rolling Stone
+      - url: https://www.hotnewhiphop.com/1017039-gta-vi-flash-fm-tracklist
+        publisher: HotNewHipHop (tracklist)
+
+  - id: gta6_the_chamber_hosts
+    claim: "GTA VI's metal station The Chamber 106.6 is hosted by Kerry King and Tom Araya of Slayer, with comedian Brian Posehn as Big Fan Brian. Slayer's own 'Raining Blood' is on the playlist, alongside bands such as Metallica, Megadeth, Pantera and Black Sabbath. Rockstar revealed the station on October 8, 2026."
+    say:
+      - "The Chamber 106.6 is GTA 6's metal station, hosted by Slayer's Kerry King and Tom Araya."
+      - "It plays Slayer's Raining Blood, plus Metallica, Megadeth and Pantera."
+    status: confirmed
+    category: music
+    as_of: 2026-12-25        # checked via web search. Song totals differ by outlet (15 vs 22) — don't state one
+    recheck_days: 180
+    sources:
+      - url: https://www.gamespot.com/articles/all-gta-6-radio-stations-and-songs/
+        publisher: GameSpot
+      - url: https://mobalytics.gg/gamebase/guides/gta-6-soundtrack-radio-stations
+        publisher: Mobalytics
+      - url: https://manofmany.com/entertainment/gaming/gta-vi-radio-stations-revealed
+        publisher: Man of Many
+
+  - id: gta6_cut_activities
+    claim: "Rockstar North's Rob Nelson and Scott Mitchell told the German magazine PC Games (November 25, 2026) that tennis was planned for GTA VI but cut because the team wasn't entirely happy with how it turned out. Cinema and theater visits were dropped for not being interactive enough. Crawling, furnishing homes and crafting were also considered and rejected."
+    say:
+      - "Rockstar told PC Games that tennis was planned for GTA 6, then cut."
+      - "Rockstar says cinemas were dropped because they weren't interactive enough."
+      - "Rockstar also considered crawling, crafting and furnishing your home."
+    status: confirmed
+    attribution: "Rockstar"
+    category: world
+    as_of: 2026-12-25        # checked via web search. PC Games gives no detailed reason for crawling, furnishing or crafting — don't invent one
+    recheck_days: 180
+    sources:
+      - url: https://www.pcgames.de/GTA-6-Spiel-55239/News/GTA-6-Perfectionism-sometimes-gets-in-the-way-Interview-with-Rob-Nelson-1561144/
+        publisher: PC Games
+        date: 2026-11-25
+      - url: https://tech.yahoo.com/gaming/articles/gta-6-couldve-had-tennis-113806446.html
+        publisher: Yahoo Tech
+      - url: https://rockstarintel.com/rob-nelson-explains-why-tennis-theatres-was-removed-from-gta-6/
+        publisher: RockstarINTEL

@@ -1,0 +1,30 @@
+id: 2026-12-25-gta6-features-rockstar-cut
+status: ready
+created: '2026-12-25'
+author: claude
+format: list
+title: "5 Things Rockstar Left Out of GTA 6"
+hook_text: "CUT FROM GTA 6"
+theme: wanted_level
+lines:
+- text: Rockstar planned tennis for GTA 6, then cut it. What else went?
+  kind: hook
+  facts: [gta6_cut_activities]
+- text: Number one, tennis. Rockstar told PC Games it was planned, but the team wasn't entirely happy with how it turned out.
+  kind: claim
+  facts: [gta6_cut_activities]
+  card: {type: text, big: TENNIS, small: "PLANNED, THEN CUT"}
+- text: Number two, trips to the cinema and theater. Rockstar says they just weren't interactive enough.
+  kind: claim
+  facts: [gta6_cut_activities]
+  card: {type: text, big: CINEMAS, small: NOT INTERACTIVE ENOUGH}
+- text: Three, crawling. Four, crafting. And five, furnishing your own home. Rockstar considered all of them, then said no.
+  kind: claim
+  facts: [gta6_cut_activities]
+  card: {type: text, big: 'CRAWL, CRAFT, DECORATE', small: CONSIDERED AND REJECTED}
+- text: Crafting I can live without. But decorating Jason and Lucia's place? That one hurts.
+  kind: opinion
+- text: Which one would you bring back? Tell me in the comments, and follow for more GTA 6.
+  kind: cta
+description: "Rockstar North's Rob Nelson and Scott Mitchell told German magazine PC Games in November 2026 what didn't make it into GTA VI. Tennis was planned but cut because the team wasn't entirely happy with it, cinema and theater visits weren't interactive enough, and crawling, crafting and furnishing homes were considered and rejected."
+tags: [GTA 6, GTA 6 cut content, GTA 6 tennis, Rob Nelson, Rockstar North, PC Games, GTA 6 features, GTA VI]

@@ -1,0 +1,39 @@
+id: 2026-12-25-robyn-vs-slayer-gta6-radio
+status: ready
+created: '2026-12-25'
+author: claude
+format: versus
+title: "Robyn vs Slayer: GTA 6's Wildest Radio Matchup"
+hook_text: "ROBYN VS SLAYER"
+theme: wanted_level
+lines:
+- text: Robyn versus Slayer. Only GTA 6 radio could make this happen.
+  kind: hook
+  facts: [gta6_flash_fm_hosts, gta6_the_chamber_hosts]
+- text: "On one side: Flash FM, the pop station. Your hosts are Robyn and Alex Consani."
+  kind: claim
+  facts: [gta6_flash_fm_hosts]
+  card: {type: text, big: FLASH FM, small: ROBYN + ALEX CONSANI}
+- text: "On the other: The Chamber, pure metal, run by Slayer's Kerry King and Tom Araya."
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+  card: {type: text, big: THE CHAMBER, small: KERRY KING + TOM ARAYA}
+- text: They even brought backup. Comedian Brian Posehn plays Big Fan Brian.
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+- text: Now the fun part. Both sides play their own songs.
+  kind: claim
+  facts: [gta6_flash_fm_hosts, gta6_the_chamber_hosts]
+- text: Flash FM has Robyn's Show Me Love.
+  kind: claim
+  facts: [gta6_flash_fm_hosts]
+- text: The Chamber answers with Raining Blood, plus Metallica, Megadeth and Pantera.
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+  card: {type: text, big: RAINING BLOOD, small: SLAYER · THE CHAMBER}
+- text: For a calm beach drive, I'm picking Robyn. For a five-star chase? Slayer, every time.
+  kind: opinion
+- text: Which station never leaves your car? Comment and follow.
+  kind: cta
+description: "Two of GTA VI's radio stations, head to head. Pop station Flash FM is hosted by Robyn and Alex Consani and plays Robyn's own Show Me Love. Metal station The Chamber 106.6 is hosted by Slayer's Kerry King and Tom Araya with comedian Brian Posehn, and plays Slayer's Raining Blood alongside Metallica, Megadeth and Pantera."
+tags: [GTA 6, GTA 6 radio, Flash FM, The Chamber, Robyn, Slayer, Alex Consani, GTA 6 music, GTA VI]

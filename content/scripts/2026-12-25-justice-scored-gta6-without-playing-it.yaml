@@ -1,0 +1,38 @@
+id: 2026-12-25-justice-scored-gta6-without-playing-it
+status: ready
+created: '2026-12-25'
+author: claude
+format: timeline
+title: "Justice Scored GTA 6 Without Playing It"
+hook_text: "THEY JUST WATCHED"
+theme: sunset_drive
+lines:
+- text: Justice scored GTA 6 without ever picking up the controller.
+  kind: hook
+  facts: [justice_watched_not_played]
+- text: "First, the audition. Justice spent a week at Rockstar's Manhattan office, just watching GTA 6."
+  kind: claim
+  facts: [justice_watched_not_played]
+  card: {type: text, big: ONE WEEK, small: WATCHING GTA 6}
+- text: Then they took the job, and Rockstar offered them the controller. Justice preferred to keep watching.
+  kind: claim
+  facts: [justice_watched_not_played]
+  card: {type: text, big: NO THANKS, small: JUSTICE ON PLAYING EARLY}
+- text: Why? Partly because Justice's Xavier de Rosnay gets motion sickness.
+  kind: claim
+  facts: [justice_watched_not_played]
+- text: December 10th. Their music wins Best Score at The Game Awards.
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: date, big: DEC 10, small: BEST SCORE AND MUSIC}
+- text: December 11th. The score album comes out.
+  kind: claim
+  facts: [gta6_score_released]
+  card: {type: date, big: DEC 11, small: THE SCORE}
+- text: And when the BBC asked about his play style, stealthy or violent, de Rosnay said, "My play style is motion sickness!"
+  kind: claim
+  facts: [justice_motion_sickness_bbc]
+- text: Honestly, same. Does GTA 6 make you dizzy? Comment and follow.
+  kind: cta
+description: "Justice told French TV show Quotidien they spent a week at Rockstar's Manhattan headquarters watching GTA VI before taking on the score, and preferred watching to playing during development, partly because Xavier de Rosnay gets motion sickness. The music won Best Score and Music at The Game Awards on December 10, 2026, and Grand Theft Auto VI: Original Score came out on December 11. De Rosnay told BBC News: 'My play style is motion sickness!'"
+tags: [GTA 6, Justice, Xavier de Rosnay, GTA 6 score, GTA 6 music, The Game Awards, Rockstar Games, GTA VI]
