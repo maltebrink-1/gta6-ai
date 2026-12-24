@@ -5494,6 +5494,167 @@
       "theme": "wanted_level",
       "title": "Who Knocked GTA 6's Album Off No. 1? Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-22-gta6-score-vs-christmas-uk-chart": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-24T17:11:04+00:00",
+      "duration": 35.27,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_score_uk_debut",
+        "gta6_score_released"
+      ],
+      "format": "versus",
+      "id": "2026-12-22-gta6-score-vs-christmas-uk-chart",
+      "platforms": {
+        "youtube": {
+          "id": "uhKavvCD7No",
+          "privacy": "public",
+          "published_at": "2026-12-24T17:14:59+00:00",
+          "url": "https://youtube.com/shorts/uhKavvCD7No"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 72.9,
+      "rendered_at": "2026-12-24T17:11:04+00:00",
+      "review": {
+        "decision": null,
+        "issue": 132,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-score-vs-christmas-uk-chart-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-score-vs-christmas-uk-chart.mp4"
+      },
+      "script": "content/scripts/2026-12-22-gta6-score-vs-christmas-uk-chart.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Score vs Michael Bublé: The UK Christmas Chart Fight",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-22-gta6-vs-gta5-speedrun": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-24T17:12:24+00:00",
+      "duration": 35.73,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_speedrun_record",
+        "gta5_pc_gap"
+      ],
+      "format": "versus",
+      "id": "2026-12-22-gta6-vs-gta5-speedrun",
+      "platforms": {
+        "youtube": {
+          "id": "ONnM83zrMnM",
+          "privacy": "scheduled",
+          "published_at": "2026-12-24T17:15:02+00:00",
+          "scheduled_for": "2026-12-24T17:44:59Z",
+          "url": "https://youtube.com/shorts/ONnM83zrMnM"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 72.8,
+      "rendered_at": "2026-12-24T17:12:24+00:00",
+      "review": {
+        "decision": null,
+        "issue": 133,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-vs-gta5-speedrun-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-gta6-vs-gta5-speedrun.mp4"
+      },
+      "script": "content/scripts/2026-12-22-gta6-vs-gta5-speedrun.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6 vs GTA 5: How Fast Can You Beat It?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-22-michael-mcdonald-son-gta6-opening-song": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-24T17:13:22+00:00",
+      "duration": 30.67,
+      "engine": "kokoro",
+      "fact_ids": [
+        "mcdonald_son_starting_from_zero",
+        "mcdonald_skipper_mcd",
+        "tga_2026_gta6_opening_performance"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-22-michael-mcdonald-son-gta6-opening-song",
+      "platforms": {
+        "youtube": {
+          "id": "7BiWa4DDpuo",
+          "privacy": "scheduled",
+          "published_at": "2026-12-24T17:15:05+00:00",
+          "scheduled_for": "2026-12-24T18:14:59Z",
+          "url": "https://youtube.com/shorts/7BiWa4DDpuo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 47.9,
+      "rendered_at": "2026-12-24T17:13:22+00:00",
+      "review": {
+        "decision": null,
+        "issue": 134,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-michael-mcdonald-son-gta6-opening-song-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-22-michael-mcdonald-son-gta6-opening-song.mp4"
+      },
+      "script": "content/scripts/2026-12-22-michael-mcdonald-son-gta6-opening-song.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "He Banned His Son From GTA. Then They Wrote GTA 6's Opening Song",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-23-does-it-snow-in-gta6-christmas-qna": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-24T17:14:36+00:00",
+      "duration": 33.3,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_no_official_snow",
+        "gta6_christmas_house",
+        "gta_online_holidays_2026"
+      ],
+      "format": "qna",
+      "id": "2026-12-23-does-it-snow-in-gta6-christmas-qna",
+      "platforms": {
+        "youtube": {
+          "id": "RFF-vOMH_l4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-24T17:15:08+00:00",
+          "scheduled_for": "2026-12-24T18:44:59Z",
+          "url": "https://youtube.com/shorts/RFF-vOMH_l4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 66.3,
+      "rendered_at": "2026-12-24T17:14:36+00:00",
+      "review": {
+        "decision": null,
+        "issue": 135,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-does-it-snow-in-gta6-christmas-qna-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-does-it-snow-in-gta6-christmas-qna.mp4"
+      },
+      "script": "content/scripts/2026-12-23-does-it-snow-in-gta6-christmas-qna.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "Does It Snow in GTA 6 at Christmas?",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
