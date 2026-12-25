@@ -1,16 +1,16 @@
 {
  "generated": "2026-12-25",
- "published_videos": 135,
+ "published_videos": 139,
  "enough_data": true,
  "channel_median_views_per_day": 3.3,
  "top_videos": [
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 576,
+   "views": 578,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 164.6,
+   "views_per_day": 165.1,
    "engagement": 0.0087,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -22,11 +22,11 @@
   {
    "id": "2026-12-22-gta6-vs-gta5-speedrun",
    "title": "GTA 6 vs GTA 5: How Fast Can You Beat It?",
-   "views": 98,
+   "views": 103,
    "likes": 0,
    "comments": 1,
-   "views_per_day": 65.3,
-   "engagement": 0.0102,
+   "views_per_day": 68.7,
+   "engagement": 0.0097,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -38,10 +38,10 @@
   {
    "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
    "title": "GTA 6's Music on Australia's Charts, Date by Date",
-   "views": 240,
+   "views": 241,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 53.3,
+   "views_per_day": 53.6,
    "engagement": 0.0083,
    "format": "timeline",
    "theme": "wanted_level",
@@ -133,10 +133,10 @@
  "topics": [
   {
    "name": "music",
-   "videos": 31,
-   "median_views_per_day": 7.4,
-   "vs_channel": 2.24,
-   "engagement": 0.0041
+   "videos": 33,
+   "median_views_per_day": 6.5,
+   "vs_channel": 1.97,
+   "engagement": 0.0
   },
   {
    "name": "history",
@@ -153,13 +153,6 @@
    "engagement": 0.0201
   },
   {
-   "name": "awards",
-   "videos": 28,
-   "median_views_per_day": 4.5,
-   "vs_channel": 1.35,
-   "engagement": 0.0
-  },
-  {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 4.0,
@@ -167,11 +160,18 @@
    "engagement": 0.0101
   },
   {
+   "name": "awards",
+   "videos": 30,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.21,
+   "engagement": 0.0
+  },
+  {
    "name": "characters",
-   "videos": 28,
-   "median_views_per_day": 3.5,
-   "vs_channel": 1.08,
-   "engagement": 0.0138
+   "videos": 29,
+   "median_views_per_day": 3.3,
+   "vs_channel": 1.0,
+   "engagement": 0.0132
   },
   {
    "name": "release",
@@ -226,17 +226,17 @@
  "formats": [
   {
    "name": "timeline",
-   "videos": 18,
-   "median_views_per_day": 6.4,
-   "vs_channel": 1.95,
-   "engagement": 0.0039
+   "videos": 20,
+   "median_views_per_day": 5.5,
+   "vs_channel": 1.67,
+   "engagement": 0.0
   },
   {
    "name": "versus",
-   "videos": 22,
-   "median_views_per_day": 4.8,
-   "vs_channel": 1.47,
-   "engagement": 0.0094
+   "videos": 24,
+   "median_views_per_day": 4.4,
+   "vs_channel": 1.33,
+   "engagement": 0.0064
   },
   {
    "name": "spotlight",
@@ -283,18 +283,18 @@
  ],
  "themes": [
   {
-   "name": "wanted_level",
-   "videos": 35,
-   "median_views_per_day": 4.8,
-   "vs_channel": 1.45,
-   "engagement": 0.0
-  },
-  {
    "name": "sunset_drive",
-   "videos": 47,
+   "videos": 48,
    "median_views_per_day": 4.0,
    "vs_channel": 1.21,
-   "engagement": 0.0087
+   "engagement": 0.0083
+  },
+  {
+   "name": "wanted_level",
+   "videos": 38,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.21,
+   "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
@@ -321,17 +321,17 @@
  "lengths": [
   {
    "name": "short (<35 s)",
-   "videos": 41,
-   "median_views_per_day": 9.7,
-   "vs_channel": 2.94,
-   "engagement": 0.0022
+   "videos": 43,
+   "median_views_per_day": 8.7,
+   "vs_channel": 2.64,
+   "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
-   "videos": 88,
+   "videos": 90,
    "median_views_per_day": 2.8,
    "vs_channel": 0.83,
-   "engagement": 0.0058
+   "engagement": 0.0025
   },
   {
    "name": "long (>45 s)",
