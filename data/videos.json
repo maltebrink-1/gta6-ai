@@ -5655,6 +5655,168 @@
       "theme": "ocean_breeze",
       "title": "Does It Snow in GTA 6 at Christmas?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-23-famitsu-poll-zelda-vs-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-25T17:13:02+00:00",
+      "duration": 39.99,
+      "engine": "kokoro",
+      "fact_ids": [
+        "famitsu_2026_creator_poll",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-23-famitsu-poll-zelda-vs-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "AkltU4O5lcc",
+          "privacy": "public",
+          "published_at": "2026-12-25T17:17:45+00:00",
+          "url": "https://youtube.com/shorts/AkltU4O5lcc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 121.9,
+      "rendered_at": "2026-12-25T17:13:02+00:00",
+      "review": {
+        "decision": null,
+        "issue": 136,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-famitsu-poll-zelda-vs-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-famitsu-poll-zelda-vs-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-23-famitsu-poll-zelda-vs-gta6.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Japan's Famitsu Poll Puts Zelda Above GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-23-justice-four-us-number-ones-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-25T17:14:51+00:00",
+      "duration": 37.43,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_score_top_dance_albums",
+        "justice_my_only_vice_hot100"
+      ],
+      "format": "timeline",
+      "id": "2026-12-23-justice-four-us-number-ones-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "V1zwg5ngDE8",
+          "privacy": "scheduled",
+          "published_at": "2026-12-25T17:17:47+00:00",
+          "scheduled_for": "2026-12-25T17:47:45Z",
+          "url": "https://youtube.com/shorts/V1zwg5ngDE8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 89.6,
+      "rendered_at": "2026-12-25T17:14:51+00:00",
+      "review": {
+        "decision": null,
+        "issue": 137,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-justice-four-us-number-ones-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-justice-four-us-number-ones-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-23-justice-four-us-number-ones-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Justice's Four US No. 1s, Ending With GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-23-lucias-actor-wild-month-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-25T17:16:13+00:00",
+      "duration": 31.8,
+      "engine": "kokoro",
+      "fact_ids": [
+        "manni_perez_breakout_year",
+        "gta6_lead_actors",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "timeline",
+      "id": "2026-12-23-lucias-actor-wild-month-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "Gk-4y636il4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-25T17:17:49+00:00",
+          "scheduled_for": "2026-12-25T18:17:45Z",
+          "url": "https://youtube.com/shorts/Gk-4y636il4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 75.6,
+      "rendered_at": "2026-12-25T17:16:13+00:00",
+      "review": {
+        "decision": null,
+        "issue": 138,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-lucias-actor-wild-month-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-23-lucias-actor-wild-month-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-23-lucias-actor-wild-month-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Lucia's Actor Had a Wild Month, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-24-gta6-album-vs-olivia-rodrigo": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-25T17:17:39+00:00",
+      "duration": 32.87,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_week3",
+        "rodrigo_billboard_sixth_week",
+        "gta6_album_billboard_week2",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "versus",
+      "id": "2026-12-24-gta6-album-vs-olivia-rodrigo",
+      "platforms": {
+        "youtube": {
+          "id": "v9fo4qqUiFs",
+          "privacy": "scheduled",
+          "published_at": "2026-12-25T17:17:51+00:00",
+          "scheduled_for": "2026-12-25T18:47:45Z",
+          "url": "https://youtube.com/shorts/v9fo4qqUiFs"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 79.1,
+      "rendered_at": "2026-12-25T17:17:39+00:00",
+      "review": {
+        "decision": null,
+        "issue": 139,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-gta6-album-vs-olivia-rodrigo-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-gta6-album-vs-olivia-rodrigo.mp4"
+      },
+      "script": "content/scripts/2026-12-24-gta6-album-vs-olivia-rodrigo.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 6's Album vs Olivia Rodrigo: Unlucky by One Week",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
