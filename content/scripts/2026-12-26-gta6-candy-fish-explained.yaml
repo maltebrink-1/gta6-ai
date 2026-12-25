@@ -1,0 +1,37 @@
+id: 2026-12-26-gta6-candy-fish-explained
+status: ready
+created: '2026-12-26'
+author: claude
+format: explainer
+title: "GTA 6 Has a Fish That Only Bites on a Candy Cane"
+hook_text: "THE CANDY CANE FISH"
+theme: ocean_breeze
+lines:
+- text: There's a fish in GTA 6 that only bites on a candy cane.
+  kind: hook
+  facts: [gta6_candy_fish]
+- text: It's called the Candy Fish. It's pink, it's rare, and normal lures won't work.
+  kind: claim
+  facts: [gta6_candy_fish]
+  card: {type: text, big: CANDY FISH, small: RARE · PINK · PICKY}
+- text: You need the Candy Cane Lure, and no shop sells it.
+  kind: claim
+  facts: [gta6_candy_fish]
+- text: So where is it? In a garage near Ambrosia, at a place called the Anti Sugar Residence.
+  kind: claim
+  facts: [gta6_candy_fish]
+  card: {type: text, big: ANTI SUGAR RESIDENCE, small: CHECK THE GARAGE}
+- text: Candy, hidden at the Anti Sugar house. Very Rockstar.
+  kind: opinion
+- text: Grab it for free, then take a boat to the middle of Lake Leonida and start casting.
+  kind: claim
+  facts: [gta6_candy_fish]
+  card: {type: text, big: LAKE LEONIDA, small: GO TO THE MIDDLE}
+- text: It also counts toward Pro Angler, the challenge to catch all 35 species.
+  kind: claim
+  facts: [gta6_candy_fish]
+  card: {type: stat, big: '35', small: SPECIES TO CATCH}
+- text: Have you caught one yet? Comment and follow.
+  kind: cta
+description: "How to catch the Candy Fish in GTA VI. The rare pink fish in Lake Leonida only bites on the Candy Cane Lure, which can't be bought. The lure is free in the garage at the Anti Sugar Residence near Ambrosia. Fish from a boat in the middle of the lake. It is one of the 35 species in the Pro Angler challenge."
+tags: [GTA 6, Candy Fish, Candy Cane Lure, GTA 6 fishing, Lake Leonida, Ambrosia, GTA 6 secrets, GTA 6 Easter eggs, GTA VI]

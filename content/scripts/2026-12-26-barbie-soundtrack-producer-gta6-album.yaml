@@ -1,0 +1,36 @@
+id: 2026-12-26-barbie-soundtrack-producer-gta6-album
+status: ready
+created: '2026-12-26'
+author: claude
+format: spotlight
+title: "The Barbie Soundtrack Guy Made GTA 6's Album"
+hook_text: "FROM BARBIE TO GTA 6"
+theme: sunset_drive
+lines:
+- text: The man behind GTA 6's album also worked on Barbie's. Meet Kevin Weaver.
+  kind: hook
+  facts: [weaver_gta6_album_pitch]
+- text: "Weaver's film soundtracks include Barbie, The Greatest Showman and Furious 7."
+  kind: claim
+  facts: [weaver_gta6_album_pitch]
+  card: {type: text, big: KEVIN WEAVER, small: BARBIE · FURIOUS 7 · GTA 6}
+- text: "But a video game soundtrack? Weaver told The Hollywood Reporter he'd never been interested."
+  kind: claim
+  facts: [weaver_gta6_album_pitch]
+- text: "Then came GTA. Weaver says he told Rockstar they control the most culturally relevant IP on the planet."
+  kind: claim
+  facts: [weaver_gta6_album_pitch]
+- text: "The work began in 2023, and the first artist Weaver went to was Travis Scott."
+  kind: claim
+  facts: [weaver_gta6_album_pitch]
+  card: {type: date, big: '2023', small: WORK BEGINS}
+- text: "The result? 34 original tracks, and the first video game soundtrack ever to top the Billboard 200."
+  kind: claim
+  facts: [gta6_the_album, gta6_album_billboard_no1]
+  card: {type: text, big: 'NO. 1', small: BILLBOARD 200}
+- text: Not bad for a first try.
+  kind: opinion
+- text: What's your favorite song on it? Comment and follow.
+  kind: cta
+description: "Kevin Weaver of Atlantic, whose film soundtracks include Barbie, The Greatest Showman and Furious 7, led Grand Theft Auto VI: The Album. He told The Hollywood Reporter he had never been interested in doing a video game soundtrack before. Work with Rockstar's music team began in 2023, with Travis Scott the first artist approached. The 34-track album became the first video game soundtrack to top the Billboard 200."
+tags: [GTA 6, GTA 6 album, Kevin Weaver, Atlantic Records, Barbie soundtrack, Travis Scott, Billboard 200, GTA 6 music, GTA VI]

@@ -3105,3 +3105,129 @@ facts:
         publisher: Yahoo Tech
       - url: https://rockstarintel.com/rob-nelson-explains-why-tennis-theatres-was-removed-from-gta-6/
         publisher: RockstarINTEL
+
+  - id: richards_bright_lights_gta6
+    claim: "Keith Richards covers 'Bright Lights, Big City' on Grand Theft Auto VI: The Album. It was one of six songs released on September 17, 2026, when the album was announced."
+    say:
+      - "Keith Richards covers Bright Lights, Big City on GTA 6's album."
+      - "His version came out on September 17th, 2026."
+    status: confirmed
+    category: music
+    as_of: 2026-12-26        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.rollingstone.com/music/music-news/keith-richards-bright-lights-big-city-grand-theft-auto-vi-1235628284/
+        publisher: Rolling Stone
+      - url: https://ultimateclassicrock.com/keith-richards-bright-lights-big-city-grand-theft-auto/
+        publisher: Ultimate Classic Rock
+      - url: https://www.noise11.com/news/keith-richards-bright-lights-big-city-20260918
+        publisher: Noise11
+
+  - id: bright_lights_big_city_history
+    claim: "'Bright Lights, Big City' is a blues song by Jimmy Reed, released in 1961. The Rolling Stones recorded a version at IBC Studios in London on March 11, 1963. It was officially released in 2012 on the Super Deluxe edition of the compilation GRRR!."
+    say:
+      - "Jimmy Reed released Bright Lights, Big City in 1961."
+      - "The Rolling Stones recorded it in London on March 11th, 1963."
+      - "The Stones' version was officially released in 2012."
+    status: confirmed
+    category: music
+    as_of: 2026-12-26        # checked via web search. Sources differ on the 1961 R&B chart peak — don't state one
+    recheck_days: 365
+    sources:
+      - url: https://www.udiscovermusic.com/stories/mick-keith-charlie-brian-bil-and-stu-record-for-the/
+        publisher: uDiscover Music
+      - url: https://rollingstonesdata.com/songs/bright-lights-big-city/
+        publisher: Rolling Stones Data
+      - url: https://www.yahoo.com/entertainment/music/articles/keith-richards-covers-1961-blues-161842746.html
+        publisher: Yahoo Entertainment
+
+  - id: gta6_gloriana_blues_hosts
+    claim: "GTA VI's blues station Gloriana Blues Radio is hosted by Keith Richards as DJ Keith and Buddy Guy as DJ Buddy. Richards's recording of 'Bright Lights, Big City' is on the station."
+    say:
+      - "Gloriana Blues Radio is hosted by Keith Richards and Buddy Guy, as DJ Keith and DJ Buddy."
+      - "Keith's own Bright Lights, Big City plays on the station."
+    status: confirmed
+    category: music
+    as_of: 2026-12-26        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://consequence.net/2026/11/gta-6-radio-djs-keith-richards-bad-bunny-gloria-estefan/
+        publisher: Consequence
+      - url: https://mobalytics.gg/gamebase/guides/gta-6-soundtrack-radio-stations
+        publisher: Mobalytics
+      - url: https://gta.fandom.com/wiki/Gloriana_Blues_Radio
+        publisher: GTA Wiki (in-game credits)
+
+  - id: gta5_loggins_rock_radio
+    claim: "Kenny Loggins hosts Los Santos Rock Radio, the classic rock station in Grand Theft Auto V (2013). The Doobie Brothers' 'What a Fool Believes' is on its playlist."
+    say:
+      - "GTA 5's rock station, Los Santos Rock Radio, is hosted by Kenny Loggins."
+      - "The station plays What a Fool Believes by the Doobie Brothers."
+    status: confirmed
+    category: history
+    as_of: 2026-12-26        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.rollingstone.com/music/music-news/inside-the-grand-theft-auto-v-soundtrack-75495/
+        publisher: Rolling Stone
+      - url: https://ultimateclassicrock.com/kenny-loggins-grand-theft-auto-v/
+        publisher: Ultimate Classic Rock
+      - url: https://ultimateclassicrock.com/grand-theft-auto-v-classic-rock-playlist/
+        publisher: Ultimate Classic Rock (playlist)
+
+  - id: what_a_fool_believes_cowrite
+    claim: "Michael McDonald and Kenny Loggins wrote 'What a Fool Believes' together. The Doobie Brothers' version, with McDonald singing, reached No. 1 on the US Billboard Hot 100 on April 14, 1979, and the song won the Grammy for Song of the Year in 1980."
+    say:
+      - "Michael McDonald and Kenny Loggins wrote What a Fool Believes together."
+      - "The Doobie Brothers took it to number one in the US in April 1979."
+      - "It won the Grammy for Song of the Year in 1980."
+    status: confirmed
+    category: music
+    as_of: 2026-12-26        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.stereogum.com/2071174/the-number-ones-the-doobie-brothers-what-a-fool-believes/franchises/columns/the-number-ones/
+        publisher: Stereogum
+      - url: https://www.mprnews.org/story/2019/04/17/40-years-since-doobie-brothers-topped-billboard-chart-what-a-fool-believes
+        publisher: MPR News
+      - url: https://www.musicradar.com/artists/even-when-we-went-to-collect-the-grammy-for-song-of-the-year-in-1980-i-was-thinking-how-did-this-happen-this-no-1-hit-is-the-pinnacle-of-yacht-rock-but-its-smooth-sound-belies-its-tortuous-creation
+        publisher: MusicRadar
+
+  - id: weaver_gta6_album_pitch
+    claim: "Kevin Weaver of Atlantic, whose film soundtracks include Barbie, The Greatest Showman and Furious 7, led Grand Theft Auto VI: The Album, his first video game soundtrack. He told The Hollywood Reporter he had 'never been interested in doing a video game soundtrack', and that he pitched Rockstar by saying they 'control the most culturally relevant IP on the planet'. He worked with Rockstar's music team from 2023, and Travis Scott was the first artist he approached."
+    say:
+      - "Kevin Weaver worked on the soundtracks for Barbie, The Greatest Showman and Furious 7."
+      - "Weaver told The Hollywood Reporter he'd never been interested in doing a video game soundtrack."
+      - "Weaver says he told Rockstar they control the most culturally relevant IP on the planet."
+      - "Work with Rockstar's music team started in 2023, and Weaver went to Travis Scott first."
+    status: confirmed
+    attribution: "Weaver"
+    category: music
+    as_of: 2026-12-26        # checked via web search. Outlets differ on his exact job title — don't state one
+    recheck_days: 365
+    sources:
+      - url: https://www.hollywoodreporter.com/music/music-industry-news/grand-theft-auto-vi-soundtrack-atlantic-records-1236762366/
+        publisher: The Hollywood Reporter
+      - url: https://www.yahoo.com/entertainment/music/articles/not-just-song-radio-music-145918658.html
+        publisher: Billboard (via Yahoo)
+      - url: https://roadblockradio.com/news/gta-vi-soundtrack-breaks-atlantic-s-first-day-record-for-physical-sales-label-says
+        publisher: Roadblock Radio
+
+  - id: gta6_candy_fish
+    claim: "GTA VI's Candy Fish is a rare pink fish in Lake Leonida, northeast of Ambrosia, that only bites on the Candy Cane Lure. The lure can't be bought: it is free in the detached garage at the Anti Sugar Residence near Ambrosia. The fish is best caught from a boat out in the middle of the lake, and is one of the 35 species in the Pro Angler challenge."
+    say:
+      - "The Candy Fish is a rare pink fish that only bites on the Candy Cane Lure."
+      - "The lure is free, in the garage at the Anti Sugar Residence near Ambrosia."
+      - "Take a boat out to the middle of Lake Leonida."
+      - "It counts toward Pro Angler, which needs all 35 species."
+    status: confirmed
+    category: world
+    as_of: 2026-12-26        # checked via web search. Guides differ on west vs southwest of Ambrosia — say 'near'
+    recheck_days: 90
+    sources:
+      - url: https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/
+        publisher: Video Games Chronicle
+      - url: https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/
+        publisher: Insider Gaming
+      - url: https://screenrant.com/gta-6-candy-cane-lure-location-guide/
+        publisher: Screen Rant

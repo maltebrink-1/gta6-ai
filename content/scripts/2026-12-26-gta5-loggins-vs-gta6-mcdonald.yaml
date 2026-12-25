@@ -1,0 +1,36 @@
+id: 2026-12-26-gta5-loggins-vs-gta6-mcdonald
+status: ready
+created: '2026-12-26'
+author: claude
+format: versus
+title: "GTA 5's Rock DJ vs GTA 6's: They Wrote a No. 1 Together"
+hook_text: "THESE GTA DJS SHARE A HIT"
+theme: wanted_level
+lines:
+- text: GTA 5's rock DJ and GTA 6's rock DJ share a secret.
+  kind: hook
+  facts: [gta5_loggins_rock_radio, mcdonald_skipper_mcd]
+- text: "In GTA 5, Los Santos Rock Radio belongs to Kenny Loggins."
+  kind: claim
+  facts: [gta5_loggins_rock_radio]
+  card: {type: text, big: KENNY LOGGINS, small: GTA 5 · LOS SANTOS ROCK RADIO}
+- text: "In GTA 6, V-Rock has Michael McDonald, playing Skipper McD, with Fleetwood Mac's Lindsey Buckingham."
+  kind: claim
+  facts: [mcdonald_skipper_mcd]
+  card: {type: text, big: MICHAEL MCDONALD, small: GTA 6 · V-ROCK}
+- text: The secret? Loggins and McDonald wrote What a Fool Believes together.
+  kind: claim
+  facts: [what_a_fool_believes_cowrite]
+- text: The Doobie Brothers took it to number one in the US in April 1979, and it won the Grammy for Song of the Year.
+  kind: claim
+  facts: [what_a_fool_believes_cowrite]
+  card: {type: text, big: 'NO. 1', small: US · APRIL 1979}
+- text: And yes, GTA 5's station plays it.
+  kind: claim
+  facts: [gta5_loggins_rock_radio]
+- text: That's the smoothest handover in GTA history.
+  kind: opinion
+- text: Loggins or McDonald, who's the better DJ? Comment and follow.
+  kind: cta
+description: "GTA V's Los Santos Rock Radio is hosted by Kenny Loggins. GTA VI's V-Rock is co-hosted by Michael McDonald as Skipper McD, alongside Lindsey Buckingham. The two singers wrote 'What a Fool Believes' together: the Doobie Brothers' version hit No. 1 on the Billboard Hot 100 in April 1979, the song won the Grammy for Song of the Year in 1980, and it plays on GTA V's station."
+tags: [GTA 6, GTA 5, Kenny Loggins, Michael McDonald, V-Rock, Los Santos Rock Radio, What a Fool Believes, GTA radio, GTA VI]

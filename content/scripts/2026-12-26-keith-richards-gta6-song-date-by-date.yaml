@@ -1,0 +1,38 @@
+id: 2026-12-26-keith-richards-gta6-song-date-by-date
+status: ready
+created: '2026-12-26'
+author: claude
+format: timeline
+title: "Keith Richards' GTA 6 Song Goes Back to 1961"
+hook_text: "THIS GTA 6 SONG IS FROM 1961"
+theme: sunset_drive
+lines:
+- text: One song on GTA 6's album goes all the way back to 1961.
+  kind: hook
+  facts: [bright_lights_big_city_history, richards_bright_lights_gta6]
+- text: That's when bluesman Jimmy Reed releases Bright Lights, Big City.
+  kind: claim
+  facts: [bright_lights_big_city_history]
+  card: {type: date, big: '1961', small: JIMMY REED}
+- text: March 11th, 1963. A young band called the Rolling Stones records it in London.
+  kind: claim
+  facts: [bright_lights_big_city_history]
+  card: {type: date, big: MAR 11 1963, small: THE ROLLING STONES}
+- text: Their version doesn't get an official release until 2012.
+  kind: claim
+  facts: [bright_lights_big_city_history]
+  card: {type: date, big: '2012', small: OFFICIALLY RELEASED}
+- text: September 17th, 2026. Keith Richards is back with his own cover, for GTA 6.
+  kind: claim
+  facts: [richards_bright_lights_gta6]
+  card: {type: date, big: SEP 17 2026, small: KEITH RICHARDS}
+- text: And he's in the game! He's DJ Keith on Gloriana Blues Radio, next to blues legend Buddy Guy.
+  kind: claim
+  facts: [gta6_gloriana_blues_hosts]
+  card: {type: text, big: DJ KEITH, small: GLORIANA BLUES RADIO}
+- text: Sixty years with one song. That's commitment.
+  kind: opinion
+- text: Have you found his station yet? Comment and follow.
+  kind: cta
+description: "The long road of one GTA VI song. Jimmy Reed released 'Bright Lights, Big City' in 1961, the Rolling Stones recorded it in London on March 11, 1963 (officially released in 2012), and Keith Richards' own cover arrived on September 17, 2026 as part of Grand Theft Auto VI: The Album. Richards also hosts the in-game station Gloriana Blues Radio as DJ Keith, alongside Buddy Guy."
+tags: [GTA 6, Keith Richards, Rolling Stones, Bright Lights Big City, Jimmy Reed, Gloriana Blues Radio, Buddy Guy, GTA 6 music, GTA VI]
