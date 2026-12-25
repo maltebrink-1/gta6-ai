@@ -7,10 +7,10 @@
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 573,
+   "views": 576,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 163.7,
+   "views_per_day": 164.6,
    "engagement": 0.0087,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -22,11 +22,11 @@
   {
    "id": "2026-12-22-gta6-vs-gta5-speedrun",
    "title": "GTA 6 vs GTA 5: How Fast Can You Beat It?",
-   "views": 87,
+   "views": 98,
    "likes": 0,
    "comments": 1,
-   "views_per_day": 58.0,
-   "engagement": 0.0115,
+   "views_per_day": 65.3,
+   "engagement": 0.0102,
    "format": "versus",
    "theme": "sunset_drive",
    "length": "medium (35-45 s)",
@@ -38,11 +38,11 @@
   {
    "id": "2026-12-19-gta6-music-on-australias-charts-date-by-date",
    "title": "GTA 6's Music on Australia's Charts, Date by Date",
-   "views": 233,
+   "views": 240,
    "likes": 2,
    "comments": 0,
-   "views_per_day": 51.8,
-   "engagement": 0.0086,
+   "views_per_day": 53.3,
+   "engagement": 0.0083,
    "format": "timeline",
    "theme": "wanted_level",
    "length": "medium (35-45 s)",
@@ -53,11 +53,11 @@
   {
    "id": "2026-12-20-justice-vs-overmono-gta6-music",
    "title": "Justice vs Overmono: GTA 6's Two Music Duos",
-   "views": 153,
+   "views": 154,
    "likes": 3,
    "comments": 0,
-   "views_per_day": 43.7,
-   "engagement": 0.0196,
+   "views_per_day": 44.0,
+   "engagement": 0.0195,
    "format": "versus",
    "theme": "wanted_level",
    "length": "short (<35 s)",
@@ -143,7 +143,7 @@
    "videos": 31,
    "median_views_per_day": 4.8,
    "vs_channel": 1.45,
-   "engagement": 0.0115
+   "engagement": 0.011
   },
   {
    "name": "reviews",
@@ -322,15 +322,15 @@
   {
    "name": "short (<35 s)",
    "videos": 41,
-   "median_views_per_day": 8.7,
-   "vs_channel": 2.64,
+   "median_views_per_day": 9.7,
+   "vs_channel": 2.94,
    "engagement": 0.0022
   },
   {
    "name": "medium (35-45 s)",
    "videos": 88,
-   "median_views_per_day": 2.7,
-   "vs_channel": 0.82,
+   "median_views_per_day": 2.8,
+   "vs_channel": 0.83,
    "engagement": 0.0058
   },
   {
