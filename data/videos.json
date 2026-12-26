@@ -5817,6 +5817,167 @@
       "theme": "wanted_level",
       "title": "GTA 6's Album vs Olivia Rodrigo: Unlucky by One Week",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-24-king-gizzard-surprise-gta6-hit": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-26T16:13:39+00:00",
+      "duration": 31.26,
+      "engine": "kokoro",
+      "fact_ids": [
+        "flower_hurricane_hot100_run",
+        "gta6_flower_hurricane_single",
+        "king_gizzard_not_sure"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-24-king-gizzard-surprise-gta6-hit",
+      "platforms": {
+        "youtube": {
+          "id": "fmJKOaJHZKQ",
+          "privacy": "public",
+          "published_at": "2026-12-26T16:17:48+00:00",
+          "url": "https://youtube.com/shorts/fmJKOaJHZKQ"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 70.4,
+      "rendered_at": "2026-12-26T16:13:39+00:00",
+      "review": {
+        "decision": null,
+        "issue": 140,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-king-gizzard-surprise-gta6-hit-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-king-gizzard-surprise-gta6-hit.mp4"
+      },
+      "script": "content/scripts/2026-12-24-king-gizzard-surprise-gta6-hit.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "This Band Can't Explain Its Own GTA 6 Hit",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-24-travis-scott-gta6-video-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-26T16:14:55+00:00",
+      "duration": 31.54,
+      "engine": "kokoro",
+      "fact_ids": [
+        "travis_scott_gta6_video",
+        "gta6_album_deluxe"
+      ],
+      "format": "timeline",
+      "id": "2026-12-24-travis-scott-gta6-video-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "2Wu8i5w9bBg",
+          "privacy": "scheduled",
+          "published_at": "2026-12-26T16:17:51+00:00",
+          "scheduled_for": "2026-12-26T16:47:48Z",
+          "url": "https://youtube.com/shorts/2Wu8i5w9bBg"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 68.6,
+      "rendered_at": "2026-12-26T16:14:55+00:00",
+      "review": {
+        "decision": null,
+        "issue": 141,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-travis-scott-gta6-video-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-travis-scott-gta6-video-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-24-travis-scott-gta6-video-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Travis Scott Put Lucia's Actor in a GTA 6 Music Video",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-24-why-gta6-has-no-postgame": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-26T16:16:09+00:00",
+      "duration": 30.53,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_no_postgame",
+        "nelson_postgame_gta4"
+      ],
+      "format": "explainer",
+      "id": "2026-12-24-why-gta6-has-no-postgame",
+      "platforms": {
+        "youtube": {
+          "id": "SSxkNxyRYz8",
+          "privacy": "scheduled",
+          "published_at": "2026-12-26T16:17:54+00:00",
+          "scheduled_for": "2026-12-26T17:17:48Z",
+          "url": "https://youtube.com/shorts/SSxkNxyRYz8"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 67.3,
+      "rendered_at": "2026-12-26T16:16:09+00:00",
+      "review": {
+        "decision": null,
+        "issue": 142,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-why-gta6-has-no-postgame-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-24-why-gta6-has-no-postgame.mp4"
+      },
+      "script": "content/scripts/2026-12-24-why-gta6-has-no-postgame.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Why GTA 6 Has No Postgame (No Spoilers)",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-25-daft-punk-gta6-rumor-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-26T16:17:40+00:00",
+      "duration": 36.46,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_daft_punk_rumor_denied",
+        "gta6_rhyno_guy_manuel",
+        "gta6_justice_named_composer"
+      ],
+      "format": "timeline",
+      "id": "2026-12-25-daft-punk-gta6-rumor-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "FsPk-s5Ph3I",
+          "privacy": "scheduled",
+          "published_at": "2026-12-26T16:17:57+00:00",
+          "scheduled_for": "2026-12-26T17:47:48Z",
+          "url": "https://youtube.com/shorts/FsPk-s5Ph3I"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 82.5,
+      "rendered_at": "2026-12-26T16:17:40+00:00",
+      "review": {
+        "decision": null,
+        "issue": 143,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-daft-punk-gta6-rumor-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-daft-punk-gta6-rumor-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-25-daft-punk-gta6-rumor-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Did Daft Punk Turn Down GTA 6? Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
