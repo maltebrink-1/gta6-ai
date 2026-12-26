@@ -1,0 +1,36 @@
+id: 2026-12-27-akamai-gta6-two-exabytes
+status: ready
+created: '2026-12-27'
+author: claude
+format: news
+title: "GTA 6's Launch Was as Big as 400 Million Movies"
+hook_text: "400 MILLION MOVIES OF GTA 6"
+theme: sunset_drive
+lines:
+- text: Akamai just revealed how much GTA 6 it delivered. It's absurd.
+  kind: hook
+  facts: [akamai_gta6_launch_traffic]
+- text: Akamai is one of the companies that carried the game to your console.
+  kind: claim
+  facts: [akamai_gta6_launch_traffic]
+- text: "Between November 9th and 19th, Akamai says it moved almost 2 exabytes of GTA 6."
+  kind: claim
+  facts: [akamai_gta6_launch_traffic]
+  card: {type: stat, big: 2 EXABYTES, small: ALMOST · SAYS AKAMAI}
+- text: "What's an exabyte? Forget it. Akamai compares the total to about 400 million HD movies."
+  kind: claim
+  facts: [akamai_gta6_launch_traffic]
+  card: {type: stat, big: 400 MILLION, small: HD MOVIES · SAYS AKAMAI}
+- text: About 70 percent arrived before the game even unlocked, Akamai says.
+  kind: claim
+  facts: [akamai_gta6_launch_traffic]
+- text: "Meanwhile, somebody was trying to break it. Akamai says it blocked dozens of attacks on Rockstar in launch week."
+  kind: claim
+  facts: [akamai_gta6_launch_traffic]
+  card: {type: text, big: DOZENS OF ATTACKS, small: BLOCKED · SAYS AKAMAI}
+- text: Shout-out to whoever was on call that night.
+  kind: opinion
+- text: Did you preload, or wait? Comment and follow.
+  kind: cta
+description: "Akamai says it delivered more than 1,990 petabytes, almost 2 exabytes, of GTA VI to consoles between November 9 and November 19, 2026, roughly equal to 400 million HD movies. About 70% arrived before the game unlocked. Akamai also says it blocked dozens of DDoS attacks on Rockstar during launch week. These are Akamai's own figures."
+tags: [GTA 6, GTA 6 launch, Akamai, GTA 6 download, preload, exabyte, DDoS, Rockstar Games, GTA VI]

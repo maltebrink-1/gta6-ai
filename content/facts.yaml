@@ -3231,3 +3231,132 @@ facts:
         publisher: Insider Gaming
       - url: https://screenrant.com/gta-6-candy-cane-lure-location-guide/
         publisher: Screen Rant
+
+  - id: vrock_vice_city_2002
+    claim: "V-Rock was the heavy metal and hard rock station in Grand Theft Auto: Vice City (2002), hosted by Lazlow. Its playlist included Slayer's 'Raining Blood', Iron Maiden's '2 Minutes to Midnight' and Megadeth's 'Peace Sells', plus songs by the made-up band Love Fist."
+    say:
+      - "In 2002's Vice City, V-Rock was a heavy metal station hosted by Lazlow."
+      - "It played Iron Maiden, Megadeth and Slayer's Raining Blood."
+      - "It even played Love Fist, a band Rockstar made up."
+    status: confirmed
+    category: history
+    as_of: 2026-12-27        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.allmusic.com/album/grand-theft-auto-vice-city-vol-1-v-rock-mw0000232735
+        publisher: AllMusic (official soundtrack CD tracklist)
+      - url: https://gta.wiki/w/V-Rock_(3D_Universe)
+        publisher: GTA Wiki
+      - url: https://www.themetalverse.net/gta-6-v-rock-songs/
+        publisher: The Metalverse
+
+  - id: vrock_gta6_classic_rock
+    claim: "In GTA VI, V-Rock returns as a classic rock station. Its playlist includes Van Halen's 'Panama', Bon Jovi's 'Runaway' and several Tom Petty songs, among them 'Love Is a Long Road', the song from GTA VI's first trailer."
+    say:
+      - "In GTA 6, V-Rock is back, but now it plays classic rock."
+      - "The playlist has Van Halen's Panama, Bon Jovi's Runaway and several Tom Petty songs."
+      - "Tom Petty's Love Is a Long Road plays on V-Rock."
+    status: confirmed
+    category: music
+    as_of: 2026-12-27        # checked via web search. Song totals differ by outlet (67 to 72) — don't state one
+    recheck_days: 180
+    sources:
+      - url: https://www.themetalverse.net/gta-6-v-rock-songs/
+        publisher: The Metalverse
+      - url: https://routenote.com/radar/gta-6-v-rock-tracklist-every-song-artist-and-radio-host/
+        publisher: RouteNote
+      - url: https://progressbar.gg/gta6/radio/v-rock/
+        publisher: Progressbar (tracklist)
+      - url: https://ultimateclassicrock.com/grand-theft-auto-rock-songs/
+        publisher: Ultimate Classic Rock
+
+  - id: petty_long_road_trailer1
+    claim: "GTA VI's first trailer, released in December 2023, used Tom Petty's 'Love Is a Long Road', a song from his 1989 album Full Moon Fever. Spotify said its streams rose by about 37,000% (36,979%) week over week after the trailer."
+    say:
+      - "The first trailer, in December 2023, used Tom Petty's Love Is a Long Road, from 1989."
+      - "Spotify said streams of the song jumped about 37,000 percent."
+    status: confirmed
+    attribution: Spotify
+    category: trailers
+    as_of: 2026-12-27        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.gamespot.com/articles/gta-6-trailer-helps-tom-petty-song-surge-37000-on-spotify/1100-6519729/
+        publisher: GameSpot
+      - url: https://exclaim.ca/music/article/streams_for_tom_pettys_love_is_a_long_road_spike_following_gta_vi_trailer
+        publisher: Exclaim!
+      - url: https://www.umusicpub.com/br/news/grand-theft-auto-vi-trailer-tom-petty
+        publisher: Universal Music Publishing Group
+
+  - id: gta6_trailer_songs
+    claim: "GTA VI's first trailer (December 2023) used Tom Petty's 'Love Is a Long Road' from 1989. Its second trailer (May 6, 2025) used the Pointer Sisters' 'Hot Together' from 1986."
+    say:
+      - "December 2023. The first trailer plays Tom Petty's Love Is a Long Road, from 1989."
+      - "May 6th, 2025. Trailer 2 plays Hot Together by the Pointer Sisters, from 1986."
+    status: confirmed
+    category: trailers
+    as_of: 2026-12-27        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.umusicpub.com/br/news/grand-theft-auto-vi-trailer-tom-petty
+        publisher: Universal Music Publishing Group
+      - url: https://www.okayplayer.com/the-pointer-sisters-gta-vi-trailer
+        publisher: Okayplayer
+      - url: https://www.thefader.com/2025/05/06/grand-theft-auto-vi-new-trailer
+        publisher: The FADER
+
+  - id: pointer_sisters_spotify_surge
+    claim: "Spotify said global streams of the Pointer Sisters' 'Hot Together' rose 182,000% within two hours of GTA VI's second trailer in May 2025, compared with the same period a week earlier."
+    say:
+      - "Spotify said streams of Hot Together jumped 182,000 percent within two hours."
+    status: confirmed
+    attribution: Spotify
+    category: trailers
+    as_of: 2026-12-27        # checked via web search. The percentage starts from a tiny base (Luminate: ~3,900 streams a week before the trailer)
+    recheck_days: 365
+    sources:
+      - url: https://www.techradar.com/gaming/spotify-streams-of-the-latest-grand-theft-auto-6-trailer-song-increased-by-182-000-percent-just-two-hours-after-the-trailer-dropped
+        publisher: TechRadar
+      - url: https://www.hotnewhiphop.com/912176-the-pointer-sisters-classic-receives-boost-grand-theft-auto-vi-trailer-rnb-news
+        publisher: HotNewHipHop
+      - url: https://luminatedata.com/blog/music-gaming-hot-together/
+        publisher: Luminate
+
+  - id: justice_rockstar_brief
+    claim: "Justice's Xavier de Rosnay told GQ in December 2026 that Rockstar gave the duo no musical direction for GTA VI's score other than 'Make it great, make it fun and don't make it sound like video-game music.' He said disco, classic rock, electro or metal was their choice as long as it worked in the game, and that 'It's definitely a Justice album.'"
+    say:
+      - "Justice told GQ the only direction was: 'Make it great, make it fun and don't make it sound like video-game music.'"
+      - "Disco, classic rock, electro or metal: Justice say it was their choice, as long as it worked in the game."
+      - "Justice's Xavier de Rosnay says it's 'definitely a Justice album.'"
+    status: confirmed
+    attribution: "Justice"
+    category: music
+    as_of: 2026-12-27        # checked via web search; GQ quotes seen in secondary coverage
+    recheck_days: 365
+    sources:
+      - url: https://www.pushsquare.com/news/2026/12/its-definitely-a-justice-album-justice-talk-about-their-gta-6-music-score-in-fascinating-interview
+        publisher: Push Square (on GQ)
+      - url: https://gamerant.com/justice-statement-gta-6-music/
+        publisher: Game Rant (on GQ)
+      - url: https://rockstarreport.com/news/gta-6-justice-score-no-video-game-music
+        publisher: Rockstar Report
+
+  - id: akamai_gta6_launch_traffic
+    claim: "Akamai said in December 2026 that it delivered more than 1,990 petabytes (almost 2 exabytes) of GTA VI to consoles between November 9 and November 19, 2026, which it compares to roughly 400 million HD movies. About 70% had arrived before the game unlocked. Akamai also said it blocked dozens of DDoS attacks on Rockstar during launch week, and more than 1,000 since August 2026."
+    say:
+      - "Akamai says it delivered almost 2 exabytes of GTA 6 to consoles between November 9th and 19th."
+      - "Akamai compares that to about 400 million HD movies."
+      - "Akamai says about 70 percent arrived before the game unlocked."
+      - "Akamai says it blocked dozens of attacks on Rockstar in launch week, and more than 1,000 since August."
+    status: confirmed
+    attribution: Akamai
+    category: tech
+    as_of: 2026-12-27        # checked via web search. Company's own figures: always name Akamai
+    recheck_days: 365
+    sources:
+      - url: https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch
+        publisher: Akamai
+      - url: https://gamesbeat.com/akamai-delivers-nearly-2-exabytes-of-gta-vi-downloads-amid-more-than-1000-cyberattacks-on-rockstar/
+        publisher: GamesBeat
+      - url: https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/
+        publisher: Hackread

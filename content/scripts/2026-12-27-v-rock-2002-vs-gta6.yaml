@@ -1,0 +1,39 @@
+id: 2026-12-27-v-rock-2002-vs-gta6
+status: ready
+created: '2026-12-27'
+author: claude
+format: versus
+title: "V-Rock in 2002 vs GTA 6: Where Did the Metal Go?"
+hook_text: "V-ROCK ISN'T METAL ANYMORE"
+theme: wanted_level
+lines:
+- text: V-Rock is back in GTA 6, but something's missing. The metal.
+  kind: hook
+  facts: [vrock_vice_city_2002, vrock_gta6_classic_rock]
+- text: "In 2002's Vice City, V-Rock was pure headbanging, with Lazlow on the mic."
+  kind: claim
+  facts: [vrock_vice_city_2002]
+  card: {type: date, big: '2002', small: V-ROCK · HOST LAZLOW}
+- text: Iron Maiden. Megadeth. Slayer. Even Love Fist, a band that doesn't exist.
+  kind: claim
+  facts: [vrock_vice_city_2002]
+- text: "In GTA 6, it's classic rock. Think Van Halen, Bon Jovi and a lot of Tom Petty."
+  kind: claim
+  facts: [vrock_gta6_classic_rock]
+  card: {type: text, big: CLASSIC ROCK, small: GTA 6 · V-ROCK}
+- text: "The new DJs? Lindsey Buckingham and Michael McDonald."
+  kind: claim
+  facts: [mcdonald_skipper_mcd]
+- text: So where did the metal go? One station over, to The Chamber.
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+  card: {type: text, big: THE CHAMBER, small: GTA 6 · METAL}
+- text: Slayer's Raining Blood plays there now, and two members of Slayer are the hosts.
+  kind: claim
+  facts: [gta6_the_chamber_hosts, vrock_vice_city_2002]
+- text: Honestly? That's an upgrade.
+  kind: opinion
+- text: Old V-Rock or new V-Rock? Comment and follow.
+  kind: cta
+description: "V-Rock then and now. In Grand Theft Auto: Vice City (2002) it was a heavy metal station hosted by Lazlow, with Iron Maiden, Megadeth, Slayer and the made-up band Love Fist. In GTA VI it plays classic rock, hosted by Lindsey Buckingham and Michael McDonald. The metal moved to The Chamber 106.6, hosted by Slayer's Kerry King and Tom Araya, where 'Raining Blood' is on the playlist."
+tags: [GTA 6, V-Rock, GTA Vice City, Lazlow, Slayer, The Chamber, Love Fist, GTA 6 radio, GTA VI]

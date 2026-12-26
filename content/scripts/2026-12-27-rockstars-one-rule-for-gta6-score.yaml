@@ -1,0 +1,37 @@
+id: 2026-12-27-rockstars-one-rule-for-gta6-score
+status: ready
+created: '2026-12-27'
+author: claude
+format: spotlight
+title: "Rockstar's One Strange Rule for GTA 6's Music"
+hook_text: "ROCKSTAR'S MUSIC RULE"
+theme: wanted_level
+lines:
+- text: Rockstar gave Justice one strange rule for GTA 6's music.
+  kind: hook
+  facts: [justice_rockstar_brief]
+- text: "Don't make it sound like video-game music. That's what Justice told GQ."
+  kind: claim
+  facts: [justice_rockstar_brief]
+  card: {type: text, big: "NO VIDEO-GAME MUSIC", small: JUSTICE · GQ}
+- text: "The rest, says Justice? Make it great, make it fun."
+  kind: claim
+  facts: [justice_rockstar_brief]
+- text: Disco, rock, electro, metal? Justice say that was their choice, if it worked in the game.
+  kind: claim
+  facts: [justice_rockstar_brief]
+- text: "So they went big. Justice say they made more music for GTA 6 than in 25 years as a band."
+  kind: claim
+  facts: [justice_more_music_than_career]
+  card: {type: stat, big: '25 YEARS', small: OF JUSTICE · BEATEN BY ONE GAME}
+- text: "The score came out on December 11th, with The Weeknd and Djo on board."
+  kind: claim
+  facts: [gta6_score_released]
+  card: {type: date, big: DEC 11, small: ORIGINAL SCORE}
+- text: "So what is it? Justice say it's definitely a Justice album."
+  kind: claim
+  facts: [justice_rockstar_brief]
+- text: Does it sound like a video game to you? Comment and follow.
+  kind: cta
+description: "Justice's Xavier de Rosnay told GQ that Rockstar gave the duo no musical direction for GTA VI's score other than 'Make it great, make it fun and don't make it sound like video-game music.' The style was up to them, as long as it worked in the game. Justice say they made more music for GTA VI than in 25 years of their career. The Original Score was released on December 11, 2026."
+tags: [GTA 6, Justice, GTA 6 score, GTA 6 music, Xavier de Rosnay, Rockstar Games, The Weeknd, Djo, GTA VI]

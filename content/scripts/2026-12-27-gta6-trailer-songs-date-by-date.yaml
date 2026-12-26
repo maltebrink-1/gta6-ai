@@ -1,0 +1,37 @@
+id: 2026-12-27-gta6-trailer-songs-date-by-date
+status: ready
+created: '2026-12-27'
+author: claude
+format: timeline
+title: "What GTA 6's Trailers Did to Two Old Songs"
+hook_text: "UP 182,000 PERCENT"
+theme: sunset_drive
+lines:
+- text: Two GTA 6 trailers brought two old songs roaring back.
+  kind: hook
+  facts: [gta6_trailer_songs]
+- text: "It starts in 1986. The Pointer Sisters have a song called Hot Together."
+  kind: claim
+  facts: [gta6_trailer_songs]
+  card: {type: date, big: '1986', small: HOT TOGETHER}
+- text: "1989. Tom Petty puts out Love Is a Long Road."
+  kind: claim
+  facts: [gta6_trailer_songs]
+  card: {type: date, big: '1989', small: LOVE IS A LONG ROAD}
+- text: "December 2023. Rockstar puts Petty in trailer one, and Spotify says his streams jump about 37,000 percent."
+  kind: claim
+  facts: [petty_long_road_trailer1]
+  card: {type: stat, big: '+37,000%', small: SPOTIFY · TOM PETTY}
+- text: "May 2025. Trailer 2 picks Hot Together. Spotify's number this time? Up 182,000 percent, in two hours."
+  kind: claim
+  facts: [pointer_sisters_spotify_surge, gta6_trailer_songs]
+  card: {type: stat, big: '+182,000%', small: SPOTIFY · POINTER SISTERS}
+- text: "And in the finished game, Petty's song is on the radio. Just tune in to V-Rock."
+  kind: claim
+  facts: [vrock_gta6_classic_rock]
+- text: Rockstar might be the best DJ on Earth.
+  kind: opinion
+- text: Which trailer song wins? Comment and follow.
+  kind: cta
+description: "GTA VI's trailers revived two 1980s songs. Tom Petty's 'Love Is a Long Road' (1989) soundtracked the first trailer in December 2023, and Spotify said its streams rose about 37,000%. The Pointer Sisters' 'Hot Together' (1986) was in Trailer 2 in May 2025, and Spotify said global streams rose 182,000% within two hours, compared with a week earlier. Petty's song also plays on V-Rock in the game."
+tags: [GTA 6, GTA 6 trailer, Tom Petty, Love Is a Long Road, Pointer Sisters, Hot Together, GTA 6 music, Spotify, GTA VI]
