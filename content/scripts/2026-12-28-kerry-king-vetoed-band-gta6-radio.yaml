@@ -1,0 +1,37 @@
+id: 2026-12-28-kerry-king-vetoed-band-gta6-radio
+status: ready
+created: '2026-12-28'
+author: claude
+format: spotlight
+title: "Slayer's Kerry King Kept a Band He Hates Out of GTA 6"
+hook_text: "KERRY KING SAID NO"
+theme: wanted_level
+lines:
+- text: "Kerry King kept a band he hates out of GTA 6."
+  kind: hook
+  facts: [kerry_king_chamber_vetoes]
+- text: "The Slayer guitarist hosts The Chamber, the game's metal station, with bandmate Tom Araya."
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+  card: {type: text, big: "THE CHAMBER", small: "KERRY KING + TOM ARAYA"}
+- text: "But King says that on the first pass, he was probably not interested at all."
+  kind: claim
+  facts: [kerry_king_chamber_vetoes]
+- text: "Why? King says if his name is on something, he wants to be hands-on. So Rockstar told him to pick the songs."
+  kind: claim
+  facts: [kerry_king_chamber_vetoes]
+  card: {type: text, big: "YOU PICK", small: "ROCKSTAR TO KERRY KING"}
+- text: "Then one suggestion landed badly. King says he'd never pick that song, because he hates the band."
+  kind: claim
+  facts: [kerry_king_chamber_vetoes]
+  card: {type: text, big: "VETOED", small: "KERRY KING · RADIOACKTIVA"}
+- text: "Which band? King isn't saying."
+  kind: claim
+  facts: [kerry_king_chamber_vetoes]
+- text: "What did get in? Metallica, Megadeth, Pantera. And yes, Slayer."
+  kind: claim
+  facts: [gta6_the_chamber_hosts]
+- text: "Who do you think he blocked? Comment and follow."
+  kind: cta
+description: "Slayer's Kerry King, who hosts GTA VI's metal station The Chamber 106.6 with Tom Araya, told Radioacktiva he had the final say on its playlist. He says he was 'probably not interested at all' on the first pass, until Rockstar told him to pick songs, and that he turned down a band he hates. He did not name it."
+tags: [GTA 6, Kerry King, Slayer, The Chamber, GTA 6 radio, Tom Araya, metal, GTA 6 music, GTA VI]

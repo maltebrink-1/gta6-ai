@@ -1,0 +1,37 @@
+id: 2026-12-28-gta-star-djs-date-by-date
+status: ready
+created: '2026-12-28'
+author: claude
+format: timeline
+title: "Axl Rose to Keith Richards: GTA's Star DJs, Date by Date"
+hook_text: "AXL ROSE WAS A GTA DJ"
+theme: wanted_level
+lines:
+- text: "Axl Rose was a GTA DJ long before Keith Richards."
+  kind: hook
+  facts: [gta_san_andreas_star_djs, gta6_gloriana_blues_hosts]
+- text: "2004. San Andreas puts the Guns N' Roses singer on K-DST, playing a rocker called The Nightmare."
+  kind: claim
+  facts: [gta_san_andreas_star_djs]
+  card: {type: date, big: "2004", small: "AXL ROSE · K-DST"}
+- text: "Same game, different dial: Public Enemy's Chuck D runs Playback FM."
+  kind: claim
+  facts: [gta_san_andreas_star_djs]
+- text: "2008. GTA 4 gets Iggy Pop on rock. And on disco? Fashion designer Karl Lagerfeld. Seriously."
+  kind: claim
+  facts: [gta4_star_djs]
+  card: {type: date, big: "2008", small: "IGGY POP + KARL LAGERFELD"}
+- text: "2013. Kenny Loggins takes over Los Santos Rock Radio in GTA 5."
+  kind: claim
+  facts: [gta5_loggins_rock_radio]
+  card: {type: date, big: "2013", small: "KENNY LOGGINS"}
+- text: "2026. GTA 6 hands the blues to Keith Richards and Buddy Guy, and pop to Robyn."
+  kind: claim
+  facts: [gta6_gloriana_blues_hosts, gta6_flash_fm_hosts]
+  card: {type: date, big: "2026", small: "KEITH RICHARDS + BUDDY GUY"}
+- text: "Lagerfeld on disco is still the best casting ever."
+  kind: opinion
+- text: "Who's your favorite GTA DJ? Comment and follow."
+  kind: cta
+description: "Famous voices on GTA radio through the years: Axl Rose (K-DST) and Chuck D (Playback FM) in San Andreas (2004), Iggy Pop (Liberty Rock Radio) and Karl Lagerfeld (K109 The Studio) in GTA IV (2008), Kenny Loggins (Los Santos Rock Radio) in GTA V (2013), and Keith Richards, Buddy Guy and Robyn in GTA VI (2026)."
+tags: [GTA 6, GTA radio, Axl Rose, Iggy Pop, Karl Lagerfeld, Keith Richards, San Andreas, GTA 4, GTA VI]

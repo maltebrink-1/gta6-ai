@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-22        # re-verified 2026-12-22: still no official PC date (Xboxygen, PC Gamer explainers via web search; CNBC 2026-12-19 on unofficial builds). Earlier 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
+    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: still no official PC date (PC Gamer, IBTimes UK). Earlier: re-verified 2026-12-22: still no official PC date (Xboxygen, PC Gamer explainers via web search; CNBC 2026-12-19 on unofficial builds). Earlier 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -2666,7 +2666,7 @@ facts:
       - "A speedrunning moderator expects 16 to 18 hours within a few months."
     status: confirmed
     category: records
-    as_of: 2026-12-22        # record can fall any day — always say "as of December 21st". IGN/GameRant time 21:38:14 vs leaderboard 21:38:06, so say "about 21 hours 38 minutes"
+    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: 19:46:21 still the Any% (No Mission Skips) record on GTA6Direct, last checked December 26. Earlier: record can fall any day — always say "as of December 21st". IGN/GameRant time 21:38:14 vs leaderboard 21:38:06, so say "about 21 hours 38 minutes"
     recheck_days: 7
     sources:
       - url: https://gamerant.com/gta-6-speedrun-world-record/
@@ -2788,7 +2788,7 @@ facts:
       - "The snow clips going around were made by modders."
     status: confirmed
     category: world
-    as_of: 2026-12-25        # checked via web search; could change any day over the holidays
+    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: no announcement found; newest dedicated coverage is from December 22 and the last patch is still December 8. Earlier: checked via web search; could change any day over the holidays
     recheck_days: 3
     sources:
       - url: https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/
@@ -3360,3 +3360,95 @@ facts:
         publisher: GamesBeat
       - url: https://hackread.com/akamai-mitigated-ddos-attacks-rockstar-games/
         publisher: Hackread
+
+  # ── Added 2026-12-28 ──────────────────────────────────────────────────────
+  - id: kerry_king_chamber_vetoes
+    claim: "Slayer's Kerry King told Radioacktiva (December 2026) that he had the final say on the playlist of GTA VI's metal station The Chamber 106.6. On the first pass he 'was probably not interested at all', because he likes to be very hands-on with things that carry his name. Rockstar then told him to pick songs he wanted. He turned down a suggested track with 'I would never pick that song. I hate this [expletive] band', and they went back and forth a couple of times. He did not name the band."
+    say:
+      - "Kerry King says he was probably not interested at all in the first version."
+      - "Kerry King says Rockstar told him to pick songs he wanted on his station."
+      - "Kerry King says he turned down a band he hates, but he didn't name it."
+    status: confirmed
+    attribution: "King"
+    category: music
+    as_of: 2026-12-28        # checked via web search. Datamined lists of cut songs (Korn, Linkin Park) are unverified — do not use
+    recheck_days: 365
+    sources:
+      - url: https://www.kerrang.com/kerry-king-reveals-he-vetoed-certain-bands-for-his-grand-theft-auto-vi-radio-station-slayer-tom-araya-chamber-106.6
+        publisher: Kerrang!
+      - url: https://www.loudersound.com/news/slayer-kerry-king-final-say-grand-theft-auto-vi-heavy-metal-playlist-2026
+        publisher: Louder
+      - url: https://metalinjection.net/news/kerry-king-gta-vi-radio-station
+        publisher: Metal Injection
+
+  - id: gta5_first_original_score
+    claim: "Grand Theft Auto V (2013) was the first game in the series with an original score. It was composed by Tangerine Dream, Woody Jackson, and hip-hop producers The Alchemist and Oh No, with DJ Shadow mixing it."
+    say:
+      - "GTA 5 was the first GTA with an original score."
+      - "It was made by Tangerine Dream, Woody Jackson, The Alchemist and Oh No, and mixed by DJ Shadow."
+    status: confirmed
+    category: history
+    as_of: 2026-12-28        # checked via web search. Hours of music produced differ by source — don't state a number
+    recheck_days: 365
+    sources:
+      - url: https://www.rollingstone.com/music/music-news/inside-the-grand-theft-auto-v-soundtrack-75495/
+        publisher: Rolling Stone
+      - url: https://en.wikipedia.org/wiki/Music_of_Grand_Theft_Auto_V
+        publisher: Wikipedia
+      - url: https://gtabase.com/grand-theft-auto-v/radio-stations/original-score
+        publisher: GTABase
+
+  - id: gta_san_andreas_star_djs
+    claim: "In Grand Theft Auto: San Andreas (2004), Guns N' Roses singer Axl Rose voices Tommy 'The Nightmare' Smith, host of the classic rock station K-DST, and Public Enemy's Chuck D voices Forth Right MC, host of the hip-hop station Playback FM."
+    say:
+      - "In San Andreas, Axl Rose hosts the rock station K-DST."
+      - "Chuck D hosts Playback FM in San Andreas."
+    status: confirmed
+    category: history
+    as_of: 2026-12-28        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.grandtheftwiki.com/Radio_Stations_in_GTA_San_Andreas
+        publisher: Grand Theft Wiki
+      - url: https://www.sportskeeda.com/gta/five-famous-celebrities-hosted-radio-stations-gta-series
+        publisher: Sportskeeda
+      - url: https://gta.wiki/w/Playback_FM
+        publisher: GTA Wiki
+
+  - id: gta4_star_djs
+    claim: "In Grand Theft Auto IV (2008), Iggy Pop hosts the rock station Liberty Rock Radio and fashion designer Karl Lagerfeld hosts the disco station K109 The Studio."
+    say:
+      - "In GTA 4, Iggy Pop hosts Liberty Rock Radio."
+      - "Fashion designer Karl Lagerfeld hosts GTA 4's disco station, K109 The Studio."
+    status: confirmed
+    category: history
+    as_of: 2026-12-28        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://gta.wiki/w/Iggy_Pop
+        publisher: GTA Wiki
+      - url: https://www.gtabase.com/grand-theft-auto-iv/radio-stations
+        publisher: GTABase
+      - url: https://www.grandtheftwiki.com/K109
+        publisher: Grand Theft Wiki
+
+  - id: gta6_manure_store_trick
+    claim: "In December 2026, GTA VI players found that spraying manure from a tractor-towed manure spreader at a store entrance, such as a jewelry store, makes the people inside leave, including staff and guards. A manure spreader can be found at a farm north of Belville. Reports differ on whether you get a wanted level."
+    say:
+      - "GTA 6 players found you can empty a jewelry store with a manure spreader."
+      - "There's a manure spreader at a farm north of Belville."
+      - "Reports differ on whether the cops show up."
+    status: confirmed
+    category: world
+    as_of: 2026-12-28        # checked via web search; no patch since December 8. Never promise "no cops"
+    recheck_days: 14
+    sources:
+      - url: https://www.vice.com/en/article/gta-6-manure-spreader-location-how-to-rob-stores/
+        publisher: VICE
+      - url: https://gamerant.com/gta-6-manure-spreader-rob-stores-grand-theft-auto-6/
+        publisher: Game Rant
+      - url: https://www.notebookcheck.net/GTA-6-Clever-manure-trick-makes-jewelry-store-robbery-easier.1478344.0.html
+        publisher: Notebookcheck
+      - url: https://thetab.com/2026/12/15/gta-6-players-have-found-this-hilarious-and-foolproof-hack-for-looting-shops-using-manure
+        publisher: The Tab
+        date: 2026-12-15

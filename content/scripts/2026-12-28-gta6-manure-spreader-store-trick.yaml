@@ -1,0 +1,36 @@
+id: 2026-12-28-gta6-manure-spreader-store-trick
+status: ready
+created: '2026-12-28'
+author: claude
+format: explainer
+title: "GTA 6's Smelliest Heist: The Manure Trick, Explained"
+hook_text: "THE SMELLIEST HEIST IN GTA 6"
+theme: sunset_drive
+lines:
+- text: "GTA 6 players are robbing jewelry stores with manure."
+  kind: hook
+  facts: [gta6_manure_store_trick]
+- text: "Yes, really. All it takes is a tractor and a manure spreader."
+  kind: claim
+  facts: [gta6_manure_store_trick]
+  card: {type: text, big: "MANURE SPREADER", small: "PLUS ONE TRACTOR"}
+- text: "Step one: head to the farm north of Belville. There's a spreader waiting there."
+  kind: claim
+  facts: [gta6_manure_store_trick]
+  card: {type: text, big: "NORTH OF BELVILLE", small: "LOOK FOR THE FARM"}
+- text: "Step two: tow it to a store and spray the entrance."
+  kind: claim
+  facts: [gta6_manure_store_trick]
+- text: "Step three: watch everybody leave. Customers, staff, even the guards."
+  kind: claim
+  facts: [gta6_manure_store_trick]
+  card: {type: text, big: "EVERYBODY OUT", small: "EVEN THE GUARDS"}
+- text: "Now the catch. Reports differ on whether you get a wanted level, so don't hang around."
+  kind: claim
+  facts: [gta6_manure_store_trick]
+- text: "Somewhere, a professional heist crew is very embarrassed right now."
+  kind: opinion
+- text: "What's your dumbest GTA 6 robbery? Comment and follow."
+  kind: cta
+description: "GTA VI players found that spraying manure at a store entrance with a tractor-towed manure spreader makes everyone inside leave, including staff and guards. A spreader can be found at a farm north of Belville. Reports differ on whether the trick triggers a wanted level."
+tags: [GTA 6, GTA 6 manure spreader, GTA 6 jewelry store, GTA 6 tips, Belville, GTA 6 robbery, Leonida, GTA VI]

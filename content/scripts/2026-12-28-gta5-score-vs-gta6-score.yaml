@@ -1,0 +1,40 @@
+id: 2026-12-28-gta5-score-vs-gta6-score
+status: ready
+created: '2026-12-28'
+author: claude
+format: versus
+title: "GTA 5's Score vs GTA 6's: A Supergroup or a Duo?"
+hook_text: "GTA 5 VS GTA 6: THE SCORE"
+theme: sunset_drive
+lines:
+- text: "GTA 5 needed a supergroup. For GTA 6, Rockstar called one duo."
+  kind: hook
+  facts: [gta5_first_original_score, gta6_justice_score]
+- text: "In 2013, GTA 5 became the first GTA game with its own original score."
+  kind: claim
+  facts: [gta5_first_original_score]
+  card: {type: date, big: "2013", small: "FIRST ORIGINAL GTA SCORE"}
+- text: "And the lineup was wild. Electronic legends Tangerine Dream, composer Woody Jackson, plus hip-hop producers The Alchemist and Oh No."
+  kind: claim
+  facts: [gta5_first_original_score]
+- text: "Then DJ Shadow mixed it all together."
+  kind: claim
+  facts: [gta5_first_original_score]
+  card: {type: text, big: "DJ SHADOW", small: "MIXED THE GTA 5 SCORE"}
+- text: "GTA 6? Rockstar handed the score to one duo: Justice."
+  kind: claim
+  facts: [gta6_justice_score]
+  card: {type: text, big: "JUSTICE", small: "GTA 6 · ORIGINAL SCORE"}
+- text: "Justice say they made more music for it than in 25 years of their career."
+  kind: claim
+  facts: [justice_more_music_than_career]
+- text: "And it won Best Score and Music at The Game Awards."
+  kind: claim
+  facts: [tga_2026_gta6_wins]
+  card: {type: text, big: "BEST SCORE", small: "THE GAME AWARDS 2026"}
+- text: "For me, Justice takes it. Just barely."
+  kind: opinion
+- text: "GTA 5 or GTA 6? Comment and follow."
+  kind: cta
+description: "Two GTA scores, head to head. Grand Theft Auto V (2013) was the first game in the series with an original score, by Tangerine Dream, Woody Jackson, The Alchemist and Oh No, mixed by DJ Shadow. GTA VI's score is by the French duo Justice, who say they made more music for it than in 25 years of their career. It won Best Score and Music at The Game Awards 2026."
+tags: [GTA 6, GTA 5, Justice, Tangerine Dream, DJ Shadow, The Alchemist, GTA 6 score, GTA music, GTA VI]
