@@ -20,6 +20,21 @@
    ]
   },
   {
+   "id": "2026-12-24-why-gta6-has-no-postgame",
+   "title": "Why GTA 6 Has No Postgame (No Spoilers)",
+   "views": 112,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 74.7,
+   "engagement": 0.0,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "world"
+   ]
+  },
+  {
    "id": "2026-11-27-gta6-album-number-one",
    "title": "GTA 6's Album Just Went No. 1. Here's What's on It",
    "views": 1055,
@@ -47,21 +62,6 @@
    "length": "medium (35-45 s)",
    "topics": [
     "music"
-   ]
-  },
-  {
-   "id": "2026-12-24-why-gta6-has-no-postgame",
-   "title": "Why GTA 6 Has No Postgame (No Spoilers)",
-   "views": 49,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 32.7,
-   "engagement": 0.0,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
    ]
   },
   {
@@ -134,8 +134,8 @@
   {
    "name": "music",
    "videos": 36,
-   "median_views_per_day": 7.1,
-   "vs_channel": 2.22,
+   "median_views_per_day": 7.2,
+   "vs_channel": 2.27,
    "engagement": 0.0
   },
   {
@@ -163,7 +163,7 @@
    "name": "awards",
    "videos": 30,
    "median_views_per_day": 3.5,
-   "vs_channel": 1.08,
+   "vs_channel": 1.11,
    "engagement": 0.0
   },
   {
@@ -227,8 +227,8 @@
   {
    "name": "timeline",
    "videos": 22,
-   "median_views_per_day": 6.3,
-   "vs_channel": 1.98,
+   "median_views_per_day": 6.5,
+   "vs_channel": 2.03,
    "engagement": 0.0
   },
   {
