@@ -5978,6 +5978,167 @@
       "theme": "sunset_drive",
       "title": "Did Daft Punk Turn Down GTA 6? Date by Date",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-25-gta6-features-rockstar-cut": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-27T16:55:08+00:00",
+      "duration": 31.3,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_cut_activities"
+      ],
+      "format": "list",
+      "id": "2026-12-25-gta6-features-rockstar-cut",
+      "platforms": {
+        "youtube": {
+          "id": "eLnqDYkhpO0",
+          "privacy": "public",
+          "published_at": "2026-12-27T17:02:31+00:00",
+          "url": "https://youtube.com/shorts/eLnqDYkhpO0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 96.1,
+      "rendered_at": "2026-12-27T16:55:08+00:00",
+      "review": {
+        "decision": null,
+        "issue": 144,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-gta6-features-rockstar-cut-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-gta6-features-rockstar-cut.mp4"
+      },
+      "script": "content/scripts/2026-12-25-gta6-features-rockstar-cut.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "5 Things Rockstar Left Out of GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-25-justice-scored-gta6-without-playing-it": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-27T16:57:48+00:00",
+      "duration": 35.94,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_watched_not_played",
+        "tga_2026_gta6_wins",
+        "gta6_score_released",
+        "justice_motion_sickness_bbc"
+      ],
+      "format": "timeline",
+      "id": "2026-12-25-justice-scored-gta6-without-playing-it",
+      "platforms": {
+        "youtube": {
+          "id": "QzexzuXHPw4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-27T17:02:34+00:00",
+          "scheduled_for": "2026-12-27T17:32:31Z",
+          "url": "https://youtube.com/shorts/QzexzuXHPw4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 138.0,
+      "rendered_at": "2026-12-27T16:57:48+00:00",
+      "review": {
+        "decision": null,
+        "issue": 145,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-justice-scored-gta6-without-playing-it-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-justice-scored-gta6-without-playing-it.mp4"
+      },
+      "script": "content/scripts/2026-12-25-justice-scored-gta6-without-playing-it.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Justice Scored GTA 6 Without Playing It",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-25-robyn-vs-slayer-gta6-radio": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-27T16:59:47+00:00",
+      "duration": 34.99,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_flash_fm_hosts",
+        "gta6_the_chamber_hosts"
+      ],
+      "format": "versus",
+      "id": "2026-12-25-robyn-vs-slayer-gta6-radio",
+      "platforms": {
+        "youtube": {
+          "id": "qh5esx28tkY",
+          "privacy": "scheduled",
+          "published_at": "2026-12-27T17:02:38+00:00",
+          "scheduled_for": "2026-12-27T18:02:31Z",
+          "url": "https://youtube.com/shorts/qh5esx28tkY"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 108.5,
+      "rendered_at": "2026-12-27T16:59:47+00:00",
+      "review": {
+        "decision": null,
+        "issue": 146,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-robyn-vs-slayer-gta6-radio-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-25-robyn-vs-slayer-gta6-radio.mp4"
+      },
+      "script": "content/scripts/2026-12-25-robyn-vs-slayer-gta6-radio.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Robyn vs Slayer: GTA 6's Wildest Radio Matchup",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-26-barbie-soundtrack-producer-gta6-album": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-27T17:02:11+00:00",
+      "duration": 35.2,
+      "engine": "kokoro",
+      "fact_ids": [
+        "weaver_gta6_album_pitch",
+        "gta6_the_album",
+        "gta6_album_billboard_no1"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-26-barbie-soundtrack-producer-gta6-album",
+      "platforms": {
+        "youtube": {
+          "id": "rQRoJlJHoqw",
+          "privacy": "scheduled",
+          "published_at": "2026-12-27T17:02:41+00:00",
+          "scheduled_for": "2026-12-27T18:32:31Z",
+          "url": "https://youtube.com/shorts/rQRoJlJHoqw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 134.2,
+      "rendered_at": "2026-12-27T17:02:11+00:00",
+      "review": {
+        "decision": null,
+        "issue": 147,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-barbie-soundtrack-producer-gta6-album-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-barbie-soundtrack-producer-gta6-album.mp4"
+      },
+      "script": "content/scripts/2026-12-26-barbie-soundtrack-producer-gta6-album.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "The Barbie Soundtrack Guy Made GTA 6's Album",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
