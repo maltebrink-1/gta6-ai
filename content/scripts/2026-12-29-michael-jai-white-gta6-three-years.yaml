@@ -1,0 +1,36 @@
+id: 2026-12-29-michael-jai-white-gta6-three-years
+status: ready
+created: '2026-12-29'
+author: claude
+format: news
+title: "He Spent Three Years on GTA 6 and Hasn't Played It"
+hook_text: "HE NEVER PLAYED HIS OWN GAME"
+theme: wanted_level
+lines:
+- text: "Michael Jai White spent three years on GTA 6. He hasn't played it."
+  kind: hook
+  facts: [michael_jai_white_gta6]
+- text: "He's Kordell Grant in the game. But White told VladTV he had no idea what he was auditioning for."
+  kind: claim
+  facts: [michael_jai_white_gta6]
+  card: {type: text, big: "KORDELL GRANT", small: "MICHAEL JAI WHITE"}
+- text: "White says he expected about two weeks of work. It turned into about three years."
+  kind: claim
+  facts: [michael_jai_white_gta6]
+  card: {type: text, big: "THREE YEARS", small: "NOT TWO WEEKS"}
+- text: "And not just talking. White, a martial artist, also did motion capture and fight choreography."
+  kind: claim
+  facts: [michael_jai_white_gta6]
+- text: "So why not play it? For a grown man like him, White says, gaming is the definition of wasted time."
+  kind: claim
+  facts: [michael_jai_white_gta6]
+  card: {type: text, big: "\"WASTED TIME\"", small: "WHITE · VLADTV"}
+- text: "To be fair, White also said he wasn't trying to knock anyone else."
+  kind: claim
+  facts: [michael_jai_white_gta6]
+- text: "Honestly? Three years of work earns you an opinion."
+  kind: opinion
+- text: "Is he wrong? Comment and follow."
+  kind: cta
+description: "Michael Jai White, who plays Kordell Grant in GTA VI, told VladTV he didn't know what he was auditioning for, and that a job he expected to take about two weeks lasted about three years, with voice work, motion capture and fight choreography. He hasn't played the game and calls gaming 'the definition of wasted time' for himself, while saying he didn't mean to disparage others."
+tags: [GTA 6, Michael Jai White, Kordell Grant, GTA 6 cast, GTA 6 actors, VladTV, motion capture, Rockstar Games, GTA VI]

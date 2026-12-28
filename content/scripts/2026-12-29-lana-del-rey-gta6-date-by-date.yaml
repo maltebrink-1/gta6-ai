@@ -1,0 +1,37 @@
+id: 2026-12-29-lana-del-rey-gta6-date-by-date
+status: ready
+created: '2026-12-29'
+author: claude
+format: timeline
+title: "Lana Del Rey's Road to GTA 6, Date by Date"
+hook_text: "LANA DEL REY IS IN GTA 6"
+theme: wanted_level
+lines:
+- text: "Lana Del Rey is in GTA 6. And she brought her husband."
+  kind: hook
+  facts: [lana_del_rey_back_country]
+- text: "It starts with GTA 5, back in 2013. Lana says some of her family knew LA's roads on their first visit, just from playing it."
+  kind: claim
+  facts: [lana_del_rey_family_roads, gta5_pc_gap]
+  card: {type: date, big: "2013", small: "GTA 5 COMES OUT"}
+- text: "October 8th, 2026. Rockstar reveals her as Delta Dawne, on Back Country Radio with Morgan Wallen."
+  kind: claim
+  facts: [lana_del_rey_back_country]
+  card: {type: date, big: "OCT 8", small: "LANA = DELTA DAWNE"}
+- text: "Her husband, a real tour boat captain, plays the station's swamp weatherman: Mud Dog Mike."
+  kind: claim
+  facts: [lana_del_rey_back_country]
+  card: {type: text, big: "MUD DOG MIKE", small: "SWAMP METEOROLOGIST"}
+- text: "November 19th. GTA 6 launches, and her new song Crazy For You is on the album."
+  kind: claim
+  facts: [lana_del_rey_crazy_for_you, gta6_release_date]
+  card: {type: date, big: "NOV 19", small: "CRAZY FOR YOU"}
+- text: "She celebrates in Miami with a custom Vice City Birkin bag."
+  kind: claim
+  facts: [lana_del_rey_crazy_for_you]
+- text: "Mud Dog Mike is still the real star here."
+  kind: opinion
+- text: "Is Back Country your station? Comment and follow."
+  kind: cta
+description: "Lana Del Rey co-hosts GTA VI's Back Country Radio as Delta Dawne with Morgan Wallen, while her husband Jeremy Dufrene plays Mud Dog Mike. She told Rolling Stone that some of her family knew LA's roads on their first visit from playing GTA V. Her song 'Crazy For You' is on Grand Theft Auto VI: The Album."
+tags: [GTA 6, Lana Del Rey, Morgan Wallen, Back Country Radio, Crazy For You, GTA 6 radio, GTA 6 album, GTA VI]

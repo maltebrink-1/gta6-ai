@@ -1,0 +1,37 @@
+id: 2026-12-29-gta6-album-vs-bing-crosby
+status: ready
+created: '2026-12-29'
+author: claude
+format: versus
+title: "GTA 6's Album vs Bing Crosby: Who Made Bigger History?"
+hook_text: "GTA 6 VS BING CROSBY"
+theme: sunset_drive
+lines:
+- text: "GTA 6 and Bing Crosby both just made Billboard history."
+  kind: hook
+  facts: [gta6_album_billboard_no1, crosby_billboard_no1_2026]
+- text: "First, GTA 6. Its album became the first video game soundtrack ever to top the Billboard 200."
+  kind: claim
+  facts: [gta6_album_billboard_no1]
+  card: {type: text, big: "FIRST EVER", small: "GAME SOUNDTRACK AT NO. 1"}
+- text: "It opened with 165,000 units, then stayed on top for a second week."
+  kind: claim
+  facts: [gta6_album_billboard_no1, gta6_album_billboard_week2]
+  card: {type: stat, big: "165,000", small: "GTA 6 · OPENING WEEK"}
+- text: "Now Bing Crosby. His Ultimate Christmas just hit No. 1 with 113,000 units."
+  kind: claim
+  facts: [crosby_billboard_no1_2026]
+  card: {type: stat, big: "113,000", small: "BING CROSBY · CHRISTMAS WEEK"}
+- text: "His last No. 1 album? 1958. That's the longest gap between number ones on record."
+  kind: claim
+  facts: [crosby_billboard_no1_2026]
+  card: {type: date, big: "1958", small: "CROSBY'S LAST NO. 1"}
+- text: "They never went head to head, though. Crosby took the top spot from Olivia Rodrigo."
+  kind: claim
+  facts: [crosby_billboard_no1_2026]
+- text: "GTA 6 wins on numbers. Crosby wins on patience."
+  kind: opinion
+- text: "Whose record is cooler? Comment and follow."
+  kind: cta
+description: "Grand Theft Auto VI: The Album was the first video game soundtrack to top the US Billboard 200, opening with 165,000 units and spending two weeks at No. 1. Bing Crosby's Ultimate Christmas now leads the chart dated January 2, 2027 with 113,000 units, his first No. 1 album since 1958. He replaced Olivia Rodrigo, not GTA VI."
+tags: [GTA 6, Bing Crosby, Billboard 200, GTA 6 album, GTA 6 soundtrack, Ultimate Christmas, GTA music, GTA VI]

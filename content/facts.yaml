@@ -1031,7 +1031,7 @@ facts:
     status: reported
     attribution: Alinea Analytics
     category: sales
-    as_of: 2026-11-29        # estimate published Nov 27-28; Take-Two has not confirmed a one-week total
+    as_of: 2026-12-29        # re-verified 2026-12-29 via web search: first-week estimate unchanged; Take-Two has not confirmed a one-week total
     recheck_days: 30
     sources:
       - url: https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/
@@ -2265,7 +2265,7 @@ facts:
         publisher: Rolling Stone (2021 label launch)
 
   - id: xbox_gta6_achievement_suspensions
-    claim: "In December 2026, some Xbox players were temporarily suspended from social features (reported as about 48 hours, e.g. Activity Feed, and for some messaging/voice chat) after a GTA VI story achievement with a profane name, unlocked automatically by finishing Chapter 2, was auto-shared to their activity feeds and then reported by other players, triggering Xbox's automated moderation. On December 14, 2026 the Xbox Support account said Microsoft had deployed a fix and was reversing the suspensions tied to this. Microsoft has not said how many accounts were affected. A later single report (December 15) claimed the flagging had returned; unconfirmed."
+    claim: "In December 2026, some Xbox players were temporarily suspended from social features (reported as about 48 hours, e.g. Activity Feed, and for some messaging/voice chat) after a GTA VI story achievement with a profane name, unlocked automatically by finishing Chapter 2, was auto-shared to their activity feeds and then reported by other players, triggering Xbox's automated moderation. On December 14, 2026 the Xbox Support account said Microsoft had deployed a fix and was reversing the suspensions tied to this. Microsoft has not said how many accounts were affected. On December 15, GamesRadar+ and others reported that some players were seemingly still being suspended after the fix; no further Microsoft statement was found as of December 29."
     say:
       - "Some Xbox players got suspended just for unlocking a GTA 6 story achievement."
       - "The achievement has a swear word in its name, and it unlocks automatically after Chapter 2."
@@ -2274,7 +2274,7 @@ facts:
       - "Microsoft hasn't said how many players were hit."
     status: confirmed
     category: updates
-    as_of: 2026-12-15        # don't quote the achievement name (censored differently across outlets); don't claim the issue has returned
+    as_of: 2026-12-29        # re-verified 2026-12-29 via web search. Don't quote the achievement name; don't claim the issue is fully solved
     recheck_days: 14
     sources:
       - url: https://www.iphoneincanada.ca/2026/12/14/microsoft-reversing-xbox-suspensions-tied-to-gta-vi-achievement/
@@ -2291,6 +2291,8 @@ facts:
         publisher: KeenGamer
       - url: https://www.xda-developers.com/gta-6-achievement-ban/
         publisher: XDA Developers
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/
+        publisher: GamesRadar+
 
   - id: nyga_2027_gta6_nominations
     claim: "The New York Videogame Critics Circle announced the nominees for the 16th New York Game Awards on December 15, 2026. GTA VI has eight nominations across six categories, the most of any game: the Big Apple Award (Best Game of the Year), the Statue of Liberty Award (Best World), the Herman Melville Award (Best Writing), the Tin Pan Alley Award (Best Music), the Great White Way Award for acting (Dylan Rourke as Jason Duval and Manni L. Perez as Lucia Caminos) and the Lion's Head Award for supporting acting (Bobby Moynihan and Stephen Root). Eight games are up for the Big Apple Award. Winners are revealed on January 19, 2027 at a live show in Manhattan."
@@ -3452,3 +3454,117 @@ facts:
       - url: https://thetab.com/2026/12/15/gta-6-players-have-found-this-hilarious-and-foolproof-hack-for-looting-shops-using-manure
         publisher: The Tab
         date: 2026-12-15
+
+  # ── Added 2026-12-29 ──────────────────────────────────────────────────────
+  - id: weird_al_vice_city_fm
+    claim: "'Weird Al' Yankovic hosts GTA VI's '80s station Vice City FM, as he confirmed on Bluesky in November 2026. He said he also wrote some of the in-game commercials and is the voice of the Burger Shot ads. Actress Brigitte Nielsen co-hosts the station. None of Yankovic's own songs are on the in-game radio."
+    say:
+      - "Weird Al Yankovic hosts Vice City FM, GTA 6's '80s station."
+      - "Weird Al also wrote some of the in-game commercials, and he voices the Burger Shot ads."
+      - "Brigitte Nielsen is his co-host."
+      - "None of Weird Al's own songs are on GTA 6's radio."
+    status: confirmed
+    category: music
+    as_of: 2026-12-29        # checked via web search. Song counts for the station differ by source — don't state a number
+    recheck_days: 180
+    sources:
+      - url: https://www.avclub.com/weird-al-yankovic-radio-dj-grand-theft-auto-iv-gta
+        publisher: The A.V. Club
+      - url: https://kotaku.com/yes-thats-weird-al-hosting-a-radio-station-in-gta-6-2000758140
+        publisher: Kotaku
+      - url: https://www.pcgamer.com/games/grand-theft-auto/yes-youre-hearing-weird-al-yankovic-hosting-a-radio-station-in-gta-6/
+        publisher: PC Gamer
+      - url: https://www.gamesradar.com/games/grand-theft-auto/gta-6s-80s-radio-station-is-hosted-by-weird-al-yankovic-the-parody-music-legend-confirms-as-a-long-time-fan-of-the-grand-theft-auto-franchise-i-couldnt-be-more-excited/
+        publisher: GamesRadar+
+
+  - id: lana_del_rey_back_country
+    claim: "Lana Del Rey co-hosts GTA VI's country station Back Country Radio as Delta Dawne, alongside Morgan Wallen as MW. Her husband Jeremy Dufrene, a real-life tour boat captain, plays Mud Dog Mike, the station's roving reporter, swamp meteorologist and airboat captain. The station hosts were revealed on October 8, 2026."
+    say:
+      - "Lana Del Rey co-hosts Back Country Radio as Delta Dawne, alongside Morgan Wallen."
+      - "Her husband, a real-life tour boat captain, plays Mud Dog Mike, the station's swamp meteorologist."
+    status: confirmed
+    category: music
+    as_of: 2026-12-29        # checked via web search. Keep to their GTA VI roles; no gossip about their private lives
+    recheck_days: 365
+    sources:
+      - url: https://stereogum.com/2513937/lana-del-rey-morgan-wallen-lana-del-reys-husband-will-host-a-gta-vi-in-game-radio-station/news
+        publisher: Stereogum
+      - url: https://ca.rollingstone.com/music/bad-bunny-lana-del-rey-gta-6-radio-stations/
+        publisher: Rolling Stone Canada
+      - url: https://www.forbes.com/sites/brianmazique/2026/10/08/lana-del-rey-learned-las-roads-from-gta---now-shes-a-radio-dj-in-gta-vi-alongside-bad-bunny-and-morgan-wallen/
+        publisher: Forbes
+        date: 2026-10-08
+
+  - id: lana_del_rey_family_roads
+    claim: "Lana Del Rey told Rolling Stone (October 2026) that the first time some of her family got to Los Angeles, 'they actually knew the roads because of playing the game', referring to Grand Theft Auto V."
+    say:
+      - "Lana Del Rey says some of her family already knew LA's roads on their first visit, from playing GTA."
+    status: confirmed
+    attribution: "Lana"
+    category: music
+    as_of: 2026-12-29        # checked via web search. It was her FAMILY, not Del Rey herself, despite some headlines
+    recheck_days: 365
+    sources:
+      - url: https://ca.rollingstone.com/music/bad-bunny-lana-del-rey-gta-6-radio-stations/
+        publisher: Rolling Stone Canada
+      - url: https://kotaku.com/gta-6-has-some-very-famous-musicians-hosting-its-radio-stations-including-bad-bunny-2000742646
+        publisher: Kotaku
+
+  - id: lana_del_rey_crazy_for_you
+    claim: "Lana Del Rey's new song 'Crazy For You' is on Grand Theft Auto VI: The Album, released at the game's launch in November 2026. She attended the Miami launch celebrations with a custom pink, Vice City-themed Birkin bag."
+    say:
+      - "Lana Del Rey's new song Crazy For You is on GTA 6's album."
+      - "Lana Del Rey marked the launch in Miami with a custom Vice City Birkin."
+    status: confirmed
+    category: music
+    as_of: 2026-12-29        # checked via web search. Outlets differ on whether she owns the bag
+    recheck_days: 365
+    sources:
+      - url: https://www.nme.com/news/gaming-news/lana-del-rey-grand-theft-auto-6-launch-miami-tour-vice-city-birkin-3976687
+        publisher: NME
+      - url: https://www.complex.com/style/a/markelibert/lana-del-rey-gta-6-birkin-jeremy-dufrene
+        publisher: Complex
+      - url: https://ca.rollingstone.com/music/lana-del-rey-dua-lipa-zara-larsson-gta-vi-album-track-list/
+        publisher: Rolling Stone Canada
+
+  - id: crosby_billboard_no1_2026
+    claim: "Bing Crosby's Ultimate Christmas rose to No. 1 on the US Billboard 200 dated January 2, 2027, with 113,000 equivalent album units in the week ending December 24, 2026, replacing Olivia Rodrigo. It is Crosby's first No. 1 album since 1958, the longest gap between No. 1 albums on record."
+    say:
+      - "Bing Crosby just hit No. 1 on the Billboard 200 for the first time since 1958."
+      - "Bing Crosby's Ultimate Christmas earned 113,000 units in the week ending December 24th."
+      - "That is the longest gap between number one albums on record."
+    status: confirmed
+    category: music
+    as_of: 2026-12-29        # checked via web search. He replaced Olivia Rodrigo, NOT the GTA VI album
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/
+        publisher: Billboard
+      - url: https://www.ibtimes.co.uk/bing-crosby-billboard-record-nearly-69-years-1841289
+        publisher: International Business Times UK
+      - url: https://theearlyregistration.com/2026/12/27/bing-crosby-ultimate-christmas-billboard-200/
+        publisher: The Early Registration
+        date: 2026-12-27
+
+  - id: michael_jai_white_gta6
+    claim: "Actor and martial artist Michael Jai White plays Kordell Grant in GTA VI. In a VladTV interview published around December 18, 2026, he said he didn't know what he was auditioning for, and that a job he expected to last about two weeks stretched to about three years, including voice recording, motion capture and fight choreography. He said he hasn't played the game and that for him, as a grown man, playing is 'the definition of wasted time', adding that he didn't mean to disparage other people."
+    say:
+      - "Michael Jai White says he didn't know he was auditioning for GTA 6."
+      - "White says he expected about two weeks of work. It took about three years."
+      - "White says he hasn't played GTA 6, and calls gaming 'the definition of wasted time' for him."
+    status: confirmed
+    attribution: "White"
+    category: characters
+    as_of: 2026-12-29        # checked via web search. Always include that he wasn't knocking other people
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165
+        publisher: Kotaku
+      - url: https://www.forbes.com/sites/brianmazique/2026/12/26/gta-6-actor-michael-jai-white-says-he-hasnt-played-the-game-and-called-playing-as-a-grown-man-the-definition-of-wasted-time/
+        publisher: Forbes
+        date: 2026-12-26
+      - url: https://www.complex.com/pop-culture/a/bernadette-giacomazzo/michael-jai-white-gta-6
+        publisher: Complex
+      - url: https://rollingout.com/2026/12/28/michael-jai-white-reason-not-playing-gta/
+        publisher: Rolling Out
+        date: 2026-12-28

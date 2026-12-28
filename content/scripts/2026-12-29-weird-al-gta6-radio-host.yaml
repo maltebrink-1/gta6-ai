@@ -1,0 +1,36 @@
+id: 2026-12-29-weird-al-gta6-radio-host
+status: ready
+created: '2026-12-29'
+author: claude
+format: spotlight
+title: "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It"
+hook_text: "WEIRD AL IS IN GTA 6"
+theme: sunset_drive
+lines:
+- text: "Weird Al is all over GTA 6's radio. His songs aren't."
+  kind: hook
+  facts: [weird_al_vice_city_fm]
+- text: "Weird Al Yankovic hosts Vice City FM, the station that plays nothing but the '80s."
+  kind: claim
+  facts: [weird_al_vice_city_fm]
+  card: {type: text, big: "VICE CITY FM", small: "HOSTED BY WEIRD AL"}
+- text: "Next to him in the booth? Actress Brigitte Nielsen."
+  kind: claim
+  facts: [weird_al_vice_city_fm]
+- text: "But he didn't stop at DJ. Weird Al says he also wrote some of the game's fake commercials."
+  kind: claim
+  facts: [weird_al_vice_city_fm]
+  card: {type: text, big: "HE WROTE ADS TOO", small: "IN-GAME COMMERCIALS"}
+- text: "And that voice in the Burger Shot ads? Also him."
+  kind: claim
+  facts: [weird_al_vice_city_fm]
+  card: {type: text, big: "BURGER SHOT", small: "VOICED BY WEIRD AL"}
+- text: "Here's the odd part. The king of parody songs doesn't have a single one of his own on the radio."
+  kind: claim
+  facts: [weird_al_vice_city_fm]
+- text: "A comedy legend selling burgers in Vice City. Perfect casting."
+  kind: opinion
+- text: "Which Weird Al song belongs in GTA 6? Comment and follow."
+  kind: cta
+description: "'Weird Al' Yankovic hosts GTA VI's '80s station Vice City FM with Brigitte Nielsen. He says he also wrote some of the in-game commercials and voices the Burger Shot ads, yet none of his own songs are on the game's radio."
+tags: [GTA 6, Weird Al, Weird Al Yankovic, Vice City FM, Burger Shot, GTA 6 radio, Brigitte Nielsen, 80s music, GTA VI]
