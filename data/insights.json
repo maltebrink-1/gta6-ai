@@ -5,6 +5,21 @@
  "channel_median_views_per_day": 3.1,
  "top_videos": [
   {
+   "id": "2026-12-25-gta6-features-rockstar-cut",
+   "title": "5 Things Rockstar Left Out of GTA 6",
+   "views": 185,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 123.3,
+   "engagement": 0.0054,
+   "format": "list",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "world"
+   ]
+  },
+  {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
    "views": 582,
@@ -20,27 +35,12 @@
    ]
   },
   {
-   "id": "2026-12-25-gta6-features-rockstar-cut",
-   "title": "5 Things Rockstar Left Out of GTA 6",
-   "views": 127,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 84.7,
-   "engagement": 0.0079,
-   "format": "list",
-   "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
-   ]
-  },
-  {
    "id": "2026-12-24-why-gta6-has-no-postgame",
    "title": "Why GTA 6 Has No Postgame (No Spoilers)",
-   "views": 176,
+   "views": 181,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 70.4,
+   "views_per_day": 72.4,
    "engagement": 0.0,
    "format": "explainer",
    "theme": "sunset_drive",
@@ -133,8 +133,8 @@
   {
    "name": "music",
    "videos": 39,
-   "median_views_per_day": 6.2,
-   "vs_channel": 2.0,
+   "median_views_per_day": 7.4,
+   "vs_channel": 2.39,
    "engagement": 0.0
   },
   {
@@ -145,18 +145,18 @@
    "engagement": 0.011
   },
   {
+   "name": "awards",
+   "videos": 31,
+   "median_views_per_day": 3.7,
+   "vs_channel": 1.19,
+   "engagement": 0.0
+  },
+  {
    "name": "trailers",
    "videos": 5,
    "median_views_per_day": 3.6,
    "vs_channel": 1.16,
    "engagement": 0.0101
-  },
-  {
-   "name": "awards",
-   "videos": 31,
-   "median_views_per_day": 3.4,
-   "vs_channel": 1.1,
-   "engagement": 0.0
   },
   {
    "name": "reviews",
@@ -233,8 +233,8 @@
   {
    "name": "versus",
    "videos": 25,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.29,
+   "median_views_per_day": 4.3,
+   "vs_channel": 1.39,
    "engagement": 0.0035
   },
   {
@@ -249,7 +249,7 @@
    "videos": 23,
    "median_views_per_day": 2.5,
    "vs_channel": 0.81,
-   "engagement": 0.0079
+   "engagement": 0.0066
   },
   {
    "name": "myth",
@@ -282,18 +282,18 @@
  ],
  "themes": [
   {
-   "name": "wanted_level",
-   "videos": 40,
-   "median_views_per_day": 4.3,
-   "vs_channel": 1.4,
-   "engagement": 0.0
-  },
-  {
    "name": "sunset_drive",
    "videos": 54,
-   "median_views_per_day": 4.2,
-   "vs_channel": 1.37,
-   "engagement": 0.0036
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.56,
+   "engagement": 0.0064
+  },
+  {
+   "name": "wanted_level",
+   "videos": 40,
+   "median_views_per_day": 4.5,
+   "vs_channel": 1.44,
+   "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
@@ -321,8 +321,8 @@
   {
    "name": "short (<35 s)",
    "videos": 48,
-   "median_views_per_day": 6.8,
-   "vs_channel": 2.21,
+   "median_views_per_day": 7.2,
+   "vs_channel": 2.32,
    "engagement": 0.0
   },
   {
