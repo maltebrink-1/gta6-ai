@@ -6139,6 +6139,124 @@
       "theme": "sunset_drive",
       "title": "The Barbie Soundtrack Guy Made GTA 6's Album",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-26-gta5-loggins-vs-gta6-mcdonald": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-28T20:44:55+00:00",
+      "duration": 34.91,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta5_loggins_rock_radio",
+        "mcdonald_skipper_mcd",
+        "what_a_fool_believes_cowrite"
+      ],
+      "format": "versus",
+      "id": "2026-12-26-gta5-loggins-vs-gta6-mcdonald",
+      "platforms": {
+        "youtube": {
+          "id": "d3Wp7L8Qx7A",
+          "privacy": "public",
+          "published_at": "2026-12-28T20:48:11+00:00",
+          "url": "https://youtube.com/shorts/d3Wp7L8Qx7A"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 56.6,
+      "rendered_at": "2026-12-28T20:44:55+00:00",
+      "review": {
+        "decision": null,
+        "issue": 148,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-gta5-loggins-vs-gta6-mcdonald-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-gta5-loggins-vs-gta6-mcdonald.mp4"
+      },
+      "script": "content/scripts/2026-12-26-gta5-loggins-vs-gta6-mcdonald.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 5's Rock DJ vs GTA 6's: They Wrote a No. 1 Together",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-26-gta6-candy-fish-explained": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-28T20:45:52+00:00",
+      "duration": 29.72,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_candy_fish"
+      ],
+      "format": "explainer",
+      "id": "2026-12-26-gta6-candy-fish-explained",
+      "platforms": {
+        "youtube": {
+          "id": "wJbU8_xV2t4",
+          "privacy": "scheduled",
+          "published_at": "2026-12-28T20:48:14+00:00",
+          "scheduled_for": "2026-12-28T21:18:11Z",
+          "url": "https://youtube.com/shorts/wJbU8_xV2t4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 50.8,
+      "rendered_at": "2026-12-28T20:45:52+00:00",
+      "review": {
+        "decision": null,
+        "issue": 149,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-gta6-candy-fish-explained-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-gta6-candy-fish-explained.mp4"
+      },
+      "script": "content/scripts/2026-12-26-gta6-candy-fish-explained.yaml",
+      "status": "published",
+      "theme": "ocean_breeze",
+      "title": "GTA 6 Has a Fish That Only Bites on a Candy Cane",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-27-akamai-gta6-two-exabytes": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-28T20:47:53+00:00",
+      "duration": 34.0,
+      "engine": "kokoro",
+      "fact_ids": [
+        "akamai_gta6_launch_traffic"
+      ],
+      "format": "news",
+      "id": "2026-12-27-akamai-gta6-two-exabytes",
+      "platforms": {
+        "youtube": {
+          "id": "x_Ybrl5cfC0",
+          "privacy": "scheduled",
+          "published_at": "2026-12-28T20:48:18+00:00",
+          "scheduled_for": "2026-12-28T21:48:11Z",
+          "url": "https://youtube.com/shorts/x_Ybrl5cfC0"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 66.9,
+      "rendered_at": "2026-12-28T20:47:53+00:00",
+      "review": {
+        "decision": null,
+        "issue": 150,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-akamai-gta6-two-exabytes-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-akamai-gta6-two-exabytes.mp4"
+      },
+      "script": "content/scripts/2026-12-27-akamai-gta6-two-exabytes.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Launch Was as Big as 400 Million Movies",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
