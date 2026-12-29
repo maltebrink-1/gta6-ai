@@ -6219,6 +6219,46 @@
       "title": "GTA 6 Has a Fish That Only Bites on a Candy Cane",
       "voice": "af_bella:0.7+af_heart:0.3"
     },
+    "2026-12-26-keith-richards-gta6-song-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-29T17:53:08+00:00",
+      "duration": 35.26,
+      "engine": "kokoro",
+      "fact_ids": [
+        "bright_lights_big_city_history",
+        "richards_bright_lights_gta6",
+        "gta6_gloriana_blues_hosts"
+      ],
+      "format": "timeline",
+      "id": "2026-12-26-keith-richards-gta6-song-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "tZCaIpZjNsk",
+          "privacy": "public",
+          "published_at": "2026-12-29T17:58:10+00:00",
+          "url": "https://youtube.com/shorts/tZCaIpZjNsk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 98.6,
+      "rendered_at": "2026-12-29T17:53:08+00:00",
+      "review": {
+        "decision": null,
+        "issue": 151,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-keith-richards-gta6-song-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-26-keith-richards-gta6-song-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-26-keith-richards-gta6-song-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Keith Richards' GTA 6 Song Goes Back to 1961",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
     "2026-12-27-akamai-gta6-two-exabytes": {
       "attempts": 1,
       "author": "claude",
@@ -6256,6 +6296,131 @@
       "status": "published",
       "theme": "sunset_drive",
       "title": "GTA 6's Launch Was as Big as 400 Million Movies",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-27-gta6-trailer-songs-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-29T17:55:04+00:00",
+      "duration": 36.93,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_trailer_songs",
+        "petty_long_road_trailer1",
+        "pointer_sisters_spotify_surge",
+        "vrock_gta6_classic_rock"
+      ],
+      "format": "timeline",
+      "id": "2026-12-27-gta6-trailer-songs-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "IhzKQA0MaIU",
+          "privacy": "scheduled",
+          "published_at": "2026-12-29T17:58:12+00:00",
+          "scheduled_for": "2026-12-29T18:28:10Z",
+          "url": "https://youtube.com/shorts/IhzKQA0MaIU"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 107.2,
+      "rendered_at": "2026-12-29T17:55:04+00:00",
+      "review": {
+        "decision": null,
+        "issue": 152,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-gta6-trailer-songs-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-gta6-trailer-songs-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-27-gta6-trailer-songs-date-by-date.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "What GTA 6's Trailers Did to Two Old Songs",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-27-rockstars-one-rule-for-gta6-score": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-29T17:56:30+00:00",
+      "duration": 31.53,
+      "engine": "kokoro",
+      "fact_ids": [
+        "justice_rockstar_brief",
+        "justice_more_music_than_career",
+        "gta6_score_released"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-27-rockstars-one-rule-for-gta6-score",
+      "platforms": {
+        "youtube": {
+          "id": "V-CfR6opojc",
+          "privacy": "scheduled",
+          "published_at": "2026-12-29T17:58:15+00:00",
+          "scheduled_for": "2026-12-29T18:58:10Z",
+          "url": "https://youtube.com/shorts/V-CfR6opojc"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 77.8,
+      "rendered_at": "2026-12-29T17:56:30+00:00",
+      "review": {
+        "decision": null,
+        "issue": 153,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-rockstars-one-rule-for-gta6-score-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-rockstars-one-rule-for-gta6-score.mp4"
+      },
+      "script": "content/scripts/2026-12-27-rockstars-one-rule-for-gta6-score.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Rockstar's One Strange Rule for GTA 6's Music",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-27-v-rock-2002-vs-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-29T17:58:03+00:00",
+      "duration": 33.32,
+      "engine": "kokoro",
+      "fact_ids": [
+        "vrock_vice_city_2002",
+        "vrock_gta6_classic_rock",
+        "mcdonald_skipper_mcd",
+        "gta6_the_chamber_hosts"
+      ],
+      "format": "versus",
+      "id": "2026-12-27-v-rock-2002-vs-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "MOZz6v_FB4o",
+          "privacy": "scheduled",
+          "published_at": "2026-12-29T17:58:17+00:00",
+          "scheduled_for": "2026-12-29T19:28:10Z",
+          "url": "https://youtube.com/shorts/MOZz6v_FB4o"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 85.7,
+      "rendered_at": "2026-12-29T17:58:03+00:00",
+      "review": {
+        "decision": null,
+        "issue": 154,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-v-rock-2002-vs-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-27-v-rock-2002-vs-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-27-v-rock-2002-vs-gta6.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "V-Rock in 2002 vs GTA 6: Where Did the Metal Go?",
       "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
