@@ -1,0 +1,37 @@
+id: 2026-12-30-cara-delevingne-gta6-date-by-date
+status: ready
+created: '2026-12-30'
+author: claude
+format: timeline
+title: "GTA 5's Pop DJ Is Stuck on GTA 6's Chapter 3"
+hook_text: "55 HOURS. STILL CHAPTER 3."
+theme: wanted_level
+lines:
+- text: "Cara Delevingne is 55 hours into GTA 6. She's on Chapter 3."
+  kind: hook
+  facts: [delevingne_gta6_55_hours]
+- text: "Rewind to 2013. In GTA 5, she's the voice of Non-Stop-Pop FM."
+  kind: claim
+  facts: [delevingne_non_stop_pop]
+  card: {type: date, big: "2013", small: "NON-STOP-POP FM"}
+- text: "November 7th, 2026. Delevingne tells Pop Crave she's booked two weeks off, just to play GTA 6."
+  kind: claim
+  facts: [delevingne_gta6_55_hours]
+  card: {type: date, big: "NOV 7", small: "TWO WEEKS OFF, BOOKED"}
+- text: "November 19th. The game drops. So much for the vacation: Delevingne says she's worked pretty much every day since."
+  kind: claim
+  facts: [gta6_release_date, delevingne_gta6_55_hours]
+  card: {type: date, big: "NOV 19", small: "GTA 6 IS OUT"}
+- text: "Delevingne's solution? The PS5 comes with her. São Paulo. New York."
+  kind: claim
+  facts: [delevingne_gta6_55_hours]
+- text: "December 22nd. Delevingne tells Rolling Stone she's about 55 hours in. Still Chapter 3."
+  kind: claim
+  facts: [delevingne_gta6_55_hours]
+  card: {type: date, big: "DEC 22", small: "55 HOURS · CHAPTER 3"}
+- text: "Honestly, that's the right way to play it."
+  kind: opinion
+- text: "What chapter are you on? Comment and follow."
+  kind: cta
+description: "Cara Delevingne hosted Non-Stop-Pop FM in GTA V. In November 2026 she told Pop Crave she had booked two weeks off for GTA VI. In a Rolling Stone video posted December 22, she said she was about 55 hours in, still on Chapter 3, and taking her PS5 on work trips."
+tags: [GTA 6, Cara Delevingne, Non-Stop-Pop FM, GTA 5 radio, GTA 6 Chapter 3, PS5, GTA radio, GTA VI]

@@ -1,0 +1,36 @@
+id: 2026-12-30-moynihan-gta6-selfie-five-minutes
+status: ready
+created: '2026-12-30'
+author: claude
+format: explainer
+title: "Why This GTA 6 Actor's Selfie Lasted Five Minutes"
+hook_text: "ONE SELFIE. FIVE MINUTES."
+theme: wanted_level
+lines:
+- text: "Bobby Moynihan's GTA 6 selfie lasted about five minutes."
+  kind: hook
+  facts: [moynihan_mocap_selfie]
+- text: "Moynihan plays Cal. He says that in six years on the game, he took exactly one picture."
+  kind: claim
+  facts: [moynihan_mocap_selfie]
+  card: {type: text, big: "ONE PICTURE", small: "IN SIX YEARS · BOBBY MOYNIHAN"}
+- text: "It showed Moynihan in his motion capture suit. He waited until launch night to post it."
+  kind: claim
+  facts: [moynihan_mocap_selfie]
+- text: "Moynihan says Rockstar told him to take it down anyway. So he apologized, and deleted it."
+  kind: claim
+  facts: [moynihan_mocap_selfie]
+  card: {type: text, big: "TAKE IT DOWN", small: "ACCORDING TO MOYNIHAN"}
+- text: "How strict was it? According to Mallory Wu, who plays Andy, posters in the studio told the cast not to take pictures."
+  kind: claim
+  facts: [mallory_wu_photo_posters]
+  card: {type: text, big: "NO PICTURES", small: "ACCORDING TO MALLORY WU"}
+- text: "Wu says there was also an email reminder, after somebody broke their NDA."
+  kind: claim
+  facts: [mallory_wu_photo_posters]
+- text: "Six years, one selfie. I couldn't do it."
+  kind: opinion
+- text: "Could you keep GTA 6 a secret? Comment and follow."
+  kind: cta
+description: "Bobby Moynihan (Cal Hampton) said on The Joint Venture Show that he took one picture in six years on GTA VI, and that Rockstar told him to take it down minutes after he posted it on launch night. Mallory Wu (Andy) said on the Crit-Rate podcast that studio posters told the cast not to take pictures. These are the actors' own accounts."
+tags: [GTA 6, Bobby Moynihan, Cal Hampton, Mallory Wu, GTA 6 cast, GTA 6 actors, motion capture, Rockstar Games, GTA VI]

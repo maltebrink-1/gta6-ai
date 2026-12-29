@@ -1,0 +1,37 @@
+id: 2026-12-30-flash-fm-2002-vs-gta6
+status: ready
+created: '2026-12-30'
+author: claude
+format: versus
+title: "Flash FM in 2002 vs GTA 6: Who Had Better Pop?"
+hook_text: "FLASH FM: THEN VS NOW"
+theme: sunset_drive
+lines:
+- text: "Flash FM played Billie Jean in 2002. In GTA 6, Robyn runs it."
+  kind: hook
+  facts: [flash_fm_vice_city_2002, gta6_flash_fm_hosts]
+- text: "Back in Vice City, this was the '80s pop station."
+  kind: claim
+  facts: [flash_fm_vice_city_2002]
+  card: {type: date, big: "2002", small: "FLASH FM · VICE CITY"}
+- text: "Michael Jackson. Hall and Oates. And a DJ named Toni, who only existed in the game."
+  kind: claim
+  facts: [flash_fm_vice_city_2002]
+  card: {type: text, big: "DJ TONI", small: "2002 HOST"}
+- text: "Now jump to 2026. Same name, same city, but the DJs are real stars."
+  kind: claim
+  facts: [gta6_flash_fm_hosts, gta6_setting, gta6_release_date]
+  card: {type: date, big: "2026", small: "FLASH FM · GTA 6"}
+- text: "Swedish pop star Robyn hosts with model Alex Consani."
+  kind: claim
+  facts: [gta6_flash_fm_hosts]
+  card: {type: text, big: "ROBYN + ALEX CONSANI", small: "2026 HOSTS"}
+- text: "Robyn even gets her own Show Me Love on the playlist, along with Carly Rae Jepsen's Run Away With Me."
+  kind: claim
+  facts: [gta6_flash_fm_hosts, gta6_run_away_with_me]
+- text: "For a night drive by the beach, I still want Out of Touch."
+  kind: opinion
+- text: "Old Flash FM or new? Pick one in the comments, and follow."
+  kind: cta
+description: "Flash FM then and now. In Grand Theft Auto: Vice City (2002) it was an '80s pop station hosted by the fictional DJ Toni, with Michael Jackson's 'Billie Jean' and Hall & Oates' 'Out of Touch'. In GTA VI it's hosted by Robyn and Alex Consani, with 'Show Me Love' and Carly Rae Jepsen's 'Run Away With Me' on the playlist."
+tags: [GTA 6, Flash FM, GTA Vice City, Robyn, Alex Consani, Billie Jean, Hall and Oates, GTA 6 radio, GTA VI]

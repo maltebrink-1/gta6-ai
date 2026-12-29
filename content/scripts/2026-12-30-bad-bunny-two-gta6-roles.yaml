@@ -1,0 +1,36 @@
+id: 2026-12-30-bad-bunny-two-gta6-roles
+status: ready
+created: '2026-12-30'
+author: claude
+format: versus
+title: "Bad Bunny vs Bad Bunny: His Two GTA 6 Roles"
+hook_text: "BAD BUNNY IS IN GTA 6 TWICE"
+theme: wanted_level
+lines:
+- text: "Bad Bunny is in GTA 6 twice. Did you catch both?"
+  kind: hook
+  facts: [bad_bunny_cocoteo_fm, bad_bunny_mitico_mario]
+- text: "Role one: El Martillo. That's Spanish for The Hammer, and he runs the Latin station, Cocoteo FM."
+  kind: claim
+  facts: [bad_bunny_cocoteo_fm]
+  card: {type: text, big: "EL MARTILLO", small: "HOST · COCOTEO FM"}
+- text: "He's not alone in the booth. Singer RaiNao plays his co-host, La Gata. The Cat."
+  kind: claim
+  facts: [bad_bunny_cocoteo_fm]
+  card: {type: text, big: "LA GATA", small: "RAINAO"}
+- text: "And yes, the station plays Bad Bunny. Three tracks, including EoO and Otra Noche en Miami."
+  kind: claim
+  facts: [bad_bunny_cocoteo_fm]
+- text: "Role two is easier to miss. The cast list also credits him as a character called Mitico Mario."
+  kind: claim
+  facts: [bad_bunny_mitico_mario]
+  card: {type: text, big: "MITICO MARIO", small: "ROLE NUMBER TWO"}
+- text: "So he's the DJ, the playlist and a guy in the story world."
+  kind: claim
+  facts: [bad_bunny_cocoteo_fm, bad_bunny_mitico_mario]
+- text: "I'm team El Martillo. That name is unbeatable."
+  kind: opinion
+- text: "Hammer or Mario? Comment and follow."
+  kind: cta
+description: "Bad Bunny has two roles in GTA VI. He hosts the modern Latin station Cocoteo FM as El Martillo, next to RaiNao as La Gata, and he is credited in the cast as Mitico Mario. Three tracks with Bad Bunny are on the station: 'Otra Noche en Miami', 'EoO' and Tainy's 'Mojabi Ghost'."
+tags: [GTA 6, Bad Bunny, El Martillo, Cocoteo FM, RaiNao, Mitico Mario, GTA 6 radio, reggaeton, GTA VI]

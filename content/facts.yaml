@@ -2954,18 +2954,21 @@ facts:
         publisher: LibertyCity
 
   - id: acep_gta6_hospital_letter
-    claim: "In a letter dated December 15, 2026, the American College of Emergency Physicians (ACEP) asked Rockstar's Sam Houser to remove missions and scenarios in GTA VI that encourage violence against healthcare workers or in hospitals, and to make hospitals no-violence zones. As of December 23, 2026, no public response from Rockstar had been reported."
+    claim: "In a letter dated December 15, 2026, the American College of Emergency Physicians (ACEP) asked Rockstar's Sam Houser to remove missions and scenarios in GTA VI that encourage violence against healthcare workers or in hospitals, and to make hospitals no-violence zones. As of December 27, 2026, no public response from Rockstar had been reported."
     say:
       - "America's emergency physicians' group asked Rockstar to make GTA 6's hospitals no-violence zones."
     status: confirmed
     category: culture
-    as_of: 2026-12-24        # checked via web search. The '38,000 doctors' headline figure is not verified — don't use it
+    as_of: 2026-12-30        # checked via web search. The '38,000 doctors' headline figure is not verified — don't use it
     recheck_days: 7
     sources:
       - url: https://www.beckershospitalreview.com/workforce/emergency-physician-group-calls-on-rockstar-to-remove-hospital-violence-in-new-grand-theft-auto-game/
         publisher: Becker's Hospital Review
       - url: https://www.fox32chicago.com/video/fmc-brvm6n2bl09bx8mr
         publisher: FOX 32 Chicago
+      - url: https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/
+        publisher: Forbes
+        date: 2026-12-26
 
   # ── Added 2026-12-25 ───────────────────────────────────────────────────────
   - id: gta6_daft_punk_rumor_denied
@@ -3568,3 +3571,121 @@ facts:
       - url: https://rollingout.com/2026/12/28/michael-jai-white-reason-not-playing-gta/
         publisher: Rolling Out
         date: 2026-12-28
+
+  # ── Added 2026-12-30 ───────────────────────────────────────────────────────
+  - id: bad_bunny_cocoteo_fm
+    claim: "Bad Bunny hosts GTA VI's modern Latin station Cocoteo FM as El Martillo, alongside Puerto Rican singer RaiNao as La Gata. Rockstar revealed the station on October 8, 2026. Three tracks with Bad Bunny are on the station: 'Otra Noche en Miami', 'EoO' and Tainy's 'Mojabi Ghost'."
+    say:
+      - "Bad Bunny hosts Cocoteo FM, GTA 6's modern Latin station, as El Martillo."
+      - "His co-host is RaiNao, as La Gata."
+      - "Three Bad Bunny tracks are on the station, including EoO and Otra Noche en Miami."
+    status: confirmed
+    category: music
+    as_of: 2026-12-30        # checked via web search. Song totals for the whole station differ by outlet, so don't state one
+    recheck_days: 180
+    sources:
+      - url: https://consequence.net/2026/10/gta-6-radio-stations-hosts-details/
+        publisher: Consequence
+      - url: https://www.latintimes.com/bad-bunny-gta-vi-cast-cocoteo-fm-miami-launch-601577
+        publisher: Latin Times
+      - url: https://www.gamespot.com/articles/all-gta-6-radio-stations-and-songs/
+        publisher: GameSpot
+
+  - id: bad_bunny_mitico_mario
+    claim: "Besides hosting Cocoteo FM, Bad Bunny has a second role in GTA VI: he is credited in the game's cast as a character named Mitico Mario."
+    say:
+      - "Bad Bunny is also in GTA 6's cast list as a character named Mitico Mario."
+    status: confirmed
+    category: music
+    as_of: 2026-12-30        # checked via web search. Outlets describe Mario as a nightclub dancer/stripper; keep that out of scripts
+    recheck_days: 365
+    sources:
+      - url: https://www.latintimes.com/bad-bunny-gta-vi-cast-cocoteo-fm-miami-launch-601577
+        publisher: Latin Times
+      - url: https://www.yahoo.com/entertainment/music/articles/bad-bunnys-second-gta-6-170000513.html
+        publisher: Yahoo Entertainment
+      - url: https://parade.com/news/bad-bunny-is-hiding-in-plain-sight-in-gta-6-in-2-very-different-roles-that-fans-may-not-realize
+        publisher: Parade
+
+  - id: flash_fm_vice_city_2002
+    claim: "Flash FM was the '80s pop station in Grand Theft Auto: Vice City (2002), hosted by the fictional DJ Toni, voiced by Maria Chambers. Its playlist included Michael Jackson's 'Billie Jean' and Hall & Oates' 'Out of Touch'."
+    say:
+      - "In 2002's Vice City, Flash FM was the '80s pop station, hosted by a DJ named Toni."
+      - "It played Michael Jackson's Billie Jean and Hall & Oates' Out of Touch."
+    status: confirmed
+    category: history
+    as_of: 2026-12-30        # checked via web search. 'Billie Jean' is missing from some later re-releases of the game
+    recheck_days: 365
+    sources:
+      - url: https://www.allmusic.com/album/grand-theft-auto-vice-city-vol-4-flash-fm-mw0000232736
+        publisher: AllMusic (official soundtrack CD tracklist)
+      - url: https://gta.wiki/w/Flash_FM_(3D_Universe)
+        publisher: GTA Wiki
+      - url: https://www.grandtheftwiki.com/Toni_(DJ)
+        publisher: Grand Theft Wiki
+
+  - id: delevingne_non_stop_pop
+    claim: "Model and actress Cara Delevingne hosts the pop station Non-Stop-Pop FM in Grand Theft Auto V (2013)."
+    say:
+      - "In GTA 5, Cara Delevingne hosts the pop station Non-Stop-Pop FM."
+    status: confirmed
+    category: history
+    as_of: 2026-12-30        # checked via web search. Some fan sites claim she returns in GTA VI; not verified, don't use
+    recheck_days: 365
+    sources:
+      - url: https://www.videogamer.com/news/cara-delevingne-is-a-gta-5-radio-dj
+        publisher: VideoGamer
+      - url: https://www.sportskeeda.com/gta/non-stop-pop-fm-in-gta-5
+        publisher: Sportskeeda
+
+  - id: delevingne_gta6_55_hours
+    claim: "On November 7, 2026, Cara Delevingne told Pop Crave she had booked two weeks off after GTA VI's release to play it. In a Rolling Stone video posted December 22, 2026, she said she was about 55 hours in and still on Chapter 3, that she had been working pretty much every day since the game came out, and that she takes her PS5 along when she travels for work, naming São Paulo and New York."
+    say:
+      - "Cara Delevingne told Pop Crave she'd booked two weeks off to play GTA 6."
+      - "She told Rolling Stone she's about 55 hours in and still on Chapter 3."
+      - "She says she takes her PS5 on work trips."
+    status: confirmed
+    attribution: "Delevingne"
+    category: music
+    as_of: 2026-12-30        # checked via web search (secondary coverage of both interviews)
+    recheck_days: 365
+    sources:
+      - url: https://www.fashiontimes.co.uk/cara-delevingne-gta-6-playing-hours-1770326
+        publisher: Fashion Times (quoting Rolling Stone)
+      - url: https://www.gtaboom.com/cara-delevingne-is-55-hours-into-gta-6-and-still-on-chapter-3-02c7
+        publisher: GTA BOOM (quoting Rolling Stone)
+      - url: https://mb.com.ph/2026/11/20/doja-cat-cara-delevingne-other-celebrities-join-gta-vi-frenzy
+        publisher: Manila Bulletin (the two weeks off)
+
+  - id: moynihan_mocap_selfie
+    claim: "Bobby Moynihan, who plays Cal Hampton in GTA VI, said on The Joint Venture Show (December 2026) that he took one picture in his six years on the project, a selfie in his motion capture suit. He posted it the night the game launched, and says Rockstar told him to take it down about five minutes later. He apologised and removed it."
+    say:
+      - "Bobby Moynihan, who plays Cal, says he took one picture in six years on GTA 6."
+      - "Moynihan says Rockstar told him to take it down about five minutes after he posted it."
+    status: confirmed
+    attribution: "Moynihan"
+    category: characters
+    as_of: 2026-12-30        # checked via web search. His own account; Rockstar has not commented
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949
+        publisher: Kotaku
+      - url: https://tech.yahoo.com/gaming/articles/bobby-moynihan-got-trouble-rockstar-194819506.html
+        publisher: Yahoo Tech
+
+  - id: mallory_wu_photo_posters
+    claim: "Mallory Wu, who plays Andy in GTA VI, said on the Crit-Rate podcast (December 2026) that posters in Rockstar's studio told the cast not to take pictures in the building, and that the cast later got an email reminding them of their NDAs because someone had broken one. She said she doesn't know who it was."
+    say:
+      - "Mallory Wu, who plays Andy, says posters in the studio told the cast not to take pictures."
+      - "Wu says the cast got an email reminder because someone had broken their NDA."
+    status: reported
+    attribution: "Wu"
+    category: characters
+    as_of: 2026-12-30        # checked via web search. Her own account. Never speculate about who broke the NDA
+    recheck_days: 365
+    sources:
+      - url: https://enmnews.com/2026/12/29/rockstars-gta-6-lockdown-was-so-tight-cast-got-warning-emails
+        publisher: ENM News
+        date: 2026-12-29
+      - url: https://gta6.house/news/gta-6-andy-actress-mallory-wu-nda-posters
+        publisher: GTA6.house
