@@ -1,31 +1,16 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "published_videos": 154,
  "enough_data": true,
- "channel_median_views_per_day": 2.9,
+ "channel_median_views_per_day": 2.8,
  "top_videos": [
-  {
-   "id": "2026-12-25-gta6-features-rockstar-cut",
-   "title": "5 Things Rockstar Left Out of GTA 6",
-   "views": 229,
-   "likes": 1,
-   "comments": 0,
-   "views_per_day": 91.6,
-   "engagement": 0.0044,
-   "format": "list",
-   "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
-   ]
-  },
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 582,
+   "views": 584,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 77.6,
+   "views_per_day": 68.7,
    "engagement": 0.0086,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -35,12 +20,27 @@
    ]
   },
   {
+   "id": "2026-12-25-gta6-features-rockstar-cut",
+   "title": "5 Things Rockstar Left Out of GTA 6",
+   "views": 229,
+   "likes": 1,
+   "comments": 0,
+   "views_per_day": 65.4,
+   "engagement": 0.0044,
+   "format": "list",
+   "theme": "wanted_level",
+   "length": "short (<35 s)",
+   "topics": [
+    "world"
+   ]
+  },
+  {
    "id": "2026-12-24-why-gta6-has-no-postgame",
    "title": "Why GTA 6 Has No Postgame (No Spoilers)",
    "views": 190,
    "likes": 0,
    "comments": 0,
-   "views_per_day": 54.3,
+   "views_per_day": 42.2,
    "engagement": 0.0,
    "format": "explainer",
    "theme": "sunset_drive",
@@ -55,7 +55,7 @@
    "views": 1055,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 35.8,
+   "views_per_day": 34.6,
    "engagement": 0.0066,
    "format": "list",
    "theme": "wanted_level",
@@ -65,19 +65,19 @@
    ]
   },
   {
-   "id": "2026-11-22-lucia-a-first-for-gta",
-   "title": "Why Lucia Is a First for GTA",
-   "views": 1044,
-   "likes": 19,
-   "comments": 0,
-   "views_per_day": 30.3,
-   "engagement": 0.0182,
+   "id": "2026-11-19-meet-lucia-and-jason",
+   "title": "Meet Lucia & Jason: GTA 6's Criminal Duo",
+   "views": 1131,
+   "likes": 27,
+   "comments": 3,
+   "views_per_day": 29.4,
+   "engagement": 0.0265,
    "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "medium (35-45 s)",
+   "theme": "ocean_breeze",
+   "length": "short (<35 s)",
    "topics": [
     "characters",
-    "history"
+    "world"
    ]
   }
  ],
@@ -134,92 +134,92 @@
   {
    "name": "music",
    "videos": 44,
-   "median_views_per_day": 6.0,
-   "vs_channel": 2.09,
+   "median_views_per_day": 5.3,
+   "vs_channel": 1.89,
    "engagement": 0.0
-  },
-  {
-   "name": "history",
-   "videos": 33,
-   "median_views_per_day": 4.2,
-   "vs_channel": 1.45,
-   "engagement": 0.0109
   },
   {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 3.2,
-   "vs_channel": 1.12,
+   "median_views_per_day": 4.3,
+   "vs_channel": 1.55,
    "engagement": 0.005
+  },
+  {
+   "name": "history",
+   "videos": 33,
+   "median_views_per_day": 4.1,
+   "vs_channel": 1.46,
+   "engagement": 0.0109
   },
   {
    "name": "awards",
    "videos": 31,
-   "median_views_per_day": 3.1,
-   "vs_channel": 1.07,
+   "median_views_per_day": 2.8,
+   "vs_channel": 1.0,
    "engagement": 0.0
   },
   {
    "name": "characters",
    "videos": 29,
-   "median_views_per_day": 2.8,
-   "vs_channel": 0.97,
+   "median_views_per_day": 2.7,
+   "vs_channel": 0.96,
    "engagement": 0.0132
   },
   {
    "name": "reviews",
    "videos": 13,
-   "median_views_per_day": 2.5,
-   "vs_channel": 0.86,
+   "median_views_per_day": 2.2,
+   "vs_channel": 0.79,
    "engagement": 0.0201
   },
   {
    "name": "release",
    "videos": 32,
-   "median_views_per_day": 2.0,
-   "vs_channel": 0.71,
+   "median_views_per_day": 1.9,
+   "vs_channel": 0.68,
    "engagement": 0.0065
   },
   {
    "name": "records",
    "videos": 15,
-   "median_views_per_day": 2.0,
-   "vs_channel": 0.69,
+   "median_views_per_day": 1.9,
+   "vs_channel": 0.68,
    "engagement": 0.0
   },
   {
    "name": "world",
    "videos": 21,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.55,
+   "vs_channel": 0.57,
    "engagement": 0.0
   },
   {
    "name": "updates",
    "videos": 7,
-   "median_views_per_day": 1.6,
-   "vs_channel": 0.55,
+   "median_views_per_day": 1.5,
+   "vs_channel": 0.54,
    "engagement": 0.0
   },
   {
    "name": "tech",
    "videos": 12,
    "median_views_per_day": 1.2,
-   "vs_channel": 0.43,
+   "vs_channel": 0.45,
    "engagement": 0.0
   },
   {
    "name": "culture",
    "videos": 14,
    "median_views_per_day": 0.9,
-   "vs_channel": 0.33,
+   "vs_channel": 0.3,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 13,
    "median_views_per_day": 0.7,
-   "vs_channel": 0.24,
+   "vs_channel": 0.25,
    "engagement": 0.0101
   }
  ],
@@ -227,94 +227,94 @@
   {
    "name": "timeline",
    "videos": 25,
-   "median_views_per_day": 4.5,
-   "vs_channel": 1.55,
+   "median_views_per_day": 5.2,
+   "vs_channel": 1.86,
    "engagement": 0.0
   },
   {
    "name": "versus",
    "videos": 27,
-   "median_views_per_day": 4.2,
-   "vs_channel": 1.45,
+   "median_views_per_day": 4.1,
+   "vs_channel": 1.46,
    "engagement": 0.0
   },
   {
    "name": "spotlight",
    "videos": 33,
    "median_views_per_day": 2.9,
-   "vs_channel": 1.0,
-   "engagement": 0.0
+   "vs_channel": 1.04,
+   "engagement": 0.0022
   },
   {
    "name": "list",
    "videos": 23,
-   "median_views_per_day": 2.4,
-   "vs_channel": 0.83,
+   "median_views_per_day": 2.3,
+   "vs_channel": 0.82,
    "engagement": 0.0066
   },
   {
    "name": "myth",
    "videos": 6,
-   "median_views_per_day": 2.2,
-   "vs_channel": 0.76,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.71,
    "engagement": 0.0
   },
   {
    "name": "explainer",
    "videos": 16,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.55,
+   "vs_channel": 0.57,
    "engagement": 0.0
   },
   {
    "name": "qna",
    "videos": 15,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.55,
+   "vs_channel": 0.57,
    "engagement": 0.0
   },
   {
    "name": "news",
    "videos": 9,
    "median_views_per_day": 1.2,
-   "vs_channel": 0.41,
+   "vs_channel": 0.43,
    "engagement": 0.0
   }
  ],
  "themes": [
   {
-   "name": "wanted_level",
-   "videos": 43,
-   "median_views_per_day": 4.2,
-   "vs_channel": 1.45,
-   "engagement": 0.0
-  },
-  {
    "name": "sunset_drive",
    "videos": 57,
-   "median_views_per_day": 3.5,
-   "vs_channel": 1.21,
+   "median_views_per_day": 5.1,
+   "vs_channel": 1.82,
    "engagement": 0.005
+  },
+  {
+   "name": "wanted_level",
+   "videos": 43,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.43,
+   "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
    "videos": 17,
    "median_views_per_day": 2.2,
-   "vs_channel": 0.76,
+   "vs_channel": 0.79,
    "engagement": 0.0
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 2.0,
-   "vs_channel": 0.69,
+   "vs_channel": 0.7,
    "engagement": 0.0126
   },
   {
    "name": "neon_night",
    "videos": 25,
-   "median_views_per_day": 2.0,
-   "vs_channel": 0.69,
+   "median_views_per_day": 1.9,
+   "vs_channel": 0.68,
    "engagement": 0.0057
   }
  ],
@@ -322,24 +322,24 @@
   {
    "name": "short (<35 s)",
    "videos": 53,
-   "median_views_per_day": 6.8,
-   "vs_channel": 2.34,
+   "median_views_per_day": 5.9,
+   "vs_channel": 2.11,
    "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
    "videos": 95,
    "median_views_per_day": 2.2,
-   "vs_channel": 0.76,
+   "vs_channel": 0.79,
    "engagement": 0.0
   },
   {
    "name": "long (>45 s)",
    "videos": 6,
-   "median_views_per_day": 0.6,
-   "vs_channel": 0.19,
+   "median_views_per_day": 0.5,
+   "vs_channel": 0.18,
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics music, history and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics music, trailers and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
 }
