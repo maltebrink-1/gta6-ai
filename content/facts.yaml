@@ -67,7 +67,7 @@ facts:
       - "And no, Rockstar still hasn't announced a PC release date."
     status: confirmed
     category: release
-    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: still no official PC date (PC Gamer, IBTimes UK). Earlier: re-verified 2026-12-22: still no official PC date (Xboxygen, PC Gamer explainers via web search; CNBC 2026-12-19 on unofficial builds). Earlier 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
+    as_of: 2026-12-31        # re-verified 2026-12-31 via web search: still no official PC date (Digital Boom, portwatchvi PC explainers). Earlier: 2026-12-28 (PC Gamer, IBTimes UK). Earlier: re-verified 2026-12-22: still no official PC date (Xboxygen, PC Gamer explainers via web search; CNBC 2026-12-19 on unofficial builds). Earlier 2026-12-17: still no official PC date (VICE, PC Gamer PC explainers; Take-Two takedown notices are not an announcement). Earlier 2026-12-12: (VICE, ComicBook.com PC explainers); a single GamesBeat report of a Q1 2027 target is unconfirmed by Rockstar — not a fact
     recheck_days: 7          # changes fast — must be re-verified weekly
     sources:
       - url: https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html
@@ -2790,7 +2790,7 @@ facts:
       - "The snow clips going around were made by modders."
     status: confirmed
     category: world
-    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: no announcement found; newest dedicated coverage is from December 22 and the last patch is still December 8. Earlier: checked via web search; could change any day over the holidays
+    as_of: 2026-12-31        # re-verified 2026-12-31 via web search: still no snow or event announced for GTA VI (SixShore, Endgame Tools, GTABuddy); the holiday snow is in GTA Online. Earlier 2026-12-28: no announcement found; newest dedicated coverage is from December 22 and the last patch is still December 8. Earlier: checked via web search; could change any day over the holidays
     recheck_days: 3
     sources:
       - url: https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/
@@ -3689,3 +3689,160 @@ facts:
         date: 2026-12-29
       - url: https://gta6.house/news/gta-6-andy-actress-mallory-wu-nda-posters
         publisher: GTA6.house
+
+  # ── Added 2026-12-31 ───────────────────────────────────────────────────────
+  - id: cars_drive_1984
+    claim: "'Drive' is a 1984 single by The Cars from the album Heartbeat City. Ric Ocasek wrote it and bassist Benjamin Orr sang it. It peaked at No. 3 on the US Billboard Hot 100, the band's highest-charting single."
+    say:
+      - "Drive by The Cars came out in 1984 and reached No. 3 on the Hot 100."
+      - "It's The Cars' biggest hit on that chart."
+    status: confirmed
+    category: music
+    as_of: 2026-12-31        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://en.wikipedia.org/wiki/Drive_(The_Cars_song)
+        publisher: Wikipedia
+      - url: https://americansongwriter.com/what-are-the-cars-biggest-u-s-hits
+        publisher: American Songwriter
+
+  - id: cars_drive_rockstar_2002
+    claim: "Billboard reported in its GTA VI cover story (November 2026) that Rockstar tried to clear The Cars' 'Drive' for Grand Theft Auto: Vice City in 2002 but couldn't get it. The song finally landed in GTA VI in 2026, 24 years later."
+    say:
+      - "Billboard says Rockstar tried to get Drive for Vice City in 2002, and couldn't."
+      - "It took 24 years, according to Billboard."
+    status: confirmed
+    attribution: Billboard
+    category: music
+    as_of: 2026-12-31        # checked via web search (Billboard page itself not opened). Why the 2002 clearance failed is not established; don't guess
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/
+        publisher: Billboard
+      - url: https://www.songfacts.com/facts/the-cars/drive
+        publisher: Songfacts
+
+  - id: cars_drive_gta6_first_song
+    claim: "The Cars' 'Drive' is in GTA VI on the station Emotion 98.3. According to Billboard, it is the first song players hear when they turn on the in-game radio."
+    say:
+      - "In GTA 6, Drive is on Emotion 98.3."
+      - "Billboard says it's the first song you hear when you turn on the radio."
+    status: confirmed
+    attribution: Billboard
+    category: music
+    as_of: 2026-12-31        # checked via web search. Guides differ on the exact story moment; don't describe the scene
+    recheck_days: 365
+    sources:
+      - url: https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/
+        publisher: Billboard
+      - url: https://loudwire.com/rock-metal-soundtrack-songs-grand-theft-auto-6/
+        publisher: Loudwire (station)
+      - url: https://www.songfacts.com/facts/the-cars/drive
+        publisher: Songfacts
+
+  - id: captain_tennille_extended_look
+    claim: "Rockstar's 'Grand Theft Auto VI: An Extended Look', released August 27, 2026 on Netflix and then YouTube, used Captain & Tennille's 'But I Think It's a Dream', a song from their 1980 album Keeping Our Love Warm."
+    say:
+      - "GTA 6's Extended Look dropped on August 27th, 2026."
+      - "It used But I Think It's a Dream, a 1980 song by Captain and Tennille."
+    status: confirmed
+    category: trailers
+    as_of: 2026-12-31        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.nme.com/features/gaming-features/gta6-netflix-jason-lucia-plot-reveals-soundtrack-3965148
+        publisher: NME
+      - url: https://parade.com/news/captain-tennilles-forgotten-1980-song-is-back-thanks-to-gta-vi
+        publisher: Parade
+      - url: https://musically.com/2026/09/03/captain-tennille-saw-biggest-spotify-spike-from-gta-vi-trailer/
+        publisher: Music Ally
+
+  - id: captain_tennille_spotify_surge
+    claim: "Spotify said global streams of Captain & Tennille's 'But I Think It's a Dream' rose 130,730% (about 130,000%) after GTA VI's Extended Look in August 2026, the biggest streaming jump of any song in the video."
+    say:
+      - "Spotify said streams of But I Think It's a Dream rose more than 130,000 percent."
+      - "Spotify's data had it as the biggest jump of any song in the video."
+    status: confirmed
+    attribution: Spotify
+    category: trailers
+    as_of: 2026-12-31        # checked via web search. Tiny base, and coverage gives no consistent time window; don't state one
+    recheck_days: 365
+    sources:
+      - url: https://musically.com/2026/09/03/captain-tennille-saw-biggest-spotify-spike-from-gta-vi-trailer/
+        publisher: Music Ally
+      - url: https://thesource.com/2026/09/08/gta-vi-trailer-spotify-streaming-surges/
+        publisher: The Source
+      - url: https://edmsource.net/news/bob-moses-and-elderbrook-track-sees-1070-streaming-spike-after-gta-vi-trailer
+        publisher: EDM Source
+
+  - id: kodak_black_secret_station
+    claim: "GTA VI has a hidden radio station, The Sniper of La Perle, hosted by Florida rapper Kodak Black. Players unlock it by scanning four posters with their in-game phone, and can't do so until they reach Chapter 3. Three posters are in La Perle, and the fourth is inside the Jack of Hearts club. Once unlocked, the station is in the On Demand section of the car radio. Its 22 tracks include Kodak Black's own music and Wyclef Jean."
+    say:
+      - "GTA 6 has a hidden radio station hosted by Kodak Black."
+      - "It's called The Sniper of La Perle."
+      - "You unlock it by scanning four posters with your in-game phone, from Chapter 3."
+      - "Three posters are in La Perle. The fourth is inside the Jack of Hearts club."
+      - "It shows up in the On Demand section of your car radio."
+    status: confirmed
+    category: music
+    as_of: 2026-12-31        # checked via web search
+    recheck_days: 90
+    sources:
+      - url: https://www.billboard.com/music/rb-hip-hop/kodak-black-secret-radio-station-grand-theft-auto-vi-1236389147/
+        publisher: Billboard
+      - url: https://www.vice.com/en/article/gta-6-kodak-black-radio-station/
+        publisher: VICE
+      - url: https://routenote.com/radar/gta-6-how-to-unlock-kodak-blacks-secret-radio-station-and-all-22-songs/
+        publisher: RouteNote
+
+  - id: gta6_the_vault_station
+    claim: "GTA VI has a second hidden radio station, The Vault, hosted by the fictional DJ Pretzel. Players unlock it with one poster inside The Vault nightclub, also from Chapter 3."
+    say:
+      - "There's a second hidden station called The Vault, with a DJ named DJ Pretzel."
+      - "That one only takes one poster, inside The Vault nightclub."
+    status: confirmed
+    category: music
+    as_of: 2026-12-31        # checked via web search
+    recheck_days: 90
+    sources:
+      - url: https://www.billboard.com/music/rb-hip-hop/kodak-black-secret-radio-station-grand-theft-auto-vi-1236389147/
+        publisher: Billboard
+      - url: https://mod-hub.net/game/gta6/secrets/secret-radio-stations/?lang=en
+        publisher: Mod Hub
+
+  - id: rusty_anchor_caribbean_club
+    claim: "The Rusty Anchor, the bar in GTA VI's Key Lento, is modelled on the Caribbean Club, a real waterfront bar in Key Largo, Florida. Local paper Keys News reports it has been drawing GTA fans, and the real bar now has Rusty Anchor banners and neon signs."
+    say:
+      - "GTA 6's Rusty Anchor is modelled on the Caribbean Club, a real bar in Key Largo, Florida."
+      - "The real bar now has Rusty Anchor banners and neon signs."
+      - "Keys News says it's been drawing GTA fans."
+    status: confirmed
+    category: culture
+    as_of: 2026-12-31        # checked via web search. Rockstar has not announced any role in the signs; don't say it was behind them
+    recheck_days: 60
+    sources:
+      - url: https://www.keysnews.com/news/local/key-largo-s-caribbean-club-draws-gta-6-fans/article_fdebf1a8-c562-430d-b7bd-81425bd752b1.html
+        publisher: Keys News
+      - url: https://gamerant.com/gta-6-key-lento-real-life-twin-largo-rusty-anchor/
+        publisher: Game Rant
+      - url: https://techwiser.com/rockstar-turns-florida-bar-into-gta-6s-rusty-anchor-with-new-screenshots-from-in-game/
+        publisher: TechWiser
+
+  - id: scenic_gamer_key_largo_tour
+    claim: "YouTuber The Scenic Gamer toured Key Largo, Florida, the real-life model for GTA VI's Key Lento (covered December 2026). Some patrons at the Caribbean Club told him they appear in the game, and he then found them as GTA VI NPCs. He says a passing police officer called out 'Welcome to Key Lento.' He also found the real shop behind Key Lento Candy, Key Largo Chocolates."
+    say:
+      - "The Scenic Gamer met people at the bar who said they're in the game, then found them as NPCs."
+      - "The Scenic Gamer says a police officer called out, 'Welcome to Key Lento.'"
+    status: confirmed
+    attribution: "The Scenic Gamer"
+    category: culture
+    as_of: 2026-12-31        # checked via web search. The YouTuber's own account. Never name the patrons; they are private people
+    recheck_days: 365
+    sources:
+      - url: https://gamerant.com/gta-6-key-lento-real-life-twin-largo-rusty-anchor/
+        publisher: Game Rant
+      - url: https://vgtimes.com/gaming-news/179121-gta-6s-rusty-anchor-is-a-real-bar-with-a-real-life-regular-in-the-game.html
+        publisher: VGTimes
+      - url: https://enmnews.com/2026/12/30/gta-6-fans-spot-real-life-key-lento
+        publisher: ENM News
+        date: 2026-12-30

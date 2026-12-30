@@ -1,0 +1,35 @@
+id: 2026-12-31-real-rusty-anchor-key-largo
+status: ready
+created: '2026-12-31'
+author: claude
+format: explainer
+title: "GTA 6's Rusty Anchor Is a Real Bar in Florida"
+hook_text: "THIS GTA 6 BAR IS REAL"
+theme: ocean_breeze
+lines:
+- text: "GTA 6's Rusty Anchor is a real bar, and you can visit."
+  kind: hook
+  facts: [rusty_anchor_caribbean_club]
+- text: "In the game, it's the Rusty Anchor, in Key Lento. In real life, it's the Caribbean Club, in Key Largo, Florida."
+  kind: claim
+  facts: [rusty_anchor_caribbean_club]
+  card: {type: text, big: "CARIBBEAN CLUB", small: "KEY LARGO, FLORIDA"}
+- text: "The Scenic Gamer is a YouTuber who went there. Some of the regulars told him they're in GTA 6."
+  kind: claim
+  facts: [scenic_gamer_key_largo_tour]
+- text: "So The Scenic Gamer checked. And he found them, as NPCs."
+  kind: claim
+  facts: [scenic_gamer_key_largo_tour]
+  card: {type: text, big: "REAL REGULARS", small: "FOUND BY THE SCENIC GAMER"}
+- text: "The Scenic Gamer says a passing police officer even called out: Welcome to Key Lento."
+  kind: claim
+  facts: [scenic_gamer_key_largo_tour]
+- text: "The bar's playing along too. It now has Rusty Anchor banners and neon signs, and Keys News says GTA fans keep coming."
+  kind: claim
+  facts: [rusty_anchor_caribbean_club]
+- text: "Best vacation idea of the year."
+  kind: opinion
+- text: "Which GTA 6 spot would you visit? Comment and follow."
+  kind: cta
+description: "GTA VI's Rusty Anchor is modelled on the Caribbean Club in Key Largo, Florida. YouTuber The Scenic Gamer visited, met patrons who said they're in the game, and then found them as NPCs. The police officer's greeting is his own account. Rockstar hasn't commented on the bar's Rusty Anchor signs."
+tags: [GTA 6, Rusty Anchor, Caribbean Club, Key Largo, Key Lento, GTA 6 real life locations, GTA 6 NPCs, Florida Keys, GTA VI]

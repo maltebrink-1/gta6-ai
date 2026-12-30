@@ -1,0 +1,36 @@
+id: 2026-12-31-captain-tennille-vs-pointer-sisters
+status: ready
+created: '2026-12-31'
+author: claude
+format: versus
+title: "Captain & Tennille vs Pointer Sisters: GTA 6's Trailer Boost"
+hook_text: "130,000% VS 182,000%"
+theme: wanted_level
+lines:
+- text: "Up 130,000 percent on Spotify. And that's the GTA 6 runner-up."
+  kind: hook
+  facts: [captain_tennille_spotify_surge]
+- text: "In one corner, Captain and Tennille, with a 1980 album track called But I Think It's a Dream."
+  kind: claim
+  facts: [captain_tennille_extended_look]
+  card: {type: date, big: "1980", small: "CAPTAIN & TENNILLE"}
+- text: "In the other, the Pointer Sisters, with Hot Together, from 1986."
+  kind: claim
+  facts: [gta6_trailer_songs]
+  card: {type: date, big: "1986", small: "POINTER SISTERS"}
+- text: "Rockstar used the first one in its Extended Look this August. Spotify said no other song in that video jumped harder."
+  kind: claim
+  facts: [captain_tennille_extended_look, captain_tennille_spotify_surge]
+  card: {type: stat, big: "+130,730%", small: "SPOTIFY · EXTENDED LOOK"}
+- text: "But Hot Together scored Trailer 2. Spotify had that up 182,000 percent, within two hours."
+  kind: claim
+  facts: [gta6_trailer_songs, pointer_sisters_spotify_surge]
+  card: {type: stat, big: "+182,000%", small: "SPOTIFY · TRAILER 2"}
+- text: "Percentages explode when hardly anyone was listening before, so don't read this as a chart battle."
+  kind: opinion
+- text: "On pure vibes, though, I'm taking the Dream."
+  kind: opinion
+- text: "Which one's yours? Comment and follow."
+  kind: cta
+description: "Two forgotten songs, two GTA VI videos. Spotify said Captain & Tennille's 'But I Think It's a Dream' (1980) rose 130,730% in global streams after the Extended Look in August 2026. It said the Pointer Sisters' 'Hot Together' (1986) rose 182,000% within two hours of Trailer 2 in May 2025. The time windows differ and both songs started from small numbers, so the percentages aren't a like-for-like ranking."
+tags: [GTA 6, GTA 6 trailer, Captain and Tennille, Pointer Sisters, Hot Together, GTA 6 Extended Look, Spotify, GTA 6 music, GTA VI]

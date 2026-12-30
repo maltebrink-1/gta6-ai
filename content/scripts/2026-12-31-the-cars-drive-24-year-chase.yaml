@@ -1,0 +1,37 @@
+id: 2026-12-31-the-cars-drive-24-year-chase
+status: ready
+created: '2026-12-31'
+author: claude
+format: timeline
+title: "Rockstar Waited 24 Years to Get This GTA 6 Song"
+hook_text: "24 YEARS FOR ONE SONG"
+theme: sunset_drive
+lines:
+- text: "Billboard says Rockstar waited 24 years for this GTA 6 song."
+  kind: hook
+  facts: [cars_drive_rockstar_2002]
+- text: "1984. The Cars release Drive, a slow ballad written by Ric Ocasek and sung by Benjamin Orr."
+  kind: claim
+  facts: [cars_drive_1984]
+  card: {type: date, big: "1984", small: "THE CARS · DRIVE"}
+- text: "It climbs to number 3 on the Hot 100. The band never gets higher."
+  kind: claim
+  facts: [cars_drive_1984]
+  card: {type: stat, big: "No. 3", small: "BILLBOARD HOT 100"}
+- text: "2002. Rockstar is building Vice City's radio, and Billboard reports it tried to clear Drive. No luck."
+  kind: claim
+  facts: [cars_drive_rockstar_2002]
+  card: {type: date, big: "2002", small: "VICE CITY · NOT CLEARED"}
+- text: "2026. GTA 6 heads back to Vice City, and Billboard says this time the song made it."
+  kind: claim
+  facts: [gta6_release_date, gta6_setting, cars_drive_rockstar_2002]
+  card: {type: date, big: "2026", small: "GTA 6 · IT'S IN"}
+- text: "And it isn't buried. Billboard says Drive is the first song you hear when you turn on the radio."
+  kind: claim
+  facts: [cars_drive_gta6_first_song]
+- text: "Now that's patience."
+  kind: opinion
+- text: "What song should GTA chase next? Comment and follow."
+  kind: cta
+description: "The Cars' 'Drive' (1984) reached No. 3 on the Billboard Hot 100. Billboard reports that Rockstar tried to clear it for Grand Theft Auto: Vice City in 2002 and couldn't. In 2026 it finally arrived in GTA VI, on Emotion 98.3, and Billboard says it's the first song players hear when they turn on the in-game radio."
+tags: [GTA 6, The Cars, Drive, Emotion 98.3, GTA Vice City, GTA 6 radio, GTA 6 soundtrack, 80s music, GTA VI]
