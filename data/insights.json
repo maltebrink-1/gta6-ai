@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-30",
- "published_videos": 154,
+ "published_videos": 158,
  "enough_data": true,
  "channel_median_views_per_day": 2.8,
  "top_videos": [
@@ -132,29 +132,29 @@
  ],
  "topics": [
   {
-   "name": "music",
-   "videos": 44,
-   "median_views_per_day": 6.5,
-   "vs_channel": 2.3,
-   "engagement": 0.0
-  },
-  {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 6.4,
-   "vs_channel": 2.27,
+   "median_views_per_day": 7.2,
+   "vs_channel": 2.55,
    "engagement": 0.005
   },
   {
+   "name": "music",
+   "videos": 47,
+   "median_views_per_day": 5.8,
+   "vs_channel": 2.07,
+   "engagement": 0.0
+  },
+  {
    "name": "history",
-   "videos": 33,
-   "median_views_per_day": 5.2,
-   "vs_channel": 1.86,
-   "engagement": 0.0109
+   "videos": 35,
+   "median_views_per_day": 5.0,
+   "vs_channel": 1.79,
+   "engagement": 0.0101
   },
   {
    "name": "awards",
-   "videos": 31,
+   "videos": 32,
    "median_views_per_day": 2.8,
    "vs_channel": 1.0,
    "engagement": 0.0
@@ -189,10 +189,10 @@
   },
   {
    "name": "world",
-   "videos": 21,
+   "videos": 22,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.57,
-   "engagement": 0.0
+   "vs_channel": 0.59,
+   "engagement": 0.0022
   },
   {
    "name": "updates",
@@ -226,24 +226,24 @@
  "formats": [
   {
    "name": "timeline",
-   "videos": 25,
+   "videos": 26,
    "median_views_per_day": 5.2,
    "vs_channel": 1.86,
    "engagement": 0.0
   },
   {
    "name": "versus",
-   "videos": 27,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.75,
+   "videos": 28,
+   "median_views_per_day": 4.6,
+   "vs_channel": 1.64,
    "engagement": 0.0
   },
   {
    "name": "spotlight",
-   "videos": 33,
-   "median_views_per_day": 2.9,
-   "vs_channel": 1.04,
-   "engagement": 0.0022
+   "videos": 34,
+   "median_views_per_day": 2.8,
+   "vs_channel": 1.0,
+   "engagement": 0.0011
   },
   {
    "name": "list",
@@ -261,9 +261,9 @@
   },
   {
    "name": "explainer",
-   "videos": 16,
-   "median_views_per_day": 1.6,
-   "vs_channel": 0.57,
+   "videos": 17,
+   "median_views_per_day": 1.7,
+   "vs_channel": 0.61,
    "engagement": 0.0
   },
   {
@@ -284,14 +284,14 @@
  "themes": [
   {
    "name": "sunset_drive",
-   "videos": 57,
+   "videos": 59,
    "median_views_per_day": 5.2,
    "vs_channel": 1.86,
    "engagement": 0.005
   },
   {
    "name": "wanted_level",
-   "videos": 43,
+   "videos": 45,
    "median_views_per_day": 4.1,
    "vs_channel": 1.46,
    "engagement": 0.0
@@ -321,14 +321,14 @@
  "lengths": [
   {
    "name": "short (<35 s)",
-   "videos": 53,
-   "median_views_per_day": 6.8,
-   "vs_channel": 2.43,
+   "videos": 55,
+   "median_views_per_day": 7.0,
+   "vs_channel": 2.5,
    "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
-   "videos": 95,
+   "videos": 97,
    "median_views_per_day": 2.2,
    "vs_channel": 0.79,
    "engagement": 0.0
@@ -341,5 +341,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics music, trailers and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics trailers, music and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
 }

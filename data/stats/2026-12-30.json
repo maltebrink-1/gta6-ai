@@ -1,13 +1,13 @@
 {
  "date": "2026-12-30",
- "collected_at": "2026-12-30T15:58:45+00:00",
+ "collected_at": "2026-12-30T21:59:07+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
    "views": 21769,
-   "videos": 154
+   "videos": 158
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -845,13 +845,13 @@
     "title": "GTA 6's Album vs Olivia Rodrigo: Unlucky by One Week"
    },
    "fmJKOaJHZKQ": {
-    "views": 86,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "title": "This Band Can't Explain Its Own GTA 6 Hit"
    },
    "2Wu8i5w9bBg": {
-    "views": 90,
+    "views": 89,
     "likes": 1,
     "comments": 0,
     "title": "Travis Scott Put Lucia's Actor in a GTA 6 Music Video"
@@ -881,7 +881,7 @@
     "title": "Justice Scored GTA 6 Without Playing It"
    },
    "qh5esx28tkY": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "title": "Robyn vs Slayer: GTA 6's Wildest Radio Matchup"
@@ -905,7 +905,7 @@
     "title": "GTA 6 Has a Fish That Only Bites on a Candy Cane"
    },
    "tZCaIpZjNsk": {
-    "views": 14,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "title": "Keith Richards' GTA 6 Song Goes Back to 1961"
@@ -917,22 +917,46 @@
     "title": "GTA 6's Launch Was as Big as 400 Million Movies"
    },
    "IhzKQA0MaIU": {
-    "views": 14,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "title": "What GTA 6's Trailers Did to Two Old Songs"
    },
    "V-CfR6opojc": {
-    "views": 23,
+    "views": 27,
     "likes": 1,
     "comments": 0,
     "title": "Rockstar's One Strange Rule for GTA 6's Music"
    },
    "MOZz6v_FB4o": {
-    "views": 9,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "title": "V-Rock in 2002 vs GTA 6: Where Did the Metal Go?"
+   },
+   "qVdZ3c8JsC4": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "title": "Axl Rose to Keith Richards: GTA's Star DJs, Date by Date"
+   },
+   "djlcUT0IJSA": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "title": "GTA 5's Score vs GTA 6's: A Supergroup or a Duo?"
+   },
+   "N08Jqb6vehk": {
+    "views": 8,
+    "likes": 3,
+    "comments": 0,
+    "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained"
+   },
+   "uS6nPXKBf14": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "title": "Slayer's Kerry King Kept a Band He Hates Out of GTA 6"
    }
   },
   "daily": [
@@ -962,7 +986,7 @@
    },
    {
     "day": "2026-12-26",
-    "views": 255,
+    "views": 248,
     "likes": 0,
     "comments": 0,
     "subscribersGained": 0,
@@ -972,6 +996,14 @@
     "day": "2026-12-27",
     "views": 511,
     "likes": 3,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-28",
+    "views": 137,
+    "likes": 1,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
