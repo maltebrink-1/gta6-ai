@@ -6422,6 +6422,169 @@
       "theme": "wanted_level",
       "title": "V-Rock in 2002 vs GTA 6: Where Did the Metal Go?",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-28-gta-star-djs-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-30T17:36:24+00:00",
+      "duration": 39.84,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta_san_andreas_star_djs",
+        "gta6_gloriana_blues_hosts",
+        "gta4_star_djs",
+        "gta5_loggins_rock_radio",
+        "gta6_flash_fm_hosts"
+      ],
+      "format": "timeline",
+      "id": "2026-12-28-gta-star-djs-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "qVdZ3c8JsC4",
+          "privacy": "public",
+          "published_at": "2026-12-30T17:41:24+00:00",
+          "url": "https://youtube.com/shorts/qVdZ3c8JsC4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 81.1,
+      "rendered_at": "2026-12-30T17:36:24+00:00",
+      "review": {
+        "decision": null,
+        "issue": 155,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta-star-djs-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta-star-djs-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-28-gta-star-djs-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Axl Rose to Keith Richards: GTA's Star DJs, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-28-gta5-score-vs-gta6-score": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-30T17:38:23+00:00",
+      "duration": 37.12,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta5_first_original_score",
+        "gta6_justice_score",
+        "justice_more_music_than_career",
+        "tga_2026_gta6_wins"
+      ],
+      "format": "versus",
+      "id": "2026-12-28-gta5-score-vs-gta6-score",
+      "platforms": {
+        "youtube": {
+          "id": "djlcUT0IJSA",
+          "privacy": "scheduled",
+          "published_at": "2026-12-30T17:41:27+00:00",
+          "scheduled_for": "2026-12-30T18:11:24Z",
+          "url": "https://youtube.com/shorts/djlcUT0IJSA"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 98.1,
+      "rendered_at": "2026-12-30T17:38:23+00:00",
+      "review": {
+        "decision": null,
+        "issue": 156,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta5-score-vs-gta6-score-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta5-score-vs-gta6-score.mp4"
+      },
+      "script": "content/scripts/2026-12-28-gta5-score-vs-gta6-score.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 5's Score vs GTA 6's: A Supergroup or a Duo?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-28-gta6-manure-spreader-store-trick": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-30T17:39:56+00:00",
+      "duration": 28.72,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_manure_store_trick"
+      ],
+      "format": "explainer",
+      "id": "2026-12-28-gta6-manure-spreader-store-trick",
+      "platforms": {
+        "youtube": {
+          "id": "N08Jqb6vehk",
+          "privacy": "scheduled",
+          "published_at": "2026-12-30T17:41:30+00:00",
+          "scheduled_for": "2026-12-30T18:41:24Z",
+          "url": "https://youtube.com/shorts/N08Jqb6vehk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 71.6,
+      "rendered_at": "2026-12-30T17:39:56+00:00",
+      "review": {
+        "decision": null,
+        "issue": 157,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta6-manure-spreader-store-trick-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-gta6-manure-spreader-store-trick.mp4"
+      },
+      "script": "content/scripts/2026-12-28-gta6-manure-spreader-store-trick.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-28-kerry-king-vetoed-band-gta6-radio": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-30T17:41:17+00:00",
+      "duration": 31.27,
+      "engine": "kokoro",
+      "fact_ids": [
+        "kerry_king_chamber_vetoes",
+        "gta6_the_chamber_hosts"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-28-kerry-king-vetoed-band-gta6-radio",
+      "platforms": {
+        "youtube": {
+          "id": "uS6nPXKBf14",
+          "privacy": "scheduled",
+          "published_at": "2026-12-30T17:41:32+00:00",
+          "scheduled_for": "2026-12-30T19:11:24Z",
+          "url": "https://youtube.com/shorts/uS6nPXKBf14"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 63.9,
+      "rendered_at": "2026-12-30T17:41:17+00:00",
+      "review": {
+        "decision": null,
+        "issue": 158,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-kerry-king-vetoed-band-gta6-radio-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-28-kerry-king-vetoed-band-gta6-radio.mp4"
+      },
+      "script": "content/scripts/2026-12-28-kerry-king-vetoed-band-gta6-radio.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Slayer's Kerry King Kept a Band He Hates Out of GTA 6",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
