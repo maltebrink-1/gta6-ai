@@ -134,22 +134,22 @@
   {
    "name": "music",
    "videos": 44,
-   "median_views_per_day": 5.3,
-   "vs_channel": 1.89,
+   "median_views_per_day": 6.3,
+   "vs_channel": 2.27,
    "engagement": 0.0
   },
   {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 4.3,
-   "vs_channel": 1.55,
+   "median_views_per_day": 5.7,
+   "vs_channel": 2.04,
    "engagement": 0.005
   },
   {
    "name": "history",
    "videos": 33,
-   "median_views_per_day": 4.1,
-   "vs_channel": 1.46,
+   "median_views_per_day": 4.7,
+   "vs_channel": 1.68,
    "engagement": 0.0109
   },
   {
@@ -234,8 +234,8 @@
   {
    "name": "versus",
    "videos": 27,
-   "median_views_per_day": 4.1,
-   "vs_channel": 1.46,
+   "median_views_per_day": 4.7,
+   "vs_channel": 1.68,
    "engagement": 0.0
   },
   {
@@ -285,15 +285,15 @@
   {
    "name": "sunset_drive",
    "videos": 57,
-   "median_views_per_day": 5.1,
-   "vs_channel": 1.82,
+   "median_views_per_day": 5.2,
+   "vs_channel": 1.86,
    "engagement": 0.005
   },
   {
    "name": "wanted_level",
    "videos": 43,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.43,
+   "median_views_per_day": 4.1,
+   "vs_channel": 1.46,
    "engagement": 0.0
   },
   {
@@ -322,8 +322,8 @@
   {
    "name": "short (<35 s)",
    "videos": 53,
-   "median_views_per_day": 5.9,
-   "vs_channel": 2.11,
+   "median_views_per_day": 6.8,
+   "vs_channel": 2.43,
    "engagement": 0.0
   },
   {
