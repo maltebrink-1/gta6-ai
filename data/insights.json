@@ -5,6 +5,21 @@
  "channel_median_views_per_day": 2.8,
  "top_videos": [
   {
+   "id": "2026-12-28-gta6-manure-spreader-store-trick",
+   "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
+   "views": 105,
+   "likes": 6,
+   "comments": 0,
+   "views_per_day": 70.0,
+   "engagement": 0.0571,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "world"
+   ]
+  },
+  {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
    "views": 584,
@@ -29,21 +44,6 @@
    "engagement": 0.0043,
    "format": "list",
    "theme": "wanted_level",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
-   ]
-  },
-  {
-   "id": "2026-12-28-gta6-manure-spreader-store-trick",
-   "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
-   "views": 53,
-   "likes": 5,
-   "comments": 0,
-   "views_per_day": 35.3,
-   "engagement": 0.0943,
-   "format": "explainer",
-   "theme": "sunset_drive",
    "length": "short (<35 s)",
    "topics": [
     "world"
@@ -140,15 +140,15 @@
   {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 5.0,
-   "vs_channel": 1.84,
+   "median_views_per_day": 5.4,
+   "vs_channel": 1.98,
    "engagement": 0.005
   },
   {
    "name": "history",
    "videos": 35,
-   "median_views_per_day": 4.7,
-   "vs_channel": 1.71,
+   "median_views_per_day": 4.9,
+   "vs_channel": 1.78,
    "engagement": 0.0101
   },
   {
@@ -226,8 +226,8 @@
   {
    "name": "timeline",
    "videos": 26,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.78,
+   "median_views_per_day": 5.1,
+   "vs_channel": 1.85,
    "engagement": 0.0
   },
   {
@@ -242,7 +242,7 @@
    "videos": 34,
    "median_views_per_day": 3.1,
    "vs_channel": 1.13,
-   "engagement": 0.0029
+   "engagement": 0.0011
   },
   {
    "name": "list",
@@ -321,8 +321,8 @@
   {
    "name": "short (<35 s)",
    "videos": 55,
-   "median_views_per_day": 6.4,
-   "vs_channel": 2.33,
+   "median_views_per_day": 6.8,
+   "vs_channel": 2.47,
    "engagement": 0.0
   },
   {
