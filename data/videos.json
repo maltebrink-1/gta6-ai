@@ -6585,6 +6585,164 @@
       "theme": "wanted_level",
       "title": "Slayer's Kerry King Kept a Band He Hates Out of GTA 6",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-29-gta6-album-vs-bing-crosby": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-31T17:49:59+00:00",
+      "duration": 37.14,
+      "engine": "kokoro",
+      "fact_ids": [
+        "gta6_album_billboard_no1",
+        "crosby_billboard_no1_2026",
+        "gta6_album_billboard_week2"
+      ],
+      "format": "versus",
+      "id": "2026-12-29-gta6-album-vs-bing-crosby",
+      "platforms": {
+        "youtube": {
+          "id": "0nFsAR2v7Fo",
+          "privacy": "public",
+          "published_at": "2026-12-31T17:55:32+00:00",
+          "url": "https://youtube.com/shorts/0nFsAR2v7Fo"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 121.9,
+      "rendered_at": "2026-12-31T17:49:59+00:00",
+      "review": {
+        "decision": null,
+        "issue": 159,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-gta6-album-vs-bing-crosby-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-gta6-album-vs-bing-crosby.mp4"
+      },
+      "script": "content/scripts/2026-12-29-gta6-album-vs-bing-crosby.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "GTA 6's Album vs Bing Crosby: Who Made Bigger History?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-29-lana-del-rey-gta6-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-31T17:51:54+00:00",
+      "duration": 38.23,
+      "engine": "kokoro",
+      "fact_ids": [
+        "lana_del_rey_back_country",
+        "lana_del_rey_family_roads",
+        "gta5_pc_gap",
+        "lana_del_rey_crazy_for_you",
+        "gta6_release_date"
+      ],
+      "format": "timeline",
+      "id": "2026-12-29-lana-del-rey-gta6-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "ptLVamD1KxM",
+          "privacy": "scheduled",
+          "published_at": "2026-12-31T17:55:34+00:00",
+          "scheduled_for": "2026-12-31T18:25:32Z",
+          "url": "https://youtube.com/shorts/ptLVamD1KxM"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 104.4,
+      "rendered_at": "2026-12-31T17:51:54+00:00",
+      "review": {
+        "decision": null
+      },
+      "script": "content/scripts/2026-12-29-lana-del-rey-gta6-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Lana Del Rey's Road to GTA 6, Date by Date",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-29-michael-jai-white-gta6-three-years": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-31T17:53:34+00:00",
+      "duration": 33.25,
+      "engine": "kokoro",
+      "fact_ids": [
+        "michael_jai_white_gta6"
+      ],
+      "format": "news",
+      "id": "2026-12-29-michael-jai-white-gta6-three-years",
+      "platforms": {
+        "youtube": {
+          "id": "15R0zoUH34w",
+          "privacy": "scheduled",
+          "published_at": "2026-12-31T17:55:37+00:00",
+          "scheduled_for": "2026-12-31T18:55:32Z",
+          "url": "https://youtube.com/shorts/15R0zoUH34w"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 92.0,
+      "rendered_at": "2026-12-31T17:53:34+00:00",
+      "review": {
+        "decision": null,
+        "issue": 160,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-michael-jai-white-gta6-three-years-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-michael-jai-white-gta6-three-years.mp4"
+      },
+      "script": "content/scripts/2026-12-29-michael-jai-white-gta6-three-years.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "He Spent Three Years on GTA 6 and Hasn't Played It",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-29-weird-al-gta6-radio-host": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2026-12-31T17:55:25+00:00",
+      "duration": 31.52,
+      "engine": "kokoro",
+      "fact_ids": [
+        "weird_al_vice_city_fm"
+      ],
+      "format": "spotlight",
+      "id": "2026-12-29-weird-al-gta6-radio-host",
+      "platforms": {
+        "youtube": {
+          "id": "9gd4VJHwsto",
+          "privacy": "scheduled",
+          "published_at": "2026-12-31T17:55:40+00:00",
+          "scheduled_for": "2026-12-31T19:25:32Z",
+          "url": "https://youtube.com/shorts/9gd4VJHwsto"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 103.5,
+      "rendered_at": "2026-12-31T17:55:25+00:00",
+      "review": {
+        "decision": null,
+        "issue": 161,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-weird-al-gta6-radio-host-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-29-weird-al-gta6-radio-host.mp4"
+      },
+      "script": "content/scripts/2026-12-29-weird-al-gta6-radio-host.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
