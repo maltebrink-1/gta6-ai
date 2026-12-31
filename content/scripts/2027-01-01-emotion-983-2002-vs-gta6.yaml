@@ -1,0 +1,36 @@
+id: 2027-01-01-emotion-983-2002-vs-gta6
+status: ready
+created: '2027-01-01'
+author: claude
+format: versus
+title: "Emotion 98.3 in 2002 vs GTA 6: Who Plays Better Love Songs?"
+hook_text: "EMOTION 98.3: THEN VS NOW"
+theme: wanted_level
+lines:
+- text: "GTA 6 brought back Vice City's love-song station, with a new host."
+  kind: hook
+  facts: [emotion_vice_city_2002, gta6_emotion_host_songs]
+- text: "In 2002, Emotion 98.3 belonged to Fernando Martinez, a smooth-talking DJ Rockstar made up."
+  kind: claim
+  facts: [emotion_vice_city_2002]
+  card: {type: date, big: "2002", small: "HOST · FERNANDO MARTINEZ"}
+- text: "His playlist had Foreigner's Waiting for a Girl Like You, and Cutting Crew's I Just Died in Your Arms."
+  kind: claim
+  facts: [emotion_vice_city_2002]
+  card: {type: text, big: "FOREIGNER", small: "+ CUTTING CREW"}
+- text: "In GTA 6, the mic goes to Doug Van Dyke. That's comedian Doug Stanhope."
+  kind: claim
+  facts: [gta6_emotion_host_songs]
+  card: {type: text, big: "DOUG VAN DYKE", small: "GTA 6 · DOUG STANHOPE"}
+- text: "He's got Phil Collins with In the Air Tonight, George Michael's Father Figure, and Drive by The Cars."
+  kind: claim
+  facts: [gta6_emotion_host_songs]
+  card: {type: text, big: "PHIL COLLINS", small: "+ GEORGE MICHAEL + THE CARS"}
+- text: "For the songs, I'm going with GTA 6. In the Air Tonight, at night, in Vice City? Come on."
+  kind: opinion
+- text: "But for the host, nobody replaces Fernando."
+  kind: opinion
+- text: "Then or now? Comment your pick and follow."
+  kind: cta
+description: "Emotion 98.3 then and now. In Grand Theft Auto: Vice City (2002) the station was hosted by the fictional Fernando Martinez, with songs by Foreigner and Cutting Crew. In GTA VI it's hosted by Doug Van Dyke, voiced by comedian Doug Stanhope, with Phil Collins, George Michael and The Cars on the playlist."
+tags: [GTA 6, Emotion 98.3, GTA Vice City, Fernando Martinez, Doug Stanhope, Phil Collins, GTA 6 radio, GTA 6 soundtrack, GTA VI]

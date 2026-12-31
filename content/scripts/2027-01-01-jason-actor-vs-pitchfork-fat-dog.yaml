@@ -1,0 +1,39 @@
+id: 2027-01-01-jason-actor-vs-pitchfork-fat-dog
+status: ready
+created: '2027-01-01'
+author: claude
+format: versus
+title: "GTA 6's Jason vs Pitchfork: The Album They Can't Agree On"
+hook_text: "JASON VS PITCHFORK"
+theme: sunset_drive
+lines:
+- text: "Jason from GTA 6 loves an album that Pitchfork gave 3.7."
+  kind: hook
+  facts: [rourke_fat_dog_album, fat_dog_album_reviews]
+- text: "The album is Cancel Me, I'm Tired, by the London band Fat Dog."
+  kind: claim
+  facts: [rourke_fat_dog_album]
+  card: {type: text, big: "FAT DOG", small: "CANCEL ME (I'M TIRED)"}
+- text: "In one corner, Dylan Rourke, the actor who plays Jason. It's his album of the year."
+  kind: claim
+  facts: [rourke_fat_dog_album, gta6_lead_actors]
+  card: {type: text, big: "ALBUM OF THE YEAR", small: "DYLAN ROURKE'S PICK"}
+- text: "He calls the sound a love child of electro and post-punk."
+  kind: claim
+  facts: [rourke_fat_dog_album]
+- text: "In the other corner, Pitchfork, with a score of 3.7 out of 10."
+  kind: claim
+  facts: [fat_dog_album_reviews]
+  card: {type: stat, big: "3.7 / 10", small: "PITCHFORK"}
+- text: "So who's right? The Line of Best Fit gave it a 7, and Metacritic had it at 61 when we checked."
+  kind: claim
+  facts: [fat_dog_album_reviews]
+  card: {type: stat, big: "61", small: "METACRITIC · JAN 1, 2027"}
+- text: "That's a proper split. And honestly, a record people argue about beats one nobody remembers."
+  kind: opinion
+- text: "Jason does seem like a guy who ignores reviews."
+  kind: opinion
+- text: "Team Jason or team Pitchfork? Comment and follow."
+  kind: cta
+description: "Dylan Rourke, who plays Jason Duval in GTA VI, named Fat Dog's 'Cancel Me (I'm Tired)' his album of the year for 2026. Pitchfork gave the same record 3.7 out of 10, The Line of Best Fit gave it 7 out of 10, and its Metascore was 61 on January 1, 2027. The album isn't part of the GTA VI soundtrack."
+tags: [GTA 6, Dylan Rourke, Jason Duval, Fat Dog, Pitchfork, album of the year 2026, GTA 6 cast, GTA 6 actors, GTA VI]

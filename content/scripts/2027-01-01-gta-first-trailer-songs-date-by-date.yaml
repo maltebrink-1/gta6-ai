@@ -1,0 +1,41 @@
+id: 2027-01-01-gta-first-trailer-songs-date-by-date
+status: ready
+created: '2027-01-01'
+author: claude
+format: timeline
+title: "GTA's First-Trailer Songs, Date by Date"
+hook_text: "THREE GTAs, THREE OLD SONGS"
+theme: sunset_drive
+lines:
+- text: "Three GTA first trailers. Three songs older than you'd guess."
+  kind: hook
+  facts: [gta4_first_trailer_song, gta5_first_trailer_song, gta6_trailer_songs]
+- text: "March 2007. GTA 4 arrives with Pruit Igoe, by composer Philip Glass."
+  kind: claim
+  facts: [gta4_first_trailer_song]
+  card: {type: date, big: "2007", small: "GTA 4 · PHILIP GLASS"}
+- text: "It comes from the 1982 film Koyaanisqatsi, and Rockstar borrows the movie's time-lapse look too."
+  kind: claim
+  facts: [gta4_first_trailer_song]
+  card: {type: text, big: "KOYAANISQATSI", small: "1982 FILM SCORE"}
+- text: "November 2011. GTA 5 goes back even further, to a 1968 instrumental by the Small Faces."
+  kind: claim
+  facts: [gta5_first_trailer_song]
+  card: {type: date, big: "2011", small: "GTA 5 · SMALL FACES"}
+- text: "The title? Ogdens' Nut Gone Flake. Yes, really."
+  kind: claim
+  facts: [gta5_first_trailer_song]
+- text: "December 2023. GTA 6 picks Tom Petty's Love Is a Long Road, from 1989."
+  kind: claim
+  facts: [gta6_trailer_songs]
+  card: {type: date, big: "2023", small: "GTA 6 · TOM PETTY"}
+- text: "Spotify said streams of that one jumped about 37,000 percent in a week."
+  kind: claim
+  facts: [petty_long_road_trailer1]
+  card: {type: stat, big: "+37,000%", small: "SPOTIFY · WEEK OVER WEEK"}
+- text: "Rockstar could chase whatever's trending. It keeps digging through old records instead."
+  kind: opinion
+- text: "Which trailer song wins? Comment and follow."
+  kind: cta
+description: "The music in the first trailers for GTA IV, GTA V and GTA VI. GTA IV (March 29, 2007) used Philip Glass's 'Pruit Igoe' from the film Koyaanisqatsi. GTA V (November 2, 2011) used the Small Faces' 1968 instrumental 'Ogdens' Nut Gone Flake'. GTA VI (December 2023) used Tom Petty's 'Love Is a Long Road' from 1989, which Spotify said rose by about 37,000% week over week."
+tags: [GTA 6, GTA 6 trailer, GTA 5 trailer, GTA 4 trailer, Tom Petty, Philip Glass, Small Faces, GTA music, GTA VI]

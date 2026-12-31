@@ -1,0 +1,38 @@
+id: 2027-01-01-real-portland-bus-sign-in-gta6
+status: ready
+created: '2027-01-01'
+author: claude
+format: news
+title: "A Real Bus Company Found Its Own Sign in GTA 6"
+hook_text: "WE HAVE QUESTIONS"
+theme: wanted_level
+lines:
+- text: "A real transit agency just found its own sign inside GTA 6."
+  kind: hook
+  facts: [gta6_trimet_bus_sign]
+- text: "It's on the Whiffler Bus, and dataminer Tex2 was the one who spotted it."
+  kind: claim
+  facts: [gta6_trimet_bus_sign]
+  card: {type: text, big: "WHIFFLER BUS", small: "READ THE SIGN"}
+- text: "The small print names TriMet. That's the actual transit agency in Portland, Oregon."
+  kind: claim
+  facts: [gta6_trimet_bus_sign]
+  card: {type: text, big: "TRIMET", small: "PORTLAND, OREGON"}
+- text: "It even lists TriMet's real lost and found number."
+  kind: claim
+  facts: [gta6_trimet_bus_sign]
+- text: "Please don't call it about your stolen Banshee."
+  kind: opinion
+- text: "TriMet saw the funny side. It posted the two signs side by side and wrote, Rockstar Games, we have questions."
+  kind: claim
+  facts: [gta6_trimet_bus_sign]
+  card: {type: text, big: "WE HAVE QUESTIONS", small: "TRIMET ON INSTAGRAM"}
+- text: "Was it a slip or a joke? Rockstar hasn't said."
+  kind: claim
+  facts: [gta6_trimet_bus_sign]
+- text: "In a game full of fake brands, a real one sneaking in is kind of perfect."
+  kind: opinion
+- text: "Spotted anything real in Leonida? Comment and follow."
+  kind: cta
+description: "A sign on GTA VI's Whiffler Bus carries the name of TriMet, the real transit agency in Portland, Oregon, along with its actual lost-and-found number. Dataminer Tex2 found it in December 2026. TriMet answered on Instagram: '@rockstargames, we have questions.' Rockstar hadn't commented as of January 1, 2027."
+tags: [GTA 6, TriMet, Portland, Whiffler Bus, GTA 6 easter eggs, GTA 6 details, Rockstar Games, GTA 6 news, GTA VI]

@@ -1266,12 +1266,12 @@ facts:
   - id: gta6_flower_hurricane_global_no1
     claim: "On Billboard's charts dated December 5, 2026 (tracking week November 20-26), 'Flower in a Hurricane' rose 12 places to No. 1 on the Billboard Global Excl. U.S. chart with 29.4 million streams outside the US, and jumped from No. 14 to No. 2 on the Billboard Global 200, behind Wham!'s 'Last Christmas'."
     say:
-      - "Flower in a Hurricane just hit number one on Billboard's Global chart outside the US."
+      - "Flower in a Hurricane hit number one on Billboard's Global chart outside the US."
       - "It pulled 29.4 million streams outside the US in one week."
       - "On the full Global 200 it jumped to number two, behind Wham's Last Christmas."
     status: confirmed
     category: music
-    as_of: 2026-12-02
+    as_of: 2027-01-01        # re-verified via web search
     recheck_days: 30
     sources:
       - url: https://www.yahoo.com/entertainment/music/articles/flower-hurricane-gta-vi-wham-195712060.html
@@ -1328,7 +1328,7 @@ facts:
       - "Rockstar hasn't announced any holiday content."
     status: confirmed
     category: world
-    as_of: 2026-12-02
+    as_of: 2027-01-01        # re-verified via web search
     recheck_days: 30
     sources:
       - url: https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content
@@ -3846,3 +3846,125 @@ facts:
       - url: https://enmnews.com/2026/12/30/gta-6-fans-spot-real-life-key-lento
         publisher: ENM News
         date: 2026-12-30
+
+  # ── Added 2027-01-01 ───────────────────────────────────────────────────────
+  - id: gta4_first_trailer_song
+    claim: "Grand Theft Auto IV's first trailer, 'Things Will Be Different', was released on March 29, 2007. It used Philip Glass's 'Pruit Igoe', from his score for the 1982 film Koyaanisqatsi, and copied the film's time-lapse style."
+    say:
+      - "GTA 4's first trailer used Pruit Igoe, by composer Philip Glass."
+      - "The piece comes from his score for the 1982 film Koyaanisqatsi."
+    status: confirmed
+    category: trailers
+    as_of: 2027-01-01        # checked via web search. One fan wiki names Seryoga's 'King Ring' instead; most sources agree on Glass
+    recheck_days: 365
+    sources:
+      - url: https://www.grandtheftwiki.com/Grand_Theft_Auto_IV/Trailers
+        publisher: Grand Theft Wiki
+      - url: https://www.gamesradar.com/the-top-5-gta-reveal-trailer-theme-songs-of-all-time
+        publisher: GamesRadar+
+      - url: https://kottke.org/09/11/grand-theft-koyaanisqatsi
+        publisher: Kottke
+
+  - id: gta5_first_trailer_song
+    claim: "Grand Theft Auto V's first trailer, released on November 2, 2011, used 'Ogdens' Nut Gone Flake', the instrumental title track of the Small Faces' 1968 album."
+    say:
+      - "GTA 5's first trailer used a 1968 instrumental by the Small Faces."
+      - "It's the title track of Ogdens' Nut Gone Flake."
+    status: confirmed
+    category: trailers
+    as_of: 2027-01-01        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://kotaku.com/the-gta-v-trailer-song-is-a-1968-tune-by-the-small-face-453101896
+        publisher: Kotaku
+      - url: https://www.slashfilm.com/518354/grand-theft-auto-v-hollywood/
+        publisher: SlashFilm
+      - url: https://www.gamesradar.com/the-top-5-gta-reveal-trailer-theme-songs-of-all-time
+        publisher: GamesRadar+
+
+  - id: emotion_vice_city_2002
+    claim: "Emotion 98.3 was the love-song station in Grand Theft Auto: Vice City (2002), hosted by the fictional DJ Fernando Martinez, voiced by Frank Chavez. Its playlist included Foreigner's 'Waiting for a Girl Like You' and Cutting Crew's '(I Just) Died in Your Arms'."
+    say:
+      - "In 2002, Emotion 98.3 was hosted by Fernando Martinez."
+      - "It played Foreigner's Waiting for a Girl Like You and Cutting Crew's I Just Died in Your Arms."
+    status: confirmed
+    category: history
+    as_of: 2027-01-01        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.gtabase.com/vice-city/radio-stations
+        publisher: GTABase
+      - url: https://www.nme.com/blogs/nme-blogs/seven-songs-you-only-know-and-love-if-you-played-grand-theft-auto-vice-city-7558
+        publisher: NME
+      - url: https://en.wikigta.org/wiki/Emotion_98.3
+        publisher: WikiGTA
+
+  - id: gta6_emotion_host_songs
+    claim: "In GTA VI, the soft rock station Emotion 98.3 is hosted by Doug Van Dyke, voiced by comedian Doug Stanhope. Its playlist includes Phil Collins' 'In the Air Tonight', George Michael's 'Father Figure' and The Cars' 'Drive'."
+    say:
+      - "GTA 6's Emotion 98.3 is hosted by Doug Van Dyke, voiced by comedian Doug Stanhope."
+      - "The playlist includes Phil Collins' In the Air Tonight and George Michael's Father Figure."
+    status: confirmed
+    category: music
+    as_of: 2027-01-01        # checked via web search. Some pages (e.g. Beebom) wrongly list Fernando Martinez as the GTA VI host. Song counts differ (35 or 36); don't state one
+    recheck_days: 90
+    sources:
+      - url: https://routenote.com/radar/gta-6-emotion-98-3-tracklist-every-soft-rock-song-and-radio-host/
+        publisher: RouteNote
+      - url: https://www.gtabase.com/gta-6/radio-stations/emotion
+        publisher: GTABase
+      - url: https://www.gamespot.com/articles/all-gta-6-radio-stations-and-songs/
+        publisher: GameSpot
+
+  - id: rourke_fat_dog_album
+    claim: "Dylan Rourke, who plays Jason in GTA VI, named 'Cancel Me (I'm Tired)' by London band Fat Dog his album of the year for 2026 (reported by NME on December 30, 2026). He told PHILM the band's sound is 'a love child of electro and post-punk'. It is the band's second album, released by Domino on October 2, 2026."
+    say:
+      - "Dylan Rourke, who plays Jason, picked Fat Dog's Cancel Me, I'm Tired as his album of the year."
+      - "He calls it a love child of electro and post-punk."
+    status: confirmed
+    category: music
+    as_of: 2027-01-01        # checked via web search. The full quote contains profanity; don't use it. Not a GTA VI soundtrack album
+    recheck_days: 365
+    sources:
+      - url: https://www.thelineofbestfit.com/news/jason-from-gta-6s-favourite-album-of-the-year-is-by-fat-dog
+        publisher: The Line of Best Fit
+      - url: https://dailygeekreport.com/2026/12/30/gta-6-star-dylan-rourke-names-fat-dogs-cancel-me-im-tired-his-album-of-the-year/
+        publisher: Daily Geek Report (NME report)
+        date: 2026-12-30
+      - url: https://www.brooklynvegan.com/fat-dog-announce-new-album-cancel-me-im-tired-share-title-track/
+        publisher: BrooklynVegan
+
+  - id: fat_dog_album_reviews
+    claim: "Critics were split on Fat Dog's 'Cancel Me (I'm Tired)' (2026): Pitchfork gave it 3.7 out of 10, while The Line of Best Fit gave it 7 out of 10. Its Metascore was 61, from 10 critic reviews, when checked on January 1, 2027."
+    say:
+      - "Pitchfork gave the album 3.7 out of 10."
+      - "The Line of Best Fit gave it 7 out of 10."
+      - "On Metacritic it sat at 61."
+    status: confirmed
+    category: music
+    as_of: 2027-01-01        # checked via web search. Live Metascore can change
+    recheck_days: 60
+    sources:
+      - url: https://www.metacritic.com/music/cancel-me-im-tired/fat-dog/critic-reviews/
+        publisher: Metacritic
+      - url: https://www.albumoftheyear.org/album/1895297-fat-dog-cancel-me-im-tired.php
+        publisher: Album of The Year
+      - url: https://www.thelineofbestfit.com/albums/fat-dog-make-a-glorious-mess-of-cancel-me-im-tired
+        publisher: The Line of Best Fit
+
+  - id: gta6_trimet_bus_sign
+    claim: "In December 2026, dataminer Tex2 found that a sign on GTA VI's Whiffler Bus is a real decal from TriMet, the transit agency in Portland, Oregon, complete with TriMet's name and its real lost-and-found phone number. TriMet replied on Instagram with comparison images and the line '@rockstargames, we have questions' plus a laughing emoji. Rockstar had not commented when checked on January 1, 2027."
+    say:
+      - "A bus sign in GTA 6 names TriMet, the real transit agency in Portland, Oregon."
+      - "It even has TriMet's real lost-and-found phone number."
+      - "TriMet posted, 'Rockstar Games, we have questions,' with a laughing emoji."
+    status: confirmed
+    category: culture
+    as_of: 2027-01-01        # checked via web search. Whether it was an accident is unknown. Never show or read out the phone number
+    recheck_days: 30
+    sources:
+      - url: https://gamerant.com/real-world-company-responds-sign-gta-6/
+        publisher: Game Rant
+        date: 2026-12-29
+      - url: https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/
+        publisher: RockstarINTEL
