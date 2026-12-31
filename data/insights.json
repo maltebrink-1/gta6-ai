@@ -1,17 +1,17 @@
 {
  "generated": "2026-12-31",
- "published_videos": 158,
+ "published_videos": 162,
  "enough_data": true,
- "channel_median_views_per_day": 2.8,
+ "channel_median_views_per_day": 2.6,
  "top_videos": [
   {
    "id": "2026-12-28-gta6-manure-spreader-store-trick",
    "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
-   "views": 105,
+   "views": 120,
    "likes": 6,
    "comments": 0,
-   "views_per_day": 70.0,
-   "engagement": 0.0571,
+   "views_per_day": 80.0,
+   "engagement": 0.05,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -132,211 +132,211 @@
  "topics": [
   {
    "name": "music",
-   "videos": 47,
-   "median_views_per_day": 6.3,
-   "vs_channel": 2.29,
+   "videos": 50,
+   "median_views_per_day": 5.7,
+   "vs_channel": 2.19,
    "engagement": 0.0
   },
   {
    "name": "trailers",
    "videos": 6,
    "median_views_per_day": 5.4,
-   "vs_channel": 1.98,
+   "vs_channel": 2.1,
    "engagement": 0.005
   },
   {
    "name": "history",
-   "videos": 35,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.78,
-   "engagement": 0.0101
-  },
-  {
-   "name": "characters",
-   "videos": 29,
-   "median_views_per_day": 2.6,
-   "vs_channel": 0.95,
-   "engagement": 0.0132
+   "videos": 36,
+   "median_views_per_day": 4.5,
+   "vs_channel": 1.71,
+   "engagement": 0.0097
   },
   {
    "name": "awards",
    "videos": 32,
    "median_views_per_day": 2.6,
-   "vs_channel": 0.95,
+   "vs_channel": 1.0,
    "engagement": 0.0
+  },
+  {
+   "name": "characters",
+   "videos": 30,
+   "median_views_per_day": 2.5,
+   "vs_channel": 0.94,
+   "engagement": 0.0121
   },
   {
    "name": "reviews",
    "videos": 13,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.76,
+   "vs_channel": 0.81,
    "engagement": 0.0201
-  },
-  {
-   "name": "release",
-   "videos": 32,
-   "median_views_per_day": 1.9,
-   "vs_channel": 0.67,
-   "engagement": 0.0065
   },
   {
    "name": "records",
    "videos": 15,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.69,
+   "vs_channel": 0.73,
    "engagement": 0.0
+  },
+  {
+   "name": "release",
+   "videos": 33,
+   "median_views_per_day": 1.8,
+   "vs_channel": 0.69,
+   "engagement": 0.0035
   },
   {
    "name": "world",
    "videos": 22,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.56,
+   "vs_channel": 0.6,
    "engagement": 0.0022
   },
   {
    "name": "updates",
    "videos": 7,
    "median_views_per_day": 1.4,
-   "vs_channel": 0.51,
+   "vs_channel": 0.54,
    "engagement": 0.0
   },
   {
    "name": "tech",
    "videos": 12,
    "median_views_per_day": 1.2,
-   "vs_channel": 0.44,
+   "vs_channel": 0.46,
    "engagement": 0.0
   },
   {
    "name": "culture",
    "videos": 14,
    "median_views_per_day": 0.9,
-   "vs_channel": 0.31,
+   "vs_channel": 0.33,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 13,
    "median_views_per_day": 0.6,
-   "vs_channel": 0.22,
+   "vs_channel": 0.23,
    "engagement": 0.0101
   }
  ],
  "formats": [
   {
    "name": "timeline",
-   "videos": 26,
-   "median_views_per_day": 5.1,
-   "vs_channel": 1.85,
+   "videos": 27,
+   "median_views_per_day": 4.9,
+   "vs_channel": 1.88,
    "engagement": 0.0
   },
   {
    "name": "versus",
-   "videos": 28,
+   "videos": 29,
    "median_views_per_day": 4.0,
-   "vs_channel": 1.45,
+   "vs_channel": 1.54,
    "engagement": 0.0
   },
   {
    "name": "spotlight",
-   "videos": 34,
-   "median_views_per_day": 3.1,
-   "vs_channel": 1.13,
-   "engagement": 0.0011
+   "videos": 35,
+   "median_views_per_day": 2.8,
+   "vs_channel": 1.08,
+   "engagement": 0.0
   },
   {
    "name": "list",
    "videos": 23,
    "median_views_per_day": 2.2,
-   "vs_channel": 0.8,
+   "vs_channel": 0.85,
    "engagement": 0.0066
   },
   {
    "name": "myth",
    "videos": 6,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.67,
+   "vs_channel": 0.71,
    "engagement": 0.0
   },
   {
    "name": "explainer",
    "videos": 17,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.58,
+   "vs_channel": 0.62,
    "engagement": 0.0
   },
   {
    "name": "qna",
    "videos": 15,
    "median_views_per_day": 1.5,
-   "vs_channel": 0.55,
+   "vs_channel": 0.58,
    "engagement": 0.0
   },
   {
    "name": "news",
-   "videos": 9,
-   "median_views_per_day": 1.2,
-   "vs_channel": 0.44,
+   "videos": 10,
+   "median_views_per_day": 0.9,
+   "vs_channel": 0.37,
    "engagement": 0.0
   }
  ],
  "themes": [
   {
    "name": "sunset_drive",
-   "videos": 59,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.78,
-   "engagement": 0.005
+   "videos": 61,
+   "median_views_per_day": 4.0,
+   "vs_channel": 1.54,
+   "engagement": 0.0022
   },
   {
    "name": "wanted_level",
-   "videos": 45,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.45,
+   "videos": 47,
+   "median_views_per_day": 3.9,
+   "vs_channel": 1.5,
    "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
    "videos": 17,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.76,
+   "vs_channel": 0.81,
    "engagement": 0.0
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.67,
+   "vs_channel": 0.71,
    "engagement": 0.0126
   },
   {
    "name": "neon_night",
    "videos": 25,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.69,
+   "vs_channel": 0.73,
    "engagement": 0.0057
   }
  ],
  "lengths": [
   {
    "name": "short (<35 s)",
-   "videos": 55,
-   "median_views_per_day": 6.8,
-   "vs_channel": 2.47,
+   "videos": 57,
+   "median_views_per_day": 6.0,
+   "vs_channel": 2.31,
    "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
-   "videos": 97,
+   "videos": 99,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.76,
+   "vs_channel": 0.81,
    "engagement": 0.0
   },
   {
    "name": "long (>45 s)",
    "videos": 6,
    "median_views_per_day": 0.5,
-   "vs_channel": 0.18,
+   "vs_channel": 0.19,
    "engagement": 0.0
   }
  ],
