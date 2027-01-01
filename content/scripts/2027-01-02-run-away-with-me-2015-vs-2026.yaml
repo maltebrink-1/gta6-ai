@@ -1,0 +1,42 @@
+id: 2027-01-02-run-away-with-me-2015-vs-2026
+status: ready
+created: '2027-01-02'
+author: claude
+format: versus
+title: "Carly Rae Jepsen in 2015 vs After GTA 6: Same Song, New Life"
+hook_text: "2015 VS GTA 6"
+theme: wanted_level
+lines:
+- text: "GTA 6 took this 2015 song all the way to Times Square."
+  kind: hook
+  facts: [gta6_run_away_with_me, jepsen_rockin_eve_2027]
+- text: "Carly Rae Jepsen's Run Away With Me, 2015 versus 2026."
+  kind: claim
+  facts: [gta6_run_away_with_me]
+  card: {type: text, big: "2015 VS 2026", small: "RUN AWAY WITH ME"}
+- text: "2015. The song comes out, and misses the Billboard Hot 100 completely."
+  kind: claim
+  facts: [jepsen_run_away_hot100]
+  card: {type: date, big: "2015", small: "MISSED THE HOT 100"}
+- text: "2026. A remix plays in GTA 6's Chapter One, while you're playing as Lucia."
+  kind: claim
+  facts: [gta6_run_away_with_me]
+  card: {type: text, big: "DAY RELEASE", small: "CHAPTER ONE · LUCIA"}
+- text: "In December, it finally lands on the Hot 100, at number 89. That's her first song on that chart since 2015."
+  kind: claim
+  facts: [jepsen_run_away_hot100]
+  card: {type: stat, big: "No. 89", small: "BILLBOARD HOT 100"}
+- text: "Then, New Year's Eve. She sings it live in Times Square, on New Year's Rockin' Eve."
+  kind: claim
+  facts: [jepsen_rockin_eve_2027]
+  card: {type: date, big: "DEC 31", small: "TIMES SQUARE, LIVE"}
+- text: "Rolling Stone's headline called it a GTA 6 hit."
+  kind: claim
+  facts: [jepsen_rockin_eve_2027]
+- text: "Same song, eleven years later. 2026 wins, easily."
+  kind: opinion
+  facts: [gta6_run_away_with_me]
+- text: "What old song did GTA 6 get stuck in your head? Comment and follow."
+  kind: cta
+description: "Carly Rae Jepsen's 'Run Away With Me' missed the Billboard Hot 100 in 2015. After GTA VI used it, the song debuted at No. 89 in December 2026, and she performed it live in Times Square on New Year's Rockin' Eve."
+tags: [GTA 6, Carly Rae Jepsen, Run Away With Me, New Year's Rockin' Eve, Times Square, Billboard Hot 100, GTA 6 soundtrack, Lucia, GTA VI]

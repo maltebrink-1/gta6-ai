@@ -1,0 +1,41 @@
+id: 2027-01-02-jeremy-irons-kaleidoscope-fm
+status: ready
+created: '2027-01-02'
+author: claude
+format: spotlight
+title: "Jeremy Irons Hosts GTA 6's Strangest Radio Station"
+hook_text: "JEREMY IRONS IS DJ DICKY"
+theme: sunset_drive
+lines:
+- text: "An Oscar winner runs the strangest radio station in GTA 6."
+  kind: hook
+  facts: [gta6_kaleidoscope_fm]
+- text: "It's Kaleidoscope FM, and your host is Jeremy Irons, as DJ Dicky."
+  kind: claim
+  facts: [gta6_kaleidoscope_fm]
+  card: {type: text, big: "JEREMY IRONS", small: "AS DJ DICKY"}
+- text: "He plays a seasoned traveler telling tall tales about his trips."
+  kind: claim
+  facts: [gta6_kaleidoscope_fm]
+- text: "The music is pop from all over the world, including covers in other languages."
+  kind: claim
+  facts: [gta6_kaleidoscope_fm]
+  card: {type: text, big: "KALEIDOSCOPE FM", small: "POP FROM EVERYWHERE"}
+- text: "Take Nelly Furtado's Say It Right. Here, it's sung by Alim Qasimov and his daughter Fargana, from Azerbaijan."
+  kind: claim
+  facts: [gta6_say_it_right_cover]
+  card: {type: text, big: "SAY IT RIGHT", small: "THE AZERBAIJAN VERSION"}
+- text: "GameSpot called that the best song in GTA 6."
+  kind: claim
+  facts: [gta6_say_it_right_cover]
+- text: "So why does this station exist? Rockstar's music boss told GameSpot it goes back to Sam Houser, who loves foreign-language versions of his favorite songs."
+  kind: claim
+  facts: [gta6_kaleidoscope_fm]
+  card: {type: text, big: "SAM HOUSER", small: "IT STARTED WITH HIM"}
+- text: "Your boss's playlist, but with an Oscar winner."
+  kind: opinion
+  facts: [gta6_kaleidoscope_fm]
+- text: "Have you found this station yet? Comment and follow."
+  kind: cta
+description: "Oscar winner Jeremy Irons hosts GTA VI's Kaleidoscope FM as DJ Dicky. The station plays pop from around the world, including Alim Qasimov and Fargana Qasimova's cover of Nelly Furtado's 'Say It Right', which GameSpot called the best song in the game."
+tags: [GTA 6, Jeremy Irons, Kaleidoscope FM, Nelly Furtado, Say It Right, Alim Qasimov, GTA 6 radio, GTA 6 soundtrack, GTA VI]

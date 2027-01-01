@@ -1,0 +1,40 @@
+id: 2027-01-02-boobie-ike-lawsuit-qna
+status: ready
+created: '2027-01-02'
+author: claude
+format: qna
+title: "Why Is an Actor Suing Rockstar Over GTA 6's Boobie Ike?"
+hook_text: "THE BOOBIE IKE LAWSUIT"
+theme: wanted_level
+lines:
+- text: "An actor is suing Rockstar over GTA 6's Boobie Ike."
+  kind: hook
+  facts: [boobie_ike_likeness_lawsuit]
+- text: "Who is he? George Anthony Richardson, who did motion capture and voice work for Rockstar."
+  kind: claim
+  facts: [boobie_ike_likeness_lawsuit]
+  card: {type: text, big: "WHO?", small: "G. ANTHONY RICHARDSON"}
+- text: "What's his claim? He alleges Boobie Ike uses his likeness without permission."
+  kind: claim
+  facts: [boobie_ike_likeness_lawsuit]
+  card: {type: text, big: "THE CLAIM", small: "LIKENESS, NO PERMISSION"}
+- text: "Did he play Boobie Ike? No, and he says he isn't claiming that. The credits list Mike Forbs."
+  kind: claim
+  facts: [boobie_ike_likeness_lawsuit, mike_forbs_boobie_ike]
+  card: {type: text, big: "MIKE FORBS", small: "CREDITED AS BOOBIE IKE"}
+- text: "Forbs answered on X: This is the real Boobie Ike."
+  kind: claim
+  facts: [mike_forbs_boobie_ike]
+- text: "And Rockstar? No public comment yet. But according to the complaint, its casting director told Richardson he was never scanned."
+  kind: claim
+  facts: [boobie_ike_likeness_lawsuit]
+  card: {type: text, big: "ROCKSTAR", small: "NO PUBLIC COMMENT YET"}
+- text: "So who's right? Nobody knows. Nothing has been decided in court."
+  kind: claim
+  facts: [boobie_ike_likeness_lawsuit]
+- text: "I'd wait for the evidence on this one."
+  kind: opinion
+- text: "Want updates on this case? Follow along."
+  kind: cta
+description: "Actor George Anthony Richardson sued Rockstar Games and Take-Two in New York on December 22, 2026, alleging that GTA VI's Boobie Ike uses his likeness without permission. Mike Forbs is credited in the role. These are allegations: nothing has been decided in court, and neither company had publicly commented as of the latest reports on December 31."
+tags: [GTA 6, Boobie Ike, Mike Forbs, George Anthony Richardson, Rockstar Games, GTA 6 lawsuit, GTA 6 cast, GTA 6 news, GTA VI]

@@ -1,0 +1,41 @@
+id: 2027-01-02-gta-radio-station-became-real
+status: ready
+created: '2027-01-02'
+author: claude
+format: timeline
+title: "GTA 5's Radio Station Became Real. Now It's in GTA 6"
+hook_text: "GTA MADE IT REAL"
+theme: sunset_drive
+lines:
+- text: "A GTA 5 radio station became a real one. Now it's back."
+  kind: hook
+  facts: [worldwide_fm_gta5_origin, worldwide_fm_gta6]
+- text: "2013. GTA 5 launches with WorldWide FM, hosted by real-life DJ Gilles Peterson."
+  kind: claim
+  facts: [worldwide_fm_gta5_origin]
+  card: {type: date, big: "2013", small: "WORLDWIDE FM · GTA 5"}
+- text: "September 2016. He launches Worldwide FM for real, online, out of London."
+  kind: claim
+  facts: [worldwide_fm_gta5_origin]
+  card: {type: date, big: "SEPT 2016", small: "THE REAL STATION"}
+- text: "And he credits the game. He wrote that it was born out of the show he made for Grand Theft Auto."
+  kind: claim
+  facts: [worldwide_fm_gta5_origin]
+- text: "2022. Trouble. The real station says it's pausing new broadcasts while it looks for funding."
+  kind: claim
+  facts: [worldwide_fm_paused_2022]
+  card: {type: date, big: "2022", small: "NEW SHOWS PAUSED"}
+- text: "2026. Worldwide FM turns up in GTA 6, and Gilles Peterson is still your host."
+  kind: claim
+  facts: [worldwide_fm_gta6, gta6_release_date]
+  card: {type: date, big: "2026", small: "BACK IN GTA 6"}
+- text: "This time he's spinning Jamiroquai and D'Angelo."
+  kind: claim
+  facts: [worldwide_fm_gta6]
+  card: {type: text, big: "JAMIROQUAI", small: "+ D'ANGELO"}
+- text: "From game to real life, and back into the game. I love that."
+  kind: opinion
+- text: "Which GTA station should be real? Comment and follow."
+  kind: cta
+description: "Gilles Peterson hosted WorldWide FM in GTA V in 2013, launched Worldwide FM as a real online station in London in September 2016, and announced a pause on new broadcasts in 2022. In GTA VI he's back behind the mic."
+tags: [GTA 6, Worldwide FM, Gilles Peterson, GTA 5 radio, GTA 6 radio, GTA 6 soundtrack, Jamiroquai, GTA history, GTA VI]

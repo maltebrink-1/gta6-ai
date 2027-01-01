@@ -2159,7 +2159,7 @@ facts:
       - "Ocarina of Time still sits at 99, at the top."
     status: confirmed
     category: reviews
-    as_of: 2026-12-12       # outlets differ on the exact day of the drop (Dec 5 vs Dec 10) — do not state a day
+    as_of: 2027-01-02       # re-verified 2027-01-02 via web search: trackers still show a PS5 Metascore of 98 with one mixed review (newest dated reading December 21). Earlier: outlets differ on the exact day of the drop (Dec 5 vs Dec 10) — do not state a day
     recheck_days: 21
     sources:
       - url: https://www.notebookcheck.net/First-mixed-GTA-6-review-sends-Metacritic-score-further-behind-Ocarina-of-Time.1475489.0.html
@@ -2668,7 +2668,7 @@ facts:
       - "A speedrunning moderator expects 16 to 18 hours within a few months."
     status: confirmed
     category: records
-    as_of: 2026-12-28        # re-verified 2026-12-28 via web search: 19:46:21 still the Any% (No Mission Skips) record on GTA6Direct, last checked December 26. Earlier: record can fall any day — always say "as of December 21st". IGN/GameRant time 21:38:14 vs leaderboard 21:38:06, so say "about 21 hours 38 minutes"
+    as_of: 2027-01-02        # re-verified 2027-01-02 via web search: no run faster than 19:46:21 reported (GTA6 Creator Lab, Gfinity). Earlier: re-verified 2026-12-28 via web search: 19:46:21 still the Any% (No Mission Skips) record on GTA6Direct, last checked December 26. Earlier: record can fall any day — always say "as of December 21st". IGN/GameRant time 21:38:14 vs leaderboard 21:38:06, so say "about 21 hours 38 minutes"
     recheck_days: 7
     sources:
       - url: https://gamerant.com/gta-6-speedrun-world-record/
@@ -2790,7 +2790,7 @@ facts:
       - "The snow clips going around were made by modders."
     status: confirmed
     category: world
-    as_of: 2026-12-31        # re-verified 2026-12-31 via web search: still no snow or event announced for GTA VI (SixShore, Endgame Tools, GTABuddy); the holiday snow is in GTA Online. Earlier 2026-12-28: no announcement found; newest dedicated coverage is from December 22 and the last patch is still December 8. Earlier: checked via web search; could change any day over the holidays
+    as_of: 2027-01-02        # re-verified 2027-01-02 via web search: still no snow or event announced by Rockstar for GTA VI (IBTimes UK, IBTimes Singapore). Earlier: re-verified 2026-12-31 via web search: still no snow or event announced for GTA VI (SixShore, Endgame Tools, GTABuddy); the holiday snow is in GTA Online. Earlier 2026-12-28: no announcement found; newest dedicated coverage is from December 22 and the last patch is still December 8. Earlier: checked via web search; could change any day over the holidays
     recheck_days: 3
     sources:
       - url: https://finchannel.com/rockstar-has-not-announced-a-gta-vi-snow-update-as-holiday-clips-spread/145992/gaming/2026/12/
@@ -3968,3 +3968,165 @@ facts:
         date: 2026-12-29
       - url: https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/
         publisher: RockstarINTEL
+
+  # ── Added 2027-01-02 ──────────────────────────────────────────────────────
+  - id: jepsen_run_away_hot100
+    claim: "Carly Rae Jepsen's 'Run Away With Me' never reached the US Billboard Hot 100 when it was released in 2015. After appearing in GTA VI it debuted on the chart at No. 89 in December 2026. It was her first Hot 100 entry since 'I Really Like You' in 2015."
+    say:
+      - "Run Away With Me missed the Hot 100 completely in 2015."
+      - "In December 2026 it debuted at No. 89."
+      - "It's her first song on that chart since 2015."
+    status: confirmed
+    category: music
+    as_of: 2027-01-02        # checked via web search. Outlets differ on the chart date (December 5 vs December 12), so only say "December 2026"
+    recheck_days: 365
+    sources:
+      - url: https://consequence.net/2026/12/carly-rae-jepsen-run-away-with-me-hot-100-gta-6/
+        publisher: Consequence
+      - url: https://exclaim.ca/music/article/carly-rae-jepsen-s-run-away-with-me-re-enters-billboard-hot-100-after-gta-vi-boost
+        publisher: Exclaim!
+      - url: https://www.hollywood.com/music/carly-rae-jepsens-run-away-with-me-finally-debuts-on-billboard-hot-100-thanks-to-gta-6-61031823
+        publisher: Hollywood.com
+        date: 2026-12-08
+
+  - id: jepsen_rockin_eve_2027
+    claim: "Carly Rae Jepsen performed 'Run Away With Me' live in Times Square, New York, on December 31, 2026, on Dick Clark's New Year's Rockin' Eve with Ryan Seacrest. Rolling Stone called the song a 'GTA 6' hit in its headline about the performance."
+    say:
+      - "On New Year's Eve, Carly Rae Jepsen sang Run Away With Me live in Times Square."
+      - "Rolling Stone's headline called it a GTA 6 hit."
+    status: confirmed
+    category: music
+    as_of: 2027-01-02        # checked via web search
+    recheck_days: 365
+    sources:
+      - url: https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/
+        publisher: Rolling Stone
+      - url: https://secretnyc.co/carly-rae-jepsen-run-away-with-me-times-square/
+        publisher: Secret NYC
+      - url: https://www.thepinknews.com/2026/12/31/new-years-rockin-eve-2027-performers-schedule-start-time/
+        publisher: PinkNews
+        date: 2026-12-31
+
+  - id: worldwide_fm_gta5_origin
+    claim: "British DJ Gilles Peterson hosts WorldWide FM as himself in Grand Theft Auto V (2013). In September 2016 he launched Worldwide FM as a real online radio station, broadcasting from London. In a 2022 statement he wrote that it 'was actually born out of the show I made for the Grand Theft Auto in 2013'."
+    say:
+      - "In 2013, DJ Gilles Peterson hosted a station called WorldWide FM in GTA 5."
+      - "In September 2016, he launched Worldwide FM for real, online, from London."
+      - "He said it was born out of the show he made for Grand Theft Auto."
+    status: confirmed
+    category: history
+    as_of: 2027-01-02        # checked via web search. The name comes from his older BBC radio show, so don't say GTA invented the name
+    recheck_days: 365
+    sources:
+      - url: https://crackmagazine.net/2022/09/gilles-peterson-announces-worldwide-fm-is-pausing-new-broadcasts/
+        publisher: Crack Magazine
+        date: 2022-09
+      - url: https://www.wonderlandmagazine.com/2024/04/16/gilles-peterson/
+        publisher: Wonderland
+        date: 2024-04-16
+      - url: https://en.wikipedia.org/wiki/Worldwide_FM
+        publisher: Wikipedia (September 2016 launch)
+
+  - id: worldwide_fm_paused_2022
+    claim: "In September 2022, Gilles Peterson's real-life station Worldwide FM announced it would pause new broadcasts from the end of October 2022 while it looked for new financing options."
+    say:
+      - "In 2022, the real station announced it was pausing new broadcasts while it looked for funding."
+    status: confirmed
+    category: history
+    as_of: 2027-01-02        # checked via web search. Its current status was not verified: don't claim it is closed or back
+    recheck_days: 365
+    sources:
+      - url: https://thefader.com/2022/09/12/worldwide-fm-pause-new-broadcast
+        publisher: The FADER
+        date: 2022-09-12
+      - url: https://djmag.com/news/worldwide-fm-announces-reduced-service-pausing-all-new-broadcasts-and-shows-october
+        publisher: DJ Mag
+      - url: https://mixmag.net/read/worldwide-fm-pause-gilles-peterson-radio-station-announcement-news
+        publisher: Mixmag
+
+  - id: worldwide_fm_gta6
+    claim: "Worldwide FM returns in GTA VI, again hosted by Gilles Peterson as himself. Its playlist includes Jamiroquai and D'Angelo."
+    say:
+      - "Worldwide FM is back in GTA 6, and Gilles Peterson still hosts it."
+      - "The playlist has Jamiroquai and D'Angelo."
+    status: confirmed
+    category: music
+    as_of: 2027-01-02        # checked via web search. Track counts differ between sites (40 vs 41), so don't state one
+    recheck_days: 180
+    sources:
+      - url: https://www.hotnewhiphop.com/1017037-gta-vi-worldwide-fm-tracklist
+        publisher: HotNewHipHop
+      - url: https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/361370-gta-6-all-the-tracks-on-worldwide-fm-the-radio-station-s-complete-playlist
+        publisher: Sortiraparis
+      - url: https://gta6db.io/radio/worldwide-fm
+        publisher: GTA6DB
+
+  - id: gta6_kaleidoscope_fm
+    claim: "GTA VI's radio station Kaleidoscope FM is hosted by Oscar-winning actor Jeremy Irons as DJ Dicky, a well-travelled host who tells tall tales about his trips. It plays pop from around the world, including many foreign-language covers. Rockstar's vice president of music, Ivan Pavlovich, told GameSpot the station goes back to co-founder Sam Houser's love of foreign-language versions of his favorite songs, and that finding the rights holders was tricky in some countries."
+    say:
+      - "Jeremy Irons hosts Kaleidoscope FM in GTA 6 as DJ Dicky."
+      - "Rockstar's music boss told GameSpot it goes back to Sam Houser's love of foreign-language covers."
+      - "Tracking down the rights holders was tricky in some countries."
+    status: confirmed
+    category: music
+    as_of: 2027-01-02        # checked via web search. Song counts differ (18 vs 19), so don't state one
+    recheck_days: 180
+    sources:
+      - url: https://www.gamespot.com/articles/gta-6s-best-song-is-a-nelly-furtado-cover-from-azerbaijan/
+        publisher: GameSpot (Pavlovich interview)
+      - url: https://gazetmagazine.com/stories/gta-6-say-it-right-cover-alim-qasimov-fargana-qasimova-kaleidoscope
+        publisher: Gazet Magazine
+      - url: https://gta.tech4gamers.com/gta-6/other/kaleidoscope-fm/
+        publisher: Tech4Gamers
+
+  - id: gta6_say_it_right_cover
+    claim: "Kaleidoscope FM in GTA VI plays a cover of Nelly Furtado's 'Say It Right' by Azerbaijani singer Alim Qasimov and his daughter Fargana Qasimova, in the traditional mugham style. GameSpot's Tamoor Hussain called it the best song in GTA VI."
+    say:
+      - "Alim Qasimov and his daughter Fargana, from Azerbaijan, cover Nelly Furtado's Say It Right."
+      - "They sing it in mugham, Azerbaijan's classical vocal tradition."
+      - "GameSpot called it the best song in GTA 6."
+    status: confirmed
+    category: music
+    as_of: 2027-01-02        # checked via web search. Also spelled Farghana Qasimova
+    recheck_days: 365
+    sources:
+      - url: https://www.gamespot.com/articles/gta-6s-best-song-is-a-nelly-furtado-cover-from-azerbaijan/
+        publisher: GameSpot
+      - url: https://gazetmagazine.com/stories/gta-6-say-it-right-cover-alim-qasimov-fargana-qasimova-kaleidoscope
+        publisher: Gazet Magazine
+
+  - id: boobie_ike_likeness_lawsuit
+    claim: "On December 22, 2026, actor George Anthony Richardson sued Rockstar Games and Take-Two in New York State Supreme Court, alleging that GTA VI's Boobie Ike uses his likeness without permission. He did motion-capture and voice work for Rockstar, is credited under 'The Local Population', and has said he is not claiming the Boobie Ike role. According to the complaint, Rockstar's casting director told him he was never scanned, and the company's lawyers said he was paid in full. Neither company had publicly commented when checked. The claims have not been tested in court."
+    say:
+      - "Actor George Anthony Richardson is suing Rockstar. He claims Boobie Ike uses his likeness without permission."
+      - "He worked on the game, and he's credited under The Local Population."
+      - "According to his own complaint, Rockstar's casting director told him he was never scanned."
+      - "Nothing has been decided in court."
+    status: confirmed
+    category: characters
+    as_of: 2027-01-02        # checked via web search. Always phrase as an allegation; never say who is right. Latest status reports are from December 31
+    recheck_days: 7
+    sources:
+      - url: https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446
+        publisher: Kotaku
+      - url: https://rockstarintel.com/rockstar-response-revealed-in-boobie-ike-lawsuit/
+        publisher: RockstarINTEL
+      - url: https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/
+        publisher: Dexerto
+      - url: https://www.mensjournal.com/news/actor-behind-gta-6-character-boobie-ike-sues-rockstar-games-claiming-the-game-used-his-face-and-body-without-permission
+        publisher: Men's Journal
+
+  - id: mike_forbs_boobie_ike
+    claim: "Mike Forbs is credited as Boobie Ike in GTA VI. After George Anthony Richardson's lawsuit was reported in late December 2026, Forbs posted on X: 'This is the real Boobie Ike'."
+    say:
+      - "The credits list Mike Forbs as Boobie Ike."
+      - "Forbs posted on X, This is the real Boobie Ike."
+    status: confirmed
+    category: characters
+    as_of: 2027-01-02        # checked via web search. Some outlets spell it Forbes
+    recheck_days: 90
+    sources:
+      - url: https://www.complex.com/pop-culture/a/bernadette-giacomazzo/george-anthony-richardson-gta6-lawsuit
+        publisher: Complex
+      - url: https://www.yahoo.com/news/us/articles/gta-6-actor-sues-rockstar-175652188.html
+        publisher: Yahoo News
