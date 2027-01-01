@@ -1,31 +1,16 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "published_videos": 162,
  "enough_data": true,
- "channel_median_views_per_day": 2.6,
+ "channel_median_views_per_day": 2.7,
  "top_videos": [
-  {
-   "id": "2026-12-28-gta6-manure-spreader-store-trick",
-   "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
-   "views": 120,
-   "likes": 6,
-   "comments": 0,
-   "views_per_day": 80.0,
-   "engagement": 0.05,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
-   ]
-  },
   {
    "id": "2026-12-20-who-made-gta6-pause-menu-music",
    "title": "Who Made GTA 6's Pause Menu Music?",
    "views": 584,
    "likes": 5,
    "comments": 0,
-   "views_per_day": 61.5,
+   "views_per_day": 55.6,
    "engagement": 0.0086,
    "format": "spotlight",
    "theme": "sunset_drive",
@@ -35,30 +20,30 @@
    ]
   },
   {
-   "id": "2026-12-25-gta6-features-rockstar-cut",
-   "title": "5 Things Rockstar Left Out of GTA 6",
-   "views": 230,
-   "likes": 1,
+   "id": "2026-12-28-gta6-manure-spreader-store-trick",
+   "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
+   "views": 138,
+   "likes": 6,
    "comments": 0,
-   "views_per_day": 51.1,
-   "engagement": 0.0043,
-   "format": "list",
-   "theme": "wanted_level",
+   "views_per_day": 55.2,
+   "engagement": 0.0435,
+   "format": "explainer",
+   "theme": "sunset_drive",
    "length": "short (<35 s)",
    "topics": [
     "world"
    ]
   },
   {
-   "id": "2026-12-24-why-gta6-has-no-postgame",
-   "title": "Why GTA 6 Has No Postgame (No Spoilers)",
-   "views": 190,
-   "likes": 0,
+   "id": "2026-12-25-gta6-features-rockstar-cut",
+   "title": "5 Things Rockstar Left Out of GTA 6",
+   "views": 231,
+   "likes": 1,
    "comments": 0,
-   "views_per_day": 34.5,
-   "engagement": 0.0,
-   "format": "explainer",
-   "theme": "sunset_drive",
+   "views_per_day": 42.0,
+   "engagement": 0.0043,
+   "format": "list",
+   "theme": "wanted_level",
    "length": "short (<35 s)",
    "topics": [
     "world"
@@ -70,13 +55,28 @@
    "views": 1055,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 33.5,
+   "views_per_day": 32.5,
    "engagement": 0.0066,
    "format": "list",
    "theme": "wanted_level",
    "length": "short (<35 s)",
    "topics": [
     "music"
+   ]
+  },
+  {
+   "id": "2026-12-24-why-gta6-has-no-postgame",
+   "title": "Why GTA 6 Has No Postgame (No Spoilers)",
+   "views": 190,
+   "likes": 0,
+   "comments": 0,
+   "views_per_day": 29.2,
+   "engagement": 0.0,
+   "format": "explainer",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "world"
    ]
   }
  ],
@@ -133,85 +133,85 @@
   {
    "name": "music",
    "videos": 50,
-   "median_views_per_day": 5.7,
-   "vs_channel": 2.19,
+   "median_views_per_day": 5.2,
+   "vs_channel": 1.94,
    "engagement": 0.0
   },
   {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 5.4,
-   "vs_channel": 2.1,
+   "median_views_per_day": 4.3,
+   "vs_channel": 1.62,
    "engagement": 0.005
   },
   {
    "name": "history",
    "videos": 36,
-   "median_views_per_day": 4.5,
-   "vs_channel": 1.71,
+   "median_views_per_day": 4.2,
+   "vs_channel": 1.57,
    "engagement": 0.0097
-  },
-  {
-   "name": "awards",
-   "videos": 32,
-   "median_views_per_day": 2.6,
-   "vs_channel": 1.0,
-   "engagement": 0.0
   },
   {
    "name": "characters",
    "videos": 30,
+   "median_views_per_day": 2.8,
+   "vs_channel": 1.06,
+   "engagement": 0.0121
+  },
+  {
+   "name": "awards",
+   "videos": 32,
    "median_views_per_day": 2.5,
    "vs_channel": 0.94,
-   "engagement": 0.0121
+   "engagement": 0.0
   },
   {
    "name": "reviews",
    "videos": 13,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.81,
+   "vs_channel": 0.79,
    "engagement": 0.0201
-  },
-  {
-   "name": "records",
-   "videos": 15,
-   "median_views_per_day": 1.9,
-   "vs_channel": 0.73,
-   "engagement": 0.0
   },
   {
    "name": "release",
    "videos": 33,
    "median_views_per_day": 1.8,
-   "vs_channel": 0.69,
+   "vs_channel": 0.68,
    "engagement": 0.0035
+  },
+  {
+   "name": "records",
+   "videos": 15,
+   "median_views_per_day": 1.8,
+   "vs_channel": 0.68,
+   "engagement": 0.0
   },
   {
    "name": "world",
    "videos": 22,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.6,
+   "vs_channel": 0.58,
    "engagement": 0.0022
   },
   {
    "name": "updates",
    "videos": 7,
-   "median_views_per_day": 1.4,
-   "vs_channel": 0.54,
+   "median_views_per_day": 1.3,
+   "vs_channel": 0.49,
    "engagement": 0.0
   },
   {
    "name": "tech",
    "videos": 12,
-   "median_views_per_day": 1.2,
-   "vs_channel": 0.46,
+   "median_views_per_day": 1.1,
+   "vs_channel": 0.43,
    "engagement": 0.0
   },
   {
    "name": "culture",
    "videos": 14,
-   "median_views_per_day": 0.9,
-   "vs_channel": 0.33,
+   "median_views_per_day": 0.8,
+   "vs_channel": 0.3,
    "engagement": 0.0
   },
   {
@@ -226,57 +226,57 @@
   {
    "name": "timeline",
    "videos": 27,
-   "median_views_per_day": 4.9,
-   "vs_channel": 1.88,
+   "median_views_per_day": 4.6,
+   "vs_channel": 1.74,
    "engagement": 0.0
   },
   {
    "name": "versus",
    "videos": 29,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.54,
+   "median_views_per_day": 3.3,
+   "vs_channel": 1.25,
    "engagement": 0.0
   },
   {
    "name": "spotlight",
    "videos": 35,
-   "median_views_per_day": 2.8,
-   "vs_channel": 1.08,
+   "median_views_per_day": 3.1,
+   "vs_channel": 1.17,
    "engagement": 0.0
   },
   {
    "name": "list",
    "videos": 23,
-   "median_views_per_day": 2.2,
-   "vs_channel": 0.85,
+   "median_views_per_day": 2.1,
+   "vs_channel": 0.79,
    "engagement": 0.0066
   },
   {
    "name": "myth",
    "videos": 6,
-   "median_views_per_day": 1.9,
-   "vs_channel": 0.71,
+   "median_views_per_day": 1.8,
+   "vs_channel": 0.66,
    "engagement": 0.0
   },
   {
    "name": "explainer",
    "videos": 17,
    "median_views_per_day": 1.6,
-   "vs_channel": 0.62,
+   "vs_channel": 0.6,
+   "engagement": 0.0
+  },
+  {
+   "name": "news",
+   "videos": 10,
+   "median_views_per_day": 1.5,
+   "vs_channel": 0.57,
    "engagement": 0.0
   },
   {
    "name": "qna",
    "videos": 15,
    "median_views_per_day": 1.5,
-   "vs_channel": 0.58,
-   "engagement": 0.0
-  },
-  {
-   "name": "news",
-   "videos": 10,
-   "median_views_per_day": 0.9,
-   "vs_channel": 0.37,
+   "vs_channel": 0.57,
    "engagement": 0.0
   }
  ],
@@ -284,36 +284,36 @@
   {
    "name": "sunset_drive",
    "videos": 61,
-   "median_views_per_day": 4.0,
-   "vs_channel": 1.54,
+   "median_views_per_day": 4.4,
+   "vs_channel": 1.66,
    "engagement": 0.0022
   },
   {
    "name": "wanted_level",
    "videos": 47,
-   "median_views_per_day": 3.9,
-   "vs_channel": 1.5,
+   "median_views_per_day": 3.8,
+   "vs_channel": 1.43,
    "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
    "videos": 17,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.81,
+   "vs_channel": 0.79,
    "engagement": 0.0
   },
   {
    "name": "swamp_glow",
    "videos": 12,
    "median_views_per_day": 1.9,
-   "vs_channel": 0.71,
+   "vs_channel": 0.7,
    "engagement": 0.0126
   },
   {
    "name": "neon_night",
    "videos": 25,
-   "median_views_per_day": 1.9,
-   "vs_channel": 0.73,
+   "median_views_per_day": 1.8,
+   "vs_channel": 0.68,
    "engagement": 0.0057
   }
  ],
@@ -321,15 +321,15 @@
   {
    "name": "short (<35 s)",
    "videos": 57,
-   "median_views_per_day": 6.0,
-   "vs_channel": 2.31,
+   "median_views_per_day": 5.4,
+   "vs_channel": 2.04,
    "engagement": 0.0
   },
   {
    "name": "medium (35-45 s)",
    "videos": 99,
-   "median_views_per_day": 2.1,
-   "vs_channel": 0.81,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.75,
    "engagement": 0.0
   },
   {
