@@ -1,13 +1,13 @@
 {
  "date": "2027-01-01",
- "collected_at": "2027-01-01T16:34:59+00:00",
+ "collected_at": "2027-01-01T22:39:29+00:00",
  "youtube": {
   "channel": {
    "channel_id": "UCKf_gkOScg8FoRrlj98Q6KA",
    "title": "Gta6 historie",
    "subscribers": 15,
-   "views": 22073,
-   "videos": 162
+   "views": 22206,
+   "videos": 166
   },
   "videos": {
    "7y7ZfacJH0E": {
@@ -425,7 +425,7 @@
     "title": "GTA 6 Might Turn Carly Rae Jepsen Into a Gamer"
    },
    "pJWEYtJupQ0": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "title": "Fans Heard Stephen Root in GTA 6 Before He Said a Word"
@@ -833,7 +833,7 @@
     "title": "Justice's Four US No. 1s, Ending With GTA 6"
    },
    "Gk-4y636il4": {
-    "views": 66,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "title": "Lucia's Actor Had a Wild Month, Date by Date"
@@ -863,7 +863,7 @@
     "title": "Why GTA 6 Has No Postgame (No Spoilers)"
    },
    "FsPk-s5Ph3I": {
-    "views": 45,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "title": "Did Daft Punk Turn Down GTA 6? Date by Date"
@@ -905,7 +905,7 @@
     "title": "GTA 6 Has a Fish That Only Bites on a Candy Cane"
    },
    "tZCaIpZjNsk": {
-    "views": 28,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "title": "Keith Richards' GTA 6 Song Goes Back to 1961"
@@ -923,7 +923,7 @@
     "title": "What GTA 6's Trailers Did to Two Old Songs"
    },
    "V-CfR6opojc": {
-    "views": 64,
+    "views": 65,
     "likes": 1,
     "comments": 0,
     "title": "Rockstar's One Strange Rule for GTA 6's Music"
@@ -935,7 +935,7 @@
     "title": "V-Rock in 2002 vs GTA 6: Where Did the Metal Go?"
    },
    "qVdZ3c8JsC4": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "title": "Axl Rose to Keith Richards: GTA's Star DJs, Date by Date"
@@ -947,40 +947,64 @@
     "title": "GTA 5's Score vs GTA 6's: A Supergroup or a Duo?"
    },
    "N08Jqb6vehk": {
-    "views": 147,
+    "views": 149,
     "likes": 6,
     "comments": 0,
     "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained"
    },
    "uS6nPXKBf14": {
-    "views": 33,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "title": "Slayer's Kerry King Kept a Band He Hates Out of GTA 6"
    },
    "0nFsAR2v7Fo": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "title": "GTA 6's Album vs Bing Crosby: Who Made Bigger History?"
    },
    "ptLVamD1KxM": {
-    "views": 12,
+    "views": 28,
     "likes": 1,
     "comments": 0,
     "title": "Lana Del Rey's Road to GTA 6, Date by Date"
    },
    "15R0zoUH34w": {
-    "views": 25,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "title": "He Spent Three Years on GTA 6 and Hasn't Played It"
    },
    "9gd4VJHwsto": {
-    "views": 199,
-    "likes": 5,
+    "views": 291,
+    "likes": 6,
     "comments": 0,
     "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It"
+   },
+   "zrcDWkPnJFk": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "title": "Bad Bunny vs Bad Bunny: His Two GTA 6 Roles"
+   },
+   "InXcI8aksE4": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "title": "GTA 5's Pop DJ Is Stuck on GTA 6's Chapter 3"
+   },
+   "01f-OCMx3Zg": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "title": "Flash FM in 2002 vs GTA 6: Who Had Better Pop?"
+   },
+   "oYBlpshwnrw": {
+    "views": 7,
+    "likes": 0,
+    "comments": 0,
+    "title": "Why This GTA 6 Actor's Selfie Lasted Five Minutes"
    }
   },
   "daily": [
@@ -1020,6 +1044,14 @@
     "day": "2026-12-29",
     "views": 97,
     "likes": 2,
+    "comments": 0,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+   },
+   {
+    "day": "2026-12-30",
+    "views": 207,
+    "likes": 6,
     "comments": 0,
     "subscribersGained": 0,
     "subscribersLost": 0
