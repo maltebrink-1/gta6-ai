@@ -6743,6 +6743,169 @@
       "theme": "sunset_drive",
       "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It",
       "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-30-bad-bunny-two-gta6-roles": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2027-01-01T18:05:55+00:00",
+      "duration": 33.39,
+      "engine": "kokoro",
+      "fact_ids": [
+        "bad_bunny_cocoteo_fm",
+        "bad_bunny_mitico_mario"
+      ],
+      "format": "versus",
+      "id": "2026-12-30-bad-bunny-two-gta6-roles",
+      "platforms": {
+        "youtube": {
+          "id": "zrcDWkPnJFk",
+          "privacy": "public",
+          "published_at": "2027-01-01T18:10:44+00:00",
+          "url": "https://youtube.com/shorts/zrcDWkPnJFk"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 68.6,
+      "rendered_at": "2027-01-01T18:05:55+00:00",
+      "review": {
+        "decision": null,
+        "issue": 162,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-bad-bunny-two-gta6-roles-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-bad-bunny-two-gta6-roles.mp4"
+      },
+      "script": "content/scripts/2026-12-30-bad-bunny-two-gta6-roles.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Bad Bunny vs Bad Bunny: His Two GTA 6 Roles",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-30-cara-delevingne-gta6-date-by-date": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2027-01-01T18:07:22+00:00",
+      "duration": 39.11,
+      "engine": "kokoro",
+      "fact_ids": [
+        "delevingne_gta6_55_hours",
+        "delevingne_non_stop_pop",
+        "gta6_release_date"
+      ],
+      "format": "timeline",
+      "id": "2026-12-30-cara-delevingne-gta6-date-by-date",
+      "platforms": {
+        "youtube": {
+          "id": "InXcI8aksE4",
+          "privacy": "scheduled",
+          "published_at": "2027-01-01T18:10:48+00:00",
+          "scheduled_for": "2027-01-01T18:40:44Z",
+          "url": "https://youtube.com/shorts/InXcI8aksE4"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 79.9,
+      "rendered_at": "2027-01-01T18:07:22+00:00",
+      "review": {
+        "decision": null,
+        "issue": 163,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-cara-delevingne-gta6-date-by-date-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-cara-delevingne-gta6-date-by-date.mp4"
+      },
+      "script": "content/scripts/2026-12-30-cara-delevingne-gta6-date-by-date.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "GTA 5's Pop DJ Is Stuck on GTA 6's Chapter 3",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-30-flash-fm-2002-vs-gta6": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2027-01-01T18:09:04+00:00",
+      "duration": 34.5,
+      "engine": "kokoro",
+      "fact_ids": [
+        "flash_fm_vice_city_2002",
+        "gta6_flash_fm_hosts",
+        "gta6_setting",
+        "gta6_release_date",
+        "gta6_run_away_with_me"
+      ],
+      "format": "versus",
+      "id": "2026-12-30-flash-fm-2002-vs-gta6",
+      "platforms": {
+        "youtube": {
+          "id": "01f-OCMx3Zg",
+          "privacy": "scheduled",
+          "published_at": "2027-01-01T18:10:50+00:00",
+          "scheduled_for": "2027-01-01T19:10:44Z",
+          "url": "https://youtube.com/shorts/01f-OCMx3Zg"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 84.6,
+      "rendered_at": "2027-01-01T18:09:04+00:00",
+      "review": {
+        "decision": null,
+        "issue": 164,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-flash-fm-2002-vs-gta6-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-flash-fm-2002-vs-gta6.mp4"
+      },
+      "script": "content/scripts/2026-12-30-flash-fm-2002-vs-gta6.yaml",
+      "status": "published",
+      "theme": "sunset_drive",
+      "title": "Flash FM in 2002 vs GTA 6: Who Had Better Pop?",
+      "voice": "af_bella:0.7+af_heart:0.3"
+    },
+    "2026-12-30-moynihan-gta6-selfie-five-minutes": {
+      "attempts": 1,
+      "author": "claude",
+      "created_at": "2027-01-01T18:10:25+00:00",
+      "duration": 35.8,
+      "engine": "kokoro",
+      "fact_ids": [
+        "moynihan_mocap_selfie",
+        "mallory_wu_photo_posters"
+      ],
+      "format": "explainer",
+      "id": "2026-12-30-moynihan-gta6-selfie-five-minutes",
+      "platforms": {
+        "youtube": {
+          "id": "oYBlpshwnrw",
+          "privacy": "scheduled",
+          "published_at": "2027-01-01T18:10:54+00:00",
+          "scheduled_for": "2027-01-01T19:40:44Z",
+          "url": "https://youtube.com/shorts/oYBlpshwnrw"
+        }
+      },
+      "qa": {
+        "failures": [],
+        "passed": true,
+        "warnings": []
+      },
+      "render_seconds": 72.8,
+      "rendered_at": "2027-01-01T18:10:25+00:00",
+      "review": {
+        "decision": null,
+        "issue": 165,
+        "sheet_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-moynihan-gta6-selfie-five-minutes-sheet.jpg",
+        "video_url": "https://github.com/maltebrink-1/gta6-ai/releases/download/review-queue/2026-12-30-moynihan-gta6-selfie-five-minutes.mp4"
+      },
+      "script": "content/scripts/2026-12-30-moynihan-gta6-selfie-five-minutes.yaml",
+      "status": "published",
+      "theme": "wanted_level",
+      "title": "Why This GTA 6 Actor's Selfie Lasted Five Minutes",
+      "voice": "af_bella:0.7+af_heart:0.3"
     }
   }
 }
