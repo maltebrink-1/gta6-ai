@@ -5,13 +5,28 @@
  "channel_median_views_per_day": 2.8,
  "top_videos": [
   {
+   "id": "2026-12-29-weird-al-gta6-radio-host",
+   "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It",
+   "views": 199,
+   "likes": 5,
+   "comments": 0,
+   "views_per_day": 132.7,
+   "engagement": 0.0251,
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
    "id": "2026-12-28-gta6-manure-spreader-store-trick",
    "title": "GTA 6's Smelliest Heist: The Manure Trick, Explained",
-   "views": 144,
+   "views": 147,
    "likes": 6,
    "comments": 0,
-   "views_per_day": 57.6,
-   "engagement": 0.0417,
+   "views_per_day": 58.8,
+   "engagement": 0.0408,
    "format": "explainer",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -62,21 +77,6 @@
    "length": "short (<35 s)",
    "topics": [
     "music"
-   ]
-  },
-  {
-   "id": "2026-12-24-why-gta6-has-no-postgame",
-   "title": "Why GTA 6 Has No Postgame (No Spoilers)",
-   "views": 190,
-   "likes": 0,
-   "comments": 0,
-   "views_per_day": 29.2,
-   "engagement": 0.0,
-   "format": "explainer",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "world"
    ]
   }
  ],
@@ -133,15 +133,15 @@
   {
    "name": "music",
    "videos": 50,
-   "median_views_per_day": 5.2,
-   "vs_channel": 1.89,
+   "median_views_per_day": 5.6,
+   "vs_channel": 2.02,
    "engagement": 0.0
   },
   {
    "name": "history",
    "videos": 36,
-   "median_views_per_day": 4.7,
-   "vs_channel": 1.71,
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.73,
    "engagement": 0.0105
   },
   {
@@ -226,8 +226,8 @@
   {
    "name": "timeline",
    "videos": 27,
-   "median_views_per_day": 4.7,
-   "vs_channel": 1.71,
+   "median_views_per_day": 4.8,
+   "vs_channel": 1.75,
    "engagement": 0.0
   },
   {
@@ -284,8 +284,8 @@
   {
    "name": "sunset_drive",
    "videos": 61,
-   "median_views_per_day": 4.4,
-   "vs_channel": 1.6,
+   "median_views_per_day": 4.6,
+   "vs_channel": 1.67,
    "engagement": 0.005
   },
   {
