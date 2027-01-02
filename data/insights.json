@@ -1,17 +1,32 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "published_videos": 166,
  "enough_data": true,
- "channel_median_views_per_day": 2.9,
+ "channel_median_views_per_day": 2.8,
  "top_videos": [
   {
    "id": "2026-12-29-weird-al-gta6-radio-host",
    "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It",
-   "views": 291,
+   "views": 378,
    "likes": 6,
    "comments": 0,
-   "views_per_day": 194.0,
-   "engagement": 0.0206,
+   "views_per_day": 151.2,
+   "engagement": 0.0159,
+   "format": "spotlight",
+   "theme": "sunset_drive",
+   "length": "short (<35 s)",
+   "topics": [
+    "music"
+   ]
+  },
+  {
+   "id": "2026-12-20-who-made-gta6-pause-menu-music",
+   "title": "Who Made GTA 6's Pause Menu Music?",
+   "views": 584,
+   "likes": 5,
+   "comments": 0,
+   "views_per_day": 50.8,
+   "engagement": 0.0086,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -25,7 +40,7 @@
    "views": 149,
    "likes": 6,
    "comments": 0,
-   "views_per_day": 59.6,
+   "views_per_day": 42.6,
    "engagement": 0.0403,
    "format": "explainer",
    "theme": "sunset_drive",
@@ -35,27 +50,12 @@
    ]
   },
   {
-   "id": "2026-12-20-who-made-gta6-pause-menu-music",
-   "title": "Who Made GTA 6's Pause Menu Music?",
-   "views": 584,
-   "likes": 5,
-   "comments": 0,
-   "views_per_day": 55.6,
-   "engagement": 0.0086,
-   "format": "spotlight",
-   "theme": "sunset_drive",
-   "length": "short (<35 s)",
-   "topics": [
-    "music"
-   ]
-  },
-  {
    "id": "2026-12-25-gta6-features-rockstar-cut",
    "title": "5 Things Rockstar Left Out of GTA 6",
    "views": 231,
    "likes": 1,
    "comments": 0,
-   "views_per_day": 42.0,
+   "views_per_day": 35.5,
    "engagement": 0.0043,
    "format": "list",
    "theme": "wanted_level",
@@ -70,7 +70,7 @@
    "views": 1055,
    "likes": 7,
    "comments": 0,
-   "views_per_day": 32.5,
+   "views_per_day": 31.5,
    "engagement": 0.0066,
    "format": "list",
    "theme": "wanted_level",
@@ -133,71 +133,71 @@
   {
    "name": "music",
    "videos": 53,
-   "median_views_per_day": 5.4,
-   "vs_channel": 1.86,
+   "median_views_per_day": 5.1,
+   "vs_channel": 1.85,
    "engagement": 0.0
   },
   {
    "name": "history",
    "videos": 38,
-   "median_views_per_day": 4.8,
-   "vs_channel": 1.67,
+   "median_views_per_day": 4.6,
+   "vs_channel": 1.65,
    "engagement": 0.0097
   },
   {
    "name": "trailers",
    "videos": 6,
-   "median_views_per_day": 4.3,
-   "vs_channel": 1.48,
+   "median_views_per_day": 3.7,
+   "vs_channel": 1.33,
    "engagement": 0.005
   },
   {
    "name": "characters",
    "videos": 31,
-   "median_views_per_day": 3.1,
-   "vs_channel": 1.07,
+   "median_views_per_day": 3.0,
+   "vs_channel": 1.09,
    "engagement": 0.011
   },
   {
    "name": "awards",
    "videos": 32,
-   "median_views_per_day": 2.5,
-   "vs_channel": 0.86,
+   "median_views_per_day": 2.4,
+   "vs_channel": 0.87,
    "engagement": 0.0
   },
   {
    "name": "reviews",
    "videos": 13,
-   "median_views_per_day": 2.1,
-   "vs_channel": 0.72,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.73,
    "engagement": 0.0201
   },
   {
    "name": "release",
    "videos": 35,
    "median_views_per_day": 1.8,
-   "vs_channel": 0.62,
+   "vs_channel": 0.65,
    "engagement": 0.0035
   },
   {
    "name": "records",
    "videos": 15,
-   "median_views_per_day": 1.8,
+   "median_views_per_day": 1.7,
    "vs_channel": 0.62,
    "engagement": 0.0
   },
   {
    "name": "world",
    "videos": 23,
-   "median_views_per_day": 1.6,
+   "median_views_per_day": 1.5,
    "vs_channel": 0.55,
    "engagement": 0.0
   },
   {
    "name": "updates",
    "videos": 7,
-   "median_views_per_day": 1.3,
-   "vs_channel": 0.45,
+   "median_views_per_day": 1.2,
+   "vs_channel": 0.44,
    "engagement": 0.0
   },
   {
@@ -211,14 +211,14 @@
    "name": "culture",
    "videos": 14,
    "median_views_per_day": 0.8,
-   "vs_channel": 0.28,
+   "vs_channel": 0.29,
    "engagement": 0.0
   },
   {
    "name": "sales",
    "videos": 13,
    "median_views_per_day": 0.6,
-   "vs_channel": 0.21,
+   "vs_channel": 0.22,
    "engagement": 0.0101
   }
  ],
@@ -226,57 +226,57 @@
   {
    "name": "timeline",
    "videos": 28,
-   "median_views_per_day": 5.0,
-   "vs_channel": 1.71,
+   "median_views_per_day": 4.3,
+   "vs_channel": 1.58,
    "engagement": 0.0
   },
   {
    "name": "versus",
    "videos": 31,
-   "median_views_per_day": 3.9,
-   "vs_channel": 1.34,
+   "median_views_per_day": 3.8,
+   "vs_channel": 1.38,
    "engagement": 0.0
   },
   {
    "name": "spotlight",
    "videos": 35,
-   "median_views_per_day": 3.1,
-   "vs_channel": 1.07,
+   "median_views_per_day": 2.8,
+   "vs_channel": 1.02,
    "engagement": 0.0022
   },
   {
    "name": "list",
    "videos": 23,
    "median_views_per_day": 2.1,
-   "vs_channel": 0.72,
+   "vs_channel": 0.76,
    "engagement": 0.0066
   },
   {
    "name": "explainer",
    "videos": 18,
    "median_views_per_day": 1.8,
-   "vs_channel": 0.62,
+   "vs_channel": 0.64,
    "engagement": 0.0
   },
   {
    "name": "myth",
    "videos": 6,
-   "median_views_per_day": 1.8,
-   "vs_channel": 0.6,
+   "median_views_per_day": 1.6,
+   "vs_channel": 0.58,
    "engagement": 0.0
   },
   {
    "name": "news",
    "videos": 10,
    "median_views_per_day": 1.5,
-   "vs_channel": 0.52,
+   "vs_channel": 0.53,
    "engagement": 0.0
   },
   {
    "name": "qna",
    "videos": 15,
-   "median_views_per_day": 1.5,
-   "vs_channel": 0.52,
+   "median_views_per_day": 1.4,
+   "vs_channel": 0.51,
    "engagement": 0.0
   }
  ],
@@ -284,35 +284,35 @@
   {
    "name": "sunset_drive",
    "videos": 62,
-   "median_views_per_day": 4.7,
-   "vs_channel": 1.6,
+   "median_views_per_day": 3.9,
+   "vs_channel": 1.42,
    "engagement": 0.0036
   },
   {
    "name": "wanted_level",
    "videos": 50,
    "median_views_per_day": 3.8,
-   "vs_channel": 1.33,
+   "vs_channel": 1.4,
    "engagement": 0.0
   },
   {
    "name": "ocean_breeze",
    "videos": 17,
-   "median_views_per_day": 2.1,
-   "vs_channel": 0.72,
+   "median_views_per_day": 2.0,
+   "vs_channel": 0.73,
    "engagement": 0.0
   },
   {
    "name": "swamp_glow",
    "videos": 12,
-   "median_views_per_day": 1.9,
+   "median_views_per_day": 1.8,
    "vs_channel": 0.64,
    "engagement": 0.0126
   },
   {
    "name": "neon_night",
    "videos": 25,
-   "median_views_per_day": 1.8,
+   "median_views_per_day": 1.7,
    "vs_channel": 0.62,
    "engagement": 0.0057
   }
@@ -321,7 +321,7 @@
   {
    "name": "short (<35 s)",
    "videos": 59,
-   "median_views_per_day": 5.8,
+   "median_views_per_day": 5.5,
    "vs_channel": 2.0,
    "engagement": 0.0
   },
@@ -329,14 +329,14 @@
    "name": "medium (35-45 s)",
    "videos": 101,
    "median_views_per_day": 2.0,
-   "vs_channel": 0.69,
+   "vs_channel": 0.73,
    "engagement": 0.0
   },
   {
    "name": "long (>45 s)",
    "videos": 6,
    "median_views_per_day": 0.5,
-   "vs_channel": 0.17,
+   "vs_channel": 0.18,
    "engagement": 0.0
   }
  ],
