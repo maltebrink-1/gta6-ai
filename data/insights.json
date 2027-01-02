@@ -7,11 +7,11 @@
   {
    "id": "2026-12-29-weird-al-gta6-radio-host",
    "title": "Weird Al Is a GTA 6 DJ, but His Songs Aren't in It",
-   "views": 378,
-   "likes": 6,
+   "views": 445,
+   "likes": 9,
    "comments": 0,
-   "views_per_day": 151.2,
-   "engagement": 0.0159,
+   "views_per_day": 178.0,
+   "engagement": 0.0202,
    "format": "spotlight",
    "theme": "sunset_drive",
    "length": "short (<35 s)",
@@ -133,8 +133,8 @@
   {
    "name": "music",
    "videos": 53,
-   "median_views_per_day": 5.1,
-   "vs_channel": 1.85,
+   "median_views_per_day": 5.3,
+   "vs_channel": 1.93,
    "engagement": 0.0
   },
   {
@@ -224,17 +224,17 @@
  ],
  "formats": [
   {
+   "name": "versus",
+   "videos": 31,
+   "median_views_per_day": 4.4,
+   "vs_channel": 1.6,
+   "engagement": 0.0
+  },
+  {
    "name": "timeline",
    "videos": 28,
    "median_views_per_day": 4.3,
    "vs_channel": 1.58,
-   "engagement": 0.0
-  },
-  {
-   "name": "versus",
-   "videos": 31,
-   "median_views_per_day": 3.8,
-   "vs_channel": 1.38,
    "engagement": 0.0
   },
   {
@@ -284,8 +284,8 @@
   {
    "name": "sunset_drive",
    "videos": 62,
-   "median_views_per_day": 3.9,
-   "vs_channel": 1.42,
+   "median_views_per_day": 4.2,
+   "vs_channel": 1.55,
    "engagement": 0.0036
   },
   {
@@ -340,5 +340,5 @@
    "engagement": 0.0
   }
  ],
- "advice": "Lean into topics music, history and formats timeline, versus for 3 of 4 scripts; use the 4th for something new."
+ "advice": "Lean into topics music, history and formats versus, timeline for 3 of 4 scripts; use the 4th for something new."
 }
